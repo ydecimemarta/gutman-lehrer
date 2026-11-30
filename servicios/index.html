@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servicios · Gutman + Lehrer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Marcellus&family=Italiana&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/ficha.css">
+<style>
+/* VOICE: el mismo estudio sobrio de las fichas; acá explica cómo trabaja, sin vender.
+   IDEA: el cuaderno de obra: de la conversación a la casa terminada, una etapa por página.
+   PICTURE: en el proceso, una imagen fija que cambia con cada etapa (muestra, planta, moodboard, tela, obra terminada).
+   COLOUR and TYPE: los de ficha.css; el proceso va sobre una banda #E9E4DC de borde a borde; números en display.
+   LAYOUT: grilla de 12; servicios en foto + texto alternados; proceso en dos columnas con imagen fija a la izquierda. */
+.hd{background:var(--bg);color:var(--ink)}
+.hd nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.ptop{padding:calc(110px + 3vw) var(--pad) 0;text-align:center}
+.ptop h1{margin:0;font:400 clamp(30px,3.4vw,50px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
+.lead{padding:clamp(60px,7vw,110px) var(--pad) 0;text-align:center}
+.lead h2{margin:0 auto;max-width:720px;font:300 clamp(32px,3.8vw,54px)/1.14 var(--serif);letter-spacing:.035em;text-transform:uppercase;text-wrap:balance}
+.lead p{margin:34px auto 0;max-width:560px;font-size:18px;line-height:1.6;color:var(--soft)}
+.anchors{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 34px;margin-top:36px}
+
+/* Servicios: foto + texto alternados */
+.svc{scroll-margin-top:90px}
+.svc .ph{aspect-ratio:4/5}
+.svc .ph img{height:100%;object-fit:cover}
+.svc .txt h3{margin:0 0 10px}
+.svc .txt .bajada{margin:0 0 22px;font:500 19px/1.35 var(--serif);color:var(--ink)}
+.inc{margin:28px 0 0;padding:0;list-style:none;columns:2;column-gap:28px;font-size:15px;line-height:1.5;color:var(--soft)}
+.inc li{break-inside:avoid;padding:6px 0;border-top:1px solid var(--line)}
+.svc .u{display:inline-block;margin-top:26px}
+
+/* Piezas a medida */
+.piezas{margin-top:clamp(120px,15vw,200px)}
+.piezas .sec-t{text-align:center;margin-bottom:18px}
+.piezas .bj{margin:0 auto 46px;max-width:520px;text-align:center;font-size:18px;color:var(--soft);padding:0 var(--pad)}
+
+/* Proceso */
+.proc{margin-top:clamp(120px,15vw,200px);background:#E9E4DC;padding:clamp(90px,10vw,150px) 0 clamp(90px,10vw,150px)}
+.proc-h{text-align:center;padding:0 var(--pad);margin-bottom:clamp(60px,7vw,100px)}
+.proc-h .sec-t{margin-bottom:22px}
+.proc-h p{margin:0 auto;max-width:540px;font-size:18px;color:var(--soft)}
+.stage{grid-column:2 / span 5;position:sticky;top:22vh;margin:0}
+.stage .frame{position:relative;aspect-ratio:4/5;width:min(100%,360px,calc(56vh * .8));margin-left:auto;background:#ddd7ce;overflow:hidden}
+.stage img{position:absolute;inset:0;height:100%;object-fit:cover;opacity:0;transform:scale(1.03);transition:opacity .9s ease,transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.stage img.on{opacity:1;transform:none}
+.stage figcaption{margin:14px 0 0 auto;width:min(100%,360px,calc(56vh * .8));font-size:14px;color:var(--soft);min-height:1.5em}
+.steps{grid-column:8 / span 4;list-style:none;margin:0;padding:0 0 30vh}
+.step{min-height:58vh;padding:0;display:flex;flex-direction:column;justify-content:flex-start;opacity:.28;transition:opacity .35s}
+.step p strong{font-weight:600;color:var(--ink)}
+.step.on{opacity:1}
+.num{font:400 clamp(40px,3.8vw,58px)/.9 var(--display);color:var(--mute);letter-spacing:.02em}
+.step h3{margin:14px 0 16px;font:600 clamp(28px,2.6vw,38px)/1.08 var(--serif)}
+.step p{margin:0;color:var(--soft);max-width:30em}
+.step figure{display:none}
+.junto{margin:clamp(60px,7vw,110px) auto 0;max-width:760px;text-align:center;padding:0 var(--pad)}
+.junto p.hl{margin:0;font-size:clamp(26px,3vw,42px);line-height:1.2}
+.junto p.s{margin:28px auto 0;max-width:520px;font-size:18px;color:var(--soft)}
+
+/* Red de especialistas y otros encargos */
+.mas{margin-top:clamp(120px,14vw,190px);row-gap:clamp(70px,8vw,110px)}
+.mas h2{grid-column:2 / span 4;margin:0;font:400 clamp(26px,2.4vw,34px)/1.15 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.mas div{grid-column:7 / span 5}
+.mas p{margin:0;color:var(--soft)}
+.mas p + p{margin-top:18px}
+
+@media (max-width:860px){
+  .proc .g{display:block}
+  .stage{display:none}
+  .step{min-height:0;opacity:1;padding:0 0 64px}
+  .steps{padding-bottom:0}
+  .step figure{display:block;margin:22px 0 0;max-width:300px}
+  .step figure .ph{aspect-ratio:4/5}
+  .step figure img{height:100%;object-fit:cover}
+  .step figcaption{margin-top:10px;font-size:14px;color:var(--soft)}
+}
+@media (max-width:700px){.inc{columns:1}.svc .ph{order:-1}}
+</style>
+</head>
+<body>
+<header class="hd" id="hd">
+  <nav aria-label="Principal"><a href="../proyectos/">Proyectos</a><a href="./" aria-current="page">Servicios</a><a href="#">Estudio</a></nav>
+  <a class="logo" href="../"><b>GUTMAN + LEHRER</b><small>ARQUITECTAS</small></a>
+  <div class="right"><span class="lang">ES / EN</span><a class="u" href="#contacto">Contacto</a><button class="burger" aria-label="Abrir menú">MENÚ</button></div>
+</header>
+<main>
+<section class="ptop"><h1 class="rv">Servicios</h1></section>
+
+<section class="lead">
+  <h2 class="rv">Proyectar, construir y equipar una casa hasta dejarla lista para habitar</h2>
+  <p class="rv">El estudio se dedica a proyectos integrales de vivienda. Cada encargo combina las disciplinas que hacen falta, <strong>coordinadas por un mismo equipo y dirigidas por sus socias</strong>. El resultado es una casa coherente en todas sus escalas, de la distribución de los espacios al último objeto.</p>
+  <nav class="anchors rv" aria-label="Servicios"><a class="u" href="#reforma-integral">Reforma integral</a><a class="u" href="#obra-nueva">Interiorismo en obra nueva</a><a class="u" href="#llave-en-mano">Llave en mano</a><a class="u" href="#proceso">El proceso</a></nav>
+</section>
+
+<section class="g svc blk" id="reforma-integral">
+  <div class="ph rv" style="grid-column:1 / span 6"><img src="../assets/img/proyectos/gl01/GL01-01.webp" alt="Escritorio vidriado abierto a una terraza con plantas" loading="lazy"></div>
+  <div class="txt rv" style="grid-column:8 / span 4">
+    <h3 class="it">Reforma integral</h3>
+    <p class="bajada">Transformar por completo una vivienda existente.</p>
+    <p>El estudio proyecta la nueva distribución, define materiales, iluminación y terminaciones, y <strong>dirige la obra hasta el final</strong>. Coordina a los gremios y administra la ejecución, para que el cliente participe en las decisiones importantes <strong>sin ocuparse del día a día de la obra</strong>.</p>
+    <ul class="inc"><li>Relevamiento y proyecto</li><li>Documentación técnica</li><li>Materiales y terminaciones</li><li>Dirección de obra</li><li>Gremios y proveedores</li><li>Equipamiento y ambientación</li></ul>
+    <a class="u" href="../proyectos/gl01-duplex-en-palermo/">Ver proyecto · Dúplex en Palermo</a>
+  </div>
+</section>
+
+<section class="g svc blk" id="obra-nueva">
+  <div class="txt rv" style="grid-column:2 / span 4">
+    <h3 class="it">Interiorismo en obra nueva</h3>
+    <p class="bajada">Los interiores, pensados desde el comienzo de la obra.</p>
+    <p>Mientras una casa está en construcción es el momento de definir sus interiores. Hacerlo desde el inicio permite resolver a tiempo instalaciones, iluminación, carpinterías y equipamiento, y <strong>evita cambios tardíos</strong>. El estudio trabaja junto al equipo de proyecto y a la dirección de obra para que arquitectura e interiores respondan a una misma idea.</p>
+    <ul class="inc"><li>Proyecto de interiores</li><li>Diseño de iluminación</li><li>Carpinterías a medida</li><li>Materiales y terminaciones</li><li>Equipamiento y ambientación</li></ul>
+  </div>
+  <div class="ph rv" style="grid-column:7 / span 6"><img src="../assets/img/proyectos/gl06/GL06-01.webp" alt="Living luminoso con sillones de terciopelo naranja" loading="lazy" style="object-position:55% 50%"></div>
+</section>
+
+<section class="g svc blk" id="llave-en-mano">
+  <div class="ph rv" style="grid-column:1 / span 6"><img src="../assets/img/proyectos/gl02/GL02-15.webp" alt="Living con sillones giratorios, mesas bajas redondas y ventanal" loading="lazy" style="object-position:40% 50%"></div>
+  <div class="txt rv" style="grid-column:8 / span 4">
+    <h3 class="it">Llave en mano</h3>
+    <p class="bajada">La vivienda, entregada completa.</p>
+    <p>El estudio resuelve todo lo necesario para que una casa esté <strong>lista para habitar desde el primer día</strong>. Además del mobiliario y la iluminación, se ocupa de cada elemento de la vida cotidiana y entrega la vivienda armada, ordenada y limpia.</p>
+    <ul class="inc"><li>Mobiliario e iluminación</li><li>Cortinas y textiles</li><li>Ropa blanca y de cama</li><li>Vajilla y objetos de uso diario</li><li>Arte y objetos</li><li>Plantas y flores</li><li>Puesta a punto</li><li>Limpieza final</li></ul>
+    <a class="u" href="../proyectos/gl02-piso-en-bajo-belgrano/">Ver proyecto · Piso en Bajo Belgrano</a>
+  </div>
+</section>
+
+<section class="piezas" aria-labelledby="pz-t">
+  <h2 class="sec-t rv" id="pz-t">Piezas a medida</h2>
+  <p class="bj rv">Cuando un espacio lo pide, el estudio diseña muebles, carpinterías y guardados a medida, que se fabrican en talleres de confianza.</p>
+  <div class="row rv" id="row" tabindex="0" aria-label="Piezas a medida: deslizar para ver más">
+    <figure><img src="../assets/img/proyectos/gl02/GL02-05.webp" alt="Biblioteca de madera con luz integrada" draggable="false" loading="lazy"><figcaption>Biblioteca con luz integrada · Piso en Bajo Belgrano</figcaption></figure>
+    <figure><img src="../assets/img/proyectos/gl05/GL05-06.webp" alt="Mesada y estantes de madera en una cocina" draggable="false" loading="lazy"><figcaption>Mesada y estantes · Piso Incas</figcaption></figure>
+    <figure><img src="../assets/img/proyectos/gl03/GL03-05.webp" alt="Escritorio y estantes en un dormitorio" draggable="false" loading="lazy"><figcaption>Escritorio y guardado · Piso Olleros</figcaption></figure>
+    <figure><img src="../assets/img/proyectos/gl11/GL11-06.webp" alt="Biblioteca iluminada con objetos" draggable="false" loading="lazy"><figcaption>Biblioteca · Living en Casa Villanueva</figcaption></figure>
+    <figure><img src="../assets/img/proyectos/gl01/GL01-32.webp" alt="Pared revestida en tela junto a dos colgantes" draggable="false" loading="lazy"><figcaption>Pared tapizada · Dúplex en Palermo</figcaption></figure>
+  </div>
+</section>
+
+<section class="proc" id="proceso" aria-labelledby="proc-t">
+  <div class="proc-h">
+    <h2 class="sec-t rv" id="proc-t">El proceso</h2>
+    <p class="rv">Siete etapas, de la primera conversación a la casa terminada, bajo una misma dirección.</p>
+  </div>
+  <div class="g">
+    <figure class="stage" aria-hidden="true">
+      <div class="frame" id="frame"></div>
+      <figcaption id="cap"></figcaption>
+    </figure>
+    <ol class="steps" id="steps"></ol>
+  </div>
+  <div class="junto">
+    <p class="hl rv">Las dos socias participan en cada etapa, de la primera conversación a la entrega</p>
+    <p class="s rv">El estudio reúne diseño, gestión y obra bajo una misma dirección y acompaña cada decisión, para que transformar una casa sea una experiencia que se disfrute tanto como el resultado.</p>
+  </div>
+</section>
+
+<section class="g mas">
+  <h2 class="rv">Una red de especialistas</h2>
+  <div class="rv"><p>En cada proyecto, el estudio trabaja con profesionales que lo acompañan de forma constante: paisajistas, iluminadores, ingenieros, asesores en acústica y aislación, ebanistas, talleres artesanales y artistas.</p><p><strong>El estudio los coordina y responde por el resultado final.</strong></p></div>
+  <h2 class="rv">Otros encargos</h2>
+  <div class="rv"><p>El estudio también desarrolla proyectos sin dirección de obra, el equipamiento integral de viviendas nuevas, propiedades destinadas a renta y obra nueva.</p></div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="bgimg"><img src="../assets/img/proyectos/gl10/GL10-11.webp" width="1920" height="1280" alt=""></div>
+  <div class="box rv">
+    <h2 class="hl">Todo proyecto comienza con una conversación</h2>
+    <p class="sub">El estudio diseña viviendas completas en Argentina, España y Estados Unidos.</p>
+    <form id="form" novalidate>
+      <label data-req><span class="fl lbl">Nombre *</span><input type="text" name="nombre" required autocomplete="name"><span class="err">Falta el nombre.</span></label>
+      <label data-req><span class="fl lbl">Email *</span><input type="email" name="email" required autocomplete="email"><span class="err">Falta un email válido.</span></label>
+      <label><span class="fl lbl">Teléfono o WhatsApp <i>(opcional)</i></span><input type="tel" name="tel" autocomplete="tel"></label>
+      <label><span class="fl lbl">Ubicación de la propiedad</span><input type="text" name="ubicacion" placeholder="Barrio y ciudad"></label>
+      <fieldset class="wide">
+        <legend class="fl lbl">¿Qué necesitás?</legend>
+        <div class="chips">
+          <label><input type="radio" name="tipo" value="Reforma integral"><span>Reforma integral</span></label>
+          <label><input type="radio" name="tipo" value="Interiorismo en obra nueva"><span>Interiorismo en obra nueva</span></label>
+          <label><input type="radio" name="tipo" value="Llave en mano"><span>Llave en mano</span></label>
+          <label><input type="radio" name="tipo" value="Otro"><span>Otro</span></label>
+        </div>
+      </fieldset>
+      <label class="wide"><span class="fl lbl">Mensaje</span><textarea name="msg" rows="2"></textarea></label>
+      <label class="chk wide" data-req><input type="checkbox" required> <span>Acepto que el estudio use estos datos para responder la consulta, según la política de privacidad.</span></label>
+      <div class="actions wide">
+        <button class="btn solid" type="submit">Enviar consulta</button>
+        <a class="btn line" href="#" aria-label="Escribir al estudio por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Escribir por WhatsApp</a>
+      </div>
+      <p class="ok wide" id="ok" role="status">Formulario de muestra: en la web final, la consulta llega al estudio.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<a class="wa-float" id="wa" href="#" aria-label="Escribir al estudio por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+
+<footer class="ft">
+  <div class="g" style="padding:0;row-gap:40px">
+    <p class="lema hl">De la idea a la última pieza de mobiliario</p>
+    <div class="col"><span class="lbl">Navegación</span><a href="../proyectos/">Proyectos</a><br><a href="./">Servicios</a><br><a href="#">Estudio</a><br><a href="#contacto">Contacto</a></div>
+    <div class="col"><span class="lbl">Contacto</span>estudio@gl-arquitectura.com.ar<br>WhatsApp [número nuevo]<br><a href="#">Instagram @estudiogl</a></div>
+    <div class="col"><span class="lbl">Estudio</span>Estudio en Buenos Aires.<br>Obras en Argentina, España y Estados Unidos.</div>
+    <div class="legal"><span>© 2026 Gutman + Lehrer Arquitectas</span><span>ES / EN · <a href="#">Privacidad</a></span></div>
+  </div>
+  <div class="giant" aria-hidden="true"><span id="giant">GUTMAN + LEHRER</span></div>
+</footer>
+
+<div class="tune" aria-label="Pruebas del sketch">
+  <label>Títulos <select id="font"><option value="'Bellefair'">Bellefair</option><option value="'Marcellus'">Marcellus</option><option value="'Italiana'">Italiana</option></select></label>
+  <label>Footer <select id="foot">
+    <option value="#4A3B30">Nogal</option><option value="#57553A">Oliva</option><option value="#7E5443">Arcilla</option>
+    <option value="#5F6A5A">Salvia</option><option value="#6B645B">Piedra</option><option value="#2B2B2B">Grafito</option><option value="#4E6B78">Petróleo</option>
+  </select></label>
+</div>
+
+<script>
+{
+  const IMG='../assets/img/';
+  // Las 7 etapas del documento del estudio, en versión corta. [imagen, pie de foto, título, texto]
+  const STEPS=[
+    ['servicios/proceso-01-consulta','Un escritorio antes de la reforma','Consulta inicial','**Todo proyecto comienza con una conversación.** El estudio se toma el tiempo de conocer a quienes van a habitar la casa: su forma de vivir, sus deseos y la idea que tienen de su hogar. Escuchar y observar permite definir juntos las bases del proyecto.'],
+    ['servicios/proceso-02-moodboard','Moodboard de un espacio de bienestar','Visión de diseño','Con moodboards, bocetos e imágenes de referencia, el estudio define la estética, la atmósfera y el funcionamiento de cada ambiente. **Las propuestas se presentan en persona**, con muestras reales de texturas, materiales y terminaciones, para construir una visión compartida.'],
+    ['servicios/proceso-03-planta-render','Planta y visualización del mismo espacio','Anteproyecto','Las ideas se vuelven propuestas concretas: **planos y visualizaciones en 2D y 3D**, alternativas de distribución y una primera selección de mobiliario, materiales y terminaciones. También se define el alcance de los trabajos, para tener una visión global antes de tomar las decisiones definitivas.'],
+    ['servicios/proceso-04-vista','Vista de detalle de un mueble a medida','Desarrollo del proyecto','Con el concepto aprobado, el estudio **trabaja cada detalle**: documentación técnica, mobiliario a medida, iluminación, materiales, terminaciones y equipamiento. Coordina todas las especialidades para que cada elemento funcione y responda a la propuesta del conjunto.'],
+    ['servicios/placeholder-05','Foto a definir','Gestión de compras','El estudio selecciona cada pieza, de los muebles a medida a los textiles, los objetos y el arte. **Trabaja directamente con fabricantes y proveedores**: hace los pedidos, sigue cada entrega y controla su calidad.'],
+    ['servicios/proceso-06-obra','Instalación de carpinterías durante la obra','Dirección y ejecución de obra','El estudio dirige la obra y coordina a contratistas, gremios y proveedores. **Las socias supervisan personalmente cada etapa**, con especial atención a cada detalle constructivo, para que el cliente pueda delegar la complejidad de la obra y vivirla con tranquilidad.'],
+    ['servicios/placeholder-07','Foto a definir','Instalación y entrega final','Se instalan el mobiliario, la iluminación, las cortinas y todo lo que completa el proyecto. Si el cliente lo pide, el estudio ambienta la casa entera: textiles, ropa de cama, objetos, arte y hasta las flores. **La vivienda se entrega lista para habitar desde el primer día.**']
+  ];
+  const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+  const frame=document.getElementById('frame'),cap=document.getElementById('cap'),list=document.getElementById('steps');
+  frame.innerHTML=STEPS.map(([f,c],i)=>`<img src="${IMG}${f}.webp" alt="" ${i?'loading="lazy"':''} class="${i?'':'on'}">`).join('');
+  list.innerHTML=STEPS.map(([f,c,t,p],i)=>`<li class="step${i?'':' on'}" data-i="${i}"><span class="num">${String(i+1).padStart(2,'0')}</span><h3>${esc(t)}</h3><p>${esc(p).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')}</p><figure><div class="ph"><img src="${IMG}${f}.webp" alt="${esc(c)}" loading="lazy"></div><figcaption>${esc(c)}</figcaption></figure></li>`).join('');
+  cap.textContent=STEPS[0][1];
+  const imgs=[...frame.children],steps=[...list.children];
+  const setStep=i=>{imgs.forEach((im,j)=>im.classList.toggle('on',j===i));steps.forEach((s,j)=>s.classList.toggle('on',j===i));cap.textContent=STEPS[i][1]};
+  // Paso activo = el que tiene el texto más cerca del centro de la imagen fija
+  let cur=-1,ptick=0;
+  const pick=()=>{ptick=0;if(!frame||!frame.offsetParent)return;
+    const fr=frame.getBoundingClientRect(),cy=fr.top+fr.height/2;let best=0,bd=1e9;
+    steps.forEach((s,j)=>{const a=s.querySelector('.num').getBoundingClientRect().top,b=s.querySelector('p').getBoundingClientRect().bottom,d=Math.abs((a+b)/2-cy);if(d<bd){bd=d;best=j}});
+    if(best!==cur){cur=best;setStep(best)}};
+  const req=()=>{if(!ptick){ptick=1;requestAnimationFrame(pick)}};
+  addEventListener('scroll',req,{passive:true});addEventListener('resize',req);pick();
+
+  // Header, botón flotante de WhatsApp y entrada de bloques
+  const hd=document.getElementById('hd'),wa=document.getElementById('wa'),contact=document.getElementById('contacto');
+  let last=0,tick=false;
+  const fr=()=>{const y=scrollY,h=innerHeight;hd.classList.toggle('hide',y>200&&y>last);
+    const r=contact.getBoundingClientRect();wa.classList.toggle('on',y>h*.6&&!(r.top<h&&r.bottom>0));last=y;tick=false};
+  addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(fr)}},{passive:true});fr();
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+  // Piezas a medida: tira horizontal (arrastrar, trackpad o flechas)
+  const row=document.getElementById('row');
+  const step=()=>row.children[0].offsetWidth+parseFloat(getComputedStyle(row).columnGap||30);
+  row.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();row.scrollBy({left:step(),behavior:'smooth'})}if(e.key==='ArrowLeft'){e.preventDefault();row.scrollBy({left:-step(),behavior:'smooth'})}});
+  let dx=null,dl=0;
+  row.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dx=e.clientX;dl=row.scrollLeft;row.classList.add('drag')});
+  addEventListener('pointermove',e=>{if(dx!==null)row.scrollLeft=dl-(e.clientX-dx)});
+  addEventListener('pointerup',()=>{if(dx===null)return;dx=null;row.classList.remove('drag');const s=step();row.scrollTo({left:Math.round(row.scrollLeft/s)*s,behavior:'smooth'})});
+
+  // Formulario de muestra
+  const form=document.getElementById('form');
+  form.addEventListener('submit',e=>{e.preventDefault();let ok=true;
+    form.querySelectorAll('[data-req]').forEach(l=>{const inp=l.querySelector('input');const bad=!inp.checkValidity()||(inp.type!=='checkbox'&&!inp.value.trim());l.classList.toggle('bad',bad);if(bad)ok=false});
+    document.getElementById('ok').style.display=ok?'block':'none'});
+
+  // Nombre gigante del footer y panel de pruebas
+  const gi=document.getElementById('giant');
+  const fit=()=>{gi.style.transform='none';gi.style.transform=`scale(${gi.parentElement.clientWidth/gi.offsetWidth})`};
+  new ResizeObserver(fit).observe(gi.parentElement);document.fonts&&document.fonts.ready.then(fit);
+  document.getElementById('font').addEventListener('change',e=>document.documentElement.style.setProperty('--display',e.target.value+', serif'));
+  document.getElementById('foot').addEventListener('change',e=>document.documentElement.style.setProperty('--foot',e.target.value));
+}
+</script>
+</body>
+</html>
