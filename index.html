@@ -7,13 +7,13 @@
 <title>Gutman + Lehrer · Arquitectas</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Marcellus&family=Italiana&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/ficha.css">
 <style>
 /* VOICE: un estudio con treinta años de oficio; habla poco y con frases cortas, la fotografía manda.
    IDEA: una visita a la casa que se acerca de a poco: de la vivienda entera al último objeto («de la idea a la última pieza»).
    PICTURE: portada a pantalla completa con fotos que se funden; un cuadro fijo que pasa de la casa al detalle al bajar.
-   COLOUR and TYPE: los de ficha.css (blanco cálido, casi negro, footer a elegir); Bellefair en mayúsculas, Cormorant 300 para el manifiesto.
+   COLOUR and TYPE: los de ficha.css (blanco cálido, casi negro, footer a elegir); títulos a elegir en mayúsculas, Cormorant 300 para el manifiesto, Instrument Sans para el texto.
    LAYOUT: grilla de 12; mucho aire; ningún párrafo de más de dos líneas. */
 
 /* ---------- Link con flecha fina (propuesta para reemplazar el subrayado) ---------- */
@@ -26,7 +26,7 @@
 .curtain{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:transform 1.25s cubic-bezier(.77,0,.18,1)}
 .curtain.up{transform:translateY(-100%)}
 .curtain .mk{text-align:center;line-height:1}
-.curtain b{display:block;font:400 clamp(26px,3vw,40px)/1 var(--display);letter-spacing:.16em}
+.curtain b{display:block;font:var(--dw) clamp(26px,3vw,40px)/1 var(--display);letter-spacing:.16em}
 .curtain small{display:block;margin-top:12px;font:400 11px/1 var(--sans);letter-spacing:.5em}
 .no-curtain .curtain{display:none}
 
@@ -53,7 +53,7 @@
 .hx .now span{font:italic 300 19px/1.2 var(--serif);letter-spacing:.01em;transition:opacity .6s ease,transform .6s ease}
 .hx .now span.out{opacity:0;transform:translateY(6px)}
 .hx .now:hover .bar{width:64px}
-.hx h1{margin:0;font:400 clamp(44px,7.2vw,124px)/.98 var(--display);text-transform:uppercase;letter-spacing:.015em}
+.hx h1{margin:0;font:var(--dw) clamp(44px,7.2vw,124px)/.98 var(--display);text-transform:uppercase;letter-spacing:.015em}
 
 /* ---------- Manifiesto ---------- */
 .mani{position:relative;padding:clamp(170px,20vw,300px) var(--pad) clamp(170px,20vw,290px);text-align:center}
@@ -73,7 +73,7 @@
 .esc .pin{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding:0 var(--pad);align-items:center}
 .esc .side{grid-column:2 / span 4}
 .esc .bj{margin:0 0 clamp(30px,4.5vh,52px);font-size:17px;line-height:1.55;color:var(--soft);max-width:24em}
-.esc h2{margin:0 0 18px;font:400 clamp(30px,3.2vw,48px)/1.06 var(--display);text-transform:uppercase;letter-spacing:.02em;text-wrap:balance}
+.esc h2{margin:0 0 18px;font:var(--dw) clamp(30px,3.2vw,48px)/1.06 var(--display);text-transform:uppercase;letter-spacing:.02em;text-wrap:balance}
 .esc ol{list-style:none;margin:0;padding:0}
 .esc li{padding:16px 0;border-top:1px solid var(--line);opacity:.3;transition:opacity .5s}
 .esc li.on{opacity:1}
@@ -90,7 +90,7 @@
 
 /* ---------- Proyectos: composición editorial, la foto manda ---------- */
 .pidx{margin-top:clamp(140px,16vw,230px)}
-.pidx > h2{margin:0 0 clamp(50px,6vw,90px);text-align:center;font:400 clamp(30px,3.4vw,50px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
+.pidx > h2{margin:0 0 clamp(50px,6vw,90px);text-align:center;font:var(--dw) clamp(30px,3.4vw,50px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
 .pgrid{row-gap:clamp(70px,9vw,140px)}
 .pj{display:block;text-decoration:none}
 .pj .ph{position:relative;clip-path:inset(12% 0 0 0);transition:clip-path 1.5s cubic-bezier(.77,0,.18,1)}
@@ -111,14 +111,14 @@
 /* ---------- Servicios: tres paneles altos con foto; el que se señala se abre ---------- */
 .svs{margin:clamp(140px,16vw,230px) 0 0;padding:0 var(--pad)}
 .svs .hdr{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:clamp(28px,3vw,44px)}
-.svs .hdr h2{margin:0;font:400 clamp(30px,3.4vw,50px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
+.svs .hdr h2{margin:0;font:var(--dw) clamp(30px,3.4vw,50px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
 .svs .cards{display:flex;gap:var(--gap);height:min(78vh,760px);min-height:480px}
 .sv{position:relative;flex:1 1 0;overflow:hidden;color:var(--bg);text-decoration:none;transition:flex-grow 1.1s cubic-bezier(.77,0,.18,1)}
 .sv img{position:absolute;inset:0;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
 .sv::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.08) 30%,rgba(0,0,0,.62) 100%);transition:opacity .8s}
 .sv .tx{position:absolute;z-index:2;left:clamp(22px,2.4vw,36px);right:clamp(22px,2.4vw,36px);bottom:clamp(24px,2.6vw,40px)}
 .sv .k{display:block;font:500 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:.8}
-.sv h3{margin:14px 0 0;font:400 clamp(26px,2.4vw,38px)/1.05 var(--display);text-transform:uppercase;letter-spacing:.03em;text-wrap:balance}
+.sv h3{margin:14px 0 0;font:var(--dw) clamp(26px,2.4vw,38px)/1.05 var(--display);text-transform:uppercase;letter-spacing:.03em;text-wrap:balance}
 .sv p{margin:0;max-width:26em;font:italic 300 clamp(18px,1.4vw,21px)/1.4 var(--serif);max-height:0;opacity:0;overflow:hidden;transition:max-height .9s cubic-bezier(.77,0,.18,1),opacity .6s,margin .9s}
 .sv .lk{margin-top:6px;opacity:0;transition:opacity .6s .1s}
 .cards:hover .sv{flex-grow:.8}
@@ -142,7 +142,7 @@
 .soc figure:hover .por b{transform:scale(1.06)}
 .por small{position:absolute;left:14px;bottom:12px;font:500 10.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 .soc figcaption{margin-top:16px}
-.soc figcaption strong{display:block;font:400 20px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
+.soc figcaption strong{display:block;font:var(--dw) 20px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
 .soc figcaption span{display:block;margin-top:6px;font-size:14.5px;color:var(--soft)}
 
 /* ---------- Contacto partido ---------- */
@@ -260,7 +260,7 @@
 <section class="ct" id="contacto" aria-labelledby="ct-t">
   <div class="pic"><img src="assets/img/proyectos/gl10/GL10-11.webp" alt="Rincón con sillón verde, biblioteca y hogar" loading="lazy"></div>
   <div class="bx">
-    <h2 class="hl rv" id="ct-t">Todo proyecto comienza con una conversación</h2>
+    <h2 class="hl rv" id="ct-t">Todo empieza con una conversación</h2>
     <p class="sub rv">Reformas integrales, interiorismo en obra nueva y proyectos llave en mano.</p>
     <div class="dir rv">
       <div><span class="lbl">Email</span><a href="mailto:estudio@gl-arquitectura.com.ar">estudio@gl-arquitectura.com.ar</a></div>
@@ -298,7 +298,7 @@
 
 <footer class="ft">
   <div class="g" style="padding:0;row-gap:40px">
-    <p class="lema hl">De la idea a la última pieza de mobiliario</p>
+    <p class="lema hl" id="ft-lema">De la idea a la última pieza de mobiliario</p>
     <div class="col"><span class="lbl">Navegación</span><a href="proyectos/">Proyectos</a><br><a href="servicios/">Servicios</a><br><a href="#">Estudio</a><br><a href="#contacto">Contacto</a></div>
     <div class="col"><span class="lbl">Contacto</span>estudio@gl-arquitectura.com.ar<br>WhatsApp [número nuevo]<br><a href="#">Instagram @estudiogl</a></div>
     <div class="col"><span class="lbl">Estudio</span>Buenos Aires<br>Desde 1996</div>
@@ -308,11 +308,11 @@
 </footer>
 
 <div class="tune" aria-label="Pruebas del sketch">
-  <label>Lema <select id="lemasel"><option value="0">De la idea…</option><option value="1">Del proyecto…</option><option value="2">Principio a fin</option></select></label>
-  <label>Títulos <select id="font"><option value="'Bellefair'">Bellefair</option><option value="'Marcellus'">Marcellus</option><option value="'Italiana'">Italiana</option></select></label>
+  <label>Tono <select id="tono"><option value="sereno">Sereno</option><option value="directo">Directo</option></select></label>
+  <label>Títulos <select id="font"><option value="cormorant">Cormorant</option><option value="bellefair">Bellefair</option><option value="tenor">Tenor Sans</option></select></label>
   <label>Footer <select id="foot">
-    <option value="#4A3B30">Nogal</option><option value="#57553A">Oliva</option><option value="#7E5443">Arcilla</option>
-    <option value="#5F6A5A">Salvia</option><option value="#6B645B">Piedra</option><option value="#2B2B2B">Grafito</option><option value="#4E6B78">Petróleo</option>
+    <option value="#4A3B30">Nogal</option><option value="#7E5443">Arcilla</option>
+    <option value="#6B645B">Piedra</option><option value="#2B2B2B">Grafito</option>
   </select></label>
 </div>
 
@@ -322,8 +322,15 @@
   const im=f=>`${IMG}${f.slice(0,4).toLowerCase()}/${f}.webp`;
   const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-  // Lemas a comparar (A, A original y B)
-  const LEMAS=[['De la idea','a la última pieza','de mobiliario'],['Del proyecto','a la última pieza','de mobiliario'],['Arquitectura','e interiorismo,','de principio a fin']];
+  // Tonos de la home: cambian solo el lema, el manifiesto, el título del contacto y la frase del footer
+  const TONOS={
+    sereno:{lema:['De la idea','a la última pieza','de mobiliario'],man:'Treinta años transformando espacios para vivir mejor. Una búsqueda constante de lo esencial, lo luminoso y lo armónico.',ct:'Todo empieza con una conversación',ft:'De la idea a la última pieza de mobiliario'},
+    directo:{lema:['Arquitectura','e interiorismo,','de principio a fin'],man:'Reformas integrales, interiorismo y proyectos llave en mano, dirigidos personalmente por sus dos socias.',ct:'Cada proyecto empieza con una conversación',ft:'Arquitectura e interiorismo, de principio a fin'}
+  };
+  // Panel de revisión: lo elegido se guarda y se mantiene al pasar de página
+  let PNL={};try{PNL=JSON.parse(localStorage.getItem('gl-panel'))||{}}catch(e){}
+  const keep=()=>{try{localStorage.setItem('gl-panel',JSON.stringify(PNL))}catch(e){}};
+  if(!TONOS[PNL.tono])PNL.tono='sereno';
   // Portada: [foto, nombre, título, ficha]
   const SLIDES=[
     ['GL01-13','Dúplex en Palermo','Un dúplex abierto a la terraza','gl01-duplex-en-palermo'],
@@ -357,16 +364,18 @@
   const slides=document.getElementById('slides');
   slides.innerHTML=SLIDES.map(([f],i)=>`<div class="sl${i?'':' on'}"><img src="${im(f)}" alt="" ${i?'loading="lazy"':'fetchpriority="high"'}></div>`).join('');
   const lema=document.getElementById('lema');
-  const setLema=k=>{lema.setAttribute('aria-label',LEMAS[k].join(' '));lema.innerHTML=LEMAS[k].map((l,i)=>`<span class="ln" aria-hidden="true"><span style="transition-delay:${(.15+i*.16).toFixed(2)}s">${esc(l)}</span></span>`).join('')};
-  setLema(0);
+  const setLema=k=>{const L=TONOS[k].lema;lema.setAttribute('aria-label',L.join(' '));lema.innerHTML=L.map((l,i)=>`<span class="ln" aria-hidden="true"><span style="transition-delay:${(.15+i*.16).toFixed(2)}s">${esc(l)}</span></span>`).join('')};
+  setLema(PNL.tono);
   document.getElementById('escl').innerHTML=ESC.map(([f,s,t,l,op],i)=>`<li class="${i?'':'on'}"><span class="lbl">${esc(s)}</span><h3>${esc(t)}</h3><p>${esc(l)}</p><div class="mimg"><img src="${im(f)}" alt="" loading="lazy" style="object-position:${op}"></div></li>`).join('');
   const frame=document.getElementById('frame');
   frame.innerHTML=ESC.map(([f,s,t,l,op],i)=>`<img src="${im(f)}" alt="" loading="lazy" class="${i?'':'on'}" style="object-position:${op}">`).join('')+'<figcaption id="fcap"></figcaption>';
   document.getElementById('pgrid').innerHTML=PROJ.map(([f,n,b,sl,k,c,mt])=>`<a class="pj ${k} rv" href="${P}${sl}/" style="grid-column:${c};margin-top:${mt}"><div class="ph"><img src="${im(f)}" alt="${esc(n)}" loading="lazy"></div><div class="cp"><span class="nm">${esc(n)}<i></i></span><span class="bo">${esc(b)}</span></div></a>`).join('');
   document.getElementById('cards').innerHTML=SERV.map(([t,p,a,f,op])=>`<a class="sv rv" href="servicios/#${a}"><img src="${im(f)}" alt="" loading="lazy" style="object-position:${op}"><span class="tx"><h3>${esc(t)}</h3><p>${esc(p)}</p><span class="lk">Conocer<i></i></span></span></a>`).join('');
-  const mt=document.getElementById('mt');
-  mt.innerHTML=mt.textContent.split(' ').map(w=>`<span>${esc(w)}</span>`).join(' ');
-  const words=[...mt.children];
+  const mt=document.getElementById('mt');let words=[];
+  const setTono=k=>{const T=TONOS[k];
+    mt.innerHTML=T.man.split(' ').map(w=>`<span>${esc(w)}</span>`).join(' ');words=[...mt.children];
+    document.getElementById('ct-t').textContent=T.ct;document.getElementById('ft-lema').textContent=T.ft};
+  setTono(PNL.tono);
 
   // --- Telón de entrada y arranque de la portada ---
   const hero=document.getElementById('hero'),curtain=document.getElementById('curtain');
@@ -419,9 +428,16 @@
   const gi=document.getElementById('giant');
   const fit=()=>{gi.style.transform='none';gi.style.transform=`scale(${gi.parentElement.clientWidth/gi.offsetWidth})`};
   new ResizeObserver(fit).observe(gi.parentElement);document.fonts&&document.fonts.ready.then(fit);
-  document.getElementById('lemasel').addEventListener('change',e=>{setLema(+e.target.value);hero.classList.remove('go');void hero.offsetWidth;hero.classList.add('go');scrollTo({top:0,behavior:'smooth'})});
-  document.getElementById('font').addEventListener('change',e=>{document.documentElement.style.setProperty('--display',e.target.value+', serif');setTimeout(fit,300)});
-  document.getElementById('foot').addEventListener('change',e=>document.documentElement.style.setProperty('--foot',e.target.value));
+  const FONTS={cormorant:["'Cormorant Garamond'",300],bellefair:["'Bellefair'",400],tenor:["'Tenor Sans'",400]};
+  const R=document.documentElement.style;
+  const setFont=k=>{R.setProperty('--display',FONTS[k][0]+', serif');R.setProperty('--dw',FONTS[k][1]);setTimeout(fit,300)};
+  const sTono=document.getElementById('tono'),sFont=document.getElementById('font'),sFoot=document.getElementById('foot');
+  sTono.value=PNL.tono;
+  if(FONTS[PNL.font]){sFont.value=PNL.font;setFont(PNL.font)}
+  if([...sFoot.options].some(o=>o.value===PNL.foot)){sFoot.value=PNL.foot;R.setProperty('--foot',PNL.foot)}
+  sTono.addEventListener('change',e=>{PNL.tono=e.target.value;keep();setLema(PNL.tono);setTono(PNL.tono);hero.classList.remove('go');void hero.offsetWidth;hero.classList.add('go');scrollTo({top:0,behavior:'smooth'})});
+  sFont.addEventListener('change',e=>{PNL.font=e.target.value;keep();setFont(PNL.font)});
+  sFoot.addEventListener('change',e=>{PNL.foot=e.target.value;keep();R.setProperty('--foot',PNL.foot)});
 }
 </script>
 </body>

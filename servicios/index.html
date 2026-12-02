@@ -7,7 +7,7 @@
 <title>Servicios · Gutman + Lehrer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Marcellus&family=Italiana&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/ficha.css">
 <style>
 /* VOICE: el mismo estudio sobrio de las fichas; acá explica cómo trabaja, sin vender.
@@ -18,7 +18,7 @@
 .hd{background:var(--bg);color:var(--ink)}
 .hd nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
 .ptop{padding:calc(110px + 3vw) var(--pad) 0;text-align:center}
-.ptop h1{margin:0;font:400 clamp(30px,3.4vw,50px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
+.ptop h1{margin:0;font:var(--dw) clamp(30px,3.4vw,50px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
 .lead{padding:clamp(60px,7vw,110px) var(--pad) 0;text-align:center}
 .lead h2{margin:0 auto;max-width:720px;font:300 clamp(32px,3.8vw,54px)/1.14 var(--serif);letter-spacing:.035em;text-transform:uppercase;text-wrap:balance}
 .lead p{margin:34px auto 0;max-width:560px;font-size:18px;line-height:1.6;color:var(--soft)}
@@ -53,7 +53,7 @@
 .step{min-height:58vh;padding:0;display:flex;flex-direction:column;justify-content:flex-start;opacity:.28;transition:opacity .35s}
 .step p strong{font-weight:600;color:var(--ink)}
 .step.on{opacity:1}
-.num{font:400 clamp(40px,3.8vw,58px)/.9 var(--display);color:var(--mute);letter-spacing:.02em}
+.num{font:var(--dw) clamp(40px,3.8vw,58px)/.9 var(--display);color:var(--mute);letter-spacing:.02em}
 .step h3{margin:14px 0 16px;font:600 clamp(28px,2.6vw,38px)/1.08 var(--serif)}
 .step p{margin:0;color:var(--soft);max-width:30em}
 .step figure{display:none}
@@ -63,7 +63,7 @@
 
 /* Red de especialistas y otros encargos */
 .mas{margin-top:clamp(120px,14vw,190px);row-gap:clamp(70px,8vw,110px)}
-.mas h2{grid-column:2 / span 4;margin:0;font:400 clamp(26px,2.4vw,34px)/1.15 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.mas h2{grid-column:2 / span 4;margin:0;font:var(--dw) clamp(26px,2.4vw,34px)/1.15 var(--display);text-transform:uppercase;letter-spacing:.02em}
 .mas div{grid-column:7 / span 5}
 .mas p{margin:0;color:var(--soft)}
 .mas p + p{margin-top:18px}
@@ -210,10 +210,10 @@
 </footer>
 
 <div class="tune" aria-label="Pruebas del sketch">
-  <label>Títulos <select id="font"><option value="'Bellefair'">Bellefair</option><option value="'Marcellus'">Marcellus</option><option value="'Italiana'">Italiana</option></select></label>
+  <label>Títulos <select id="font"><option value="cormorant">Cormorant</option><option value="bellefair">Bellefair</option><option value="tenor">Tenor Sans</option></select></label>
   <label>Footer <select id="foot">
-    <option value="#4A3B30">Nogal</option><option value="#57553A">Oliva</option><option value="#7E5443">Arcilla</option>
-    <option value="#5F6A5A">Salvia</option><option value="#6B645B">Piedra</option><option value="#2B2B2B">Grafito</option><option value="#4E6B78">Petróleo</option>
+    <option value="#4A3B30">Nogal</option><option value="#7E5443">Arcilla</option>
+    <option value="#6B645B">Piedra</option><option value="#2B2B2B">Grafito</option>
   </select></label>
 </div>
 
@@ -274,9 +274,8 @@
   const gi=document.getElementById('giant');
   const fit=()=>{gi.style.transform='none';gi.style.transform=`scale(${gi.parentElement.clientWidth/gi.offsetWidth})`};
   new ResizeObserver(fit).observe(gi.parentElement);document.fonts&&document.fonts.ready.then(fit);
-  document.getElementById('font').addEventListener('change',e=>document.documentElement.style.setProperty('--display',e.target.value+', serif'));
-  document.getElementById('foot').addEventListener('change',e=>document.documentElement.style.setProperty('--foot',e.target.value));
 }
 </script>
+<script src="../assets/js/panel.js"></script>
 </body>
 </html>
