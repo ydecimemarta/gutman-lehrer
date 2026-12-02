@@ -17,12 +17,11 @@
    LAYOUT: grilla de 12; servicios en foto + texto alternados; proceso en dos columnas con imagen fija a la izquierda. */
 .hd{background:var(--bg);color:var(--ink)}
 .hd nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
-.ptop{padding:calc(110px + 3vw) var(--pad) 0;text-align:center}
+.ptop{padding:calc(130px + 4vw) var(--pad) 0;text-align:center}
 .ptop h1{margin:0;font:var(--dw) clamp(30px,3.4vw,50px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
-.lead{padding:clamp(60px,7vw,110px) var(--pad) 0;text-align:center}
-.lead h2{margin:0 auto;max-width:720px;font:300 clamp(32px,3.8vw,54px)/1.14 var(--serif);letter-spacing:.035em;text-transform:uppercase;text-wrap:balance}
-.lead p{margin:34px auto 0;max-width:560px;font-size:18px;line-height:1.6;color:var(--soft)}
-.anchors{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 34px;margin-top:36px}
+.lead{padding:clamp(56px,6vw,90px) var(--pad) clamp(50px,6vw,100px);text-align:center}
+.lead h2{margin:0 auto;max-width:640px;font:300 clamp(24px,2.5vw,34px)/1.3 var(--serif);letter-spacing:.01em;text-wrap:balance}
+.lead p{margin:clamp(44px,4.5vw,64px) auto 0;max-width:560px;font-size:18px;line-height:1.6;color:var(--soft)}
 
 /* Servicios: foto + texto alternados */
 .svc{scroll-margin-top:90px}
@@ -32,7 +31,13 @@
 .svc .txt .bajada{margin:0 0 22px;font:500 19px/1.35 var(--serif);color:var(--ink)}
 .inc{margin:28px 0 0;padding:0;list-style:none;columns:2;column-gap:28px;font-size:15px;line-height:1.5;color:var(--soft)}
 .inc li{break-inside:avoid;padding:6px 0;border-top:1px solid var(--line)}
-.svc .u{display:inline-block;margin-top:26px}
+.svc a.ph{display:block;cursor:pointer}
+.svc a.ph img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.svc a.ph:hover img{transform:scale(1.025)}
+/* Etiqueta «Ver proyecto» que acompaña al mouse sobre una foto con link */
+.cur{position:fixed;left:0;top:0;z-index:60;pointer-events:none;padding:8px 13px 7px;background:rgba(244,242,238,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:var(--ink);font:500 10.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;opacity:0;transition:opacity .25s ease}
+.cur.on{opacity:1}
+@media (hover:none),(pointer:coarse){.cur{display:none}}
 
 /* Piezas a medida */
 .piezas{margin-top:clamp(120px,15vw,200px)}
@@ -40,10 +45,8 @@
 .piezas .bj{margin:0 auto 46px;max-width:520px;text-align:center;font-size:18px;color:var(--soft);padding:0 var(--pad)}
 
 /* Proceso */
-.proc{margin-top:clamp(120px,15vw,200px);background:#E9E4DC;padding:clamp(90px,10vw,150px) 0 clamp(90px,10vw,150px)}
+.proc{margin-top:clamp(120px,15vw,200px);background:#E9E4DC;padding:clamp(90px,10vw,150px) 0 clamp(140px,15vw,240px)}
 .proc-h{text-align:center;padding:0 var(--pad);margin-bottom:clamp(60px,7vw,100px)}
-.proc-h .sec-t{margin-bottom:22px}
-.proc-h p{margin:0 auto;max-width:540px;font-size:18px;color:var(--soft)}
 .stage{grid-column:2 / span 5;position:sticky;top:22vh;margin:0}
 .stage .frame{position:relative;aspect-ratio:4/5;width:min(100%,360px,calc(56vh * .8));margin-left:auto;background:#ddd7ce;overflow:hidden}
 .stage img{position:absolute;inset:0;height:100%;object-fit:cover;opacity:0;transform:scale(1.03);transition:opacity .9s ease,transform 1.6s cubic-bezier(.2,.7,.2,1)}
@@ -57,7 +60,7 @@
 .step h3{margin:14px 0 16px;font:600 clamp(28px,2.6vw,38px)/1.08 var(--serif)}
 .step p{margin:0;color:var(--soft);max-width:30em}
 .step figure{display:none}
-.junto{margin:clamp(60px,7vw,110px) auto 0;max-width:760px;text-align:center;padding:0 var(--pad)}
+.junto{margin:clamp(110px,12vw,200px) auto 0;max-width:760px;text-align:center;padding:0 var(--pad)}
 .junto p.hl{margin:0;font-size:clamp(26px,3vw,42px);line-height:1.2}
 .junto p.s{margin:28px auto 0;max-width:520px;font-size:18px;color:var(--soft)}
 
@@ -93,17 +96,15 @@
 <section class="lead">
   <h2 class="rv">Proyectar, construir y equipar una casa hasta dejarla lista para habitar</h2>
   <p class="rv">El estudio se dedica a proyectos integrales de vivienda. Cada encargo combina las disciplinas que hacen falta, <strong>coordinadas por un mismo equipo y dirigidas por sus socias</strong>. El resultado es una casa coherente en todas sus escalas, de la distribución de los espacios al último objeto.</p>
-  <nav class="anchors rv" aria-label="Servicios"><a class="u" href="#reforma-integral">Reforma integral</a><a class="u" href="#obra-nueva">Interiorismo en obra nueva</a><a class="u" href="#llave-en-mano">Llave en mano</a><a class="u" href="#proceso">El proceso</a></nav>
 </section>
 
 <section class="g svc blk" id="reforma-integral">
-  <div class="ph rv" style="grid-column:1 / span 6"><img src="../assets/img/proyectos/gl01/GL01-01.webp" alt="Escritorio vidriado abierto a una terraza con plantas" loading="lazy"></div>
+  <a class="ph rv" data-cur="Ver proyecto" href="../proyectos/gl01-duplex-en-palermo/" aria-label="Ver proyecto: Dúplex en Palermo" style="grid-column:1 / span 6"><img src="../assets/img/proyectos/gl01/GL01-01.webp" alt="Escritorio vidriado abierto a una terraza con plantas" loading="lazy"></a>
   <div class="txt rv" style="grid-column:8 / span 4">
     <h3 class="it">Reforma integral</h3>
     <p class="bajada">Transformar por completo una vivienda existente.</p>
     <p>El estudio proyecta la nueva distribución, define materiales, iluminación y terminaciones, y <strong>dirige la obra hasta el final</strong>. Coordina a los gremios y administra la ejecución, para que el cliente participe en las decisiones importantes <strong>sin ocuparse del día a día de la obra</strong>.</p>
     <ul class="inc"><li>Relevamiento y proyecto</li><li>Documentación técnica</li><li>Materiales y terminaciones</li><li>Dirección de obra</li><li>Gremios y proveedores</li><li>Equipamiento y ambientación</li></ul>
-    <a class="u" href="../proyectos/gl01-duplex-en-palermo/">Ver proyecto · Dúplex en Palermo</a>
   </div>
 </section>
 
@@ -114,17 +115,16 @@
     <p>Mientras una casa está en construcción es el momento de definir sus interiores. Hacerlo desde el inicio permite resolver a tiempo instalaciones, iluminación, carpinterías y equipamiento, y <strong>evita cambios tardíos</strong>. El estudio trabaja junto al equipo de proyecto y a la dirección de obra para que arquitectura e interiores respondan a una misma idea.</p>
     <ul class="inc"><li>Proyecto de interiores</li><li>Diseño de iluminación</li><li>Carpinterías a medida</li><li>Materiales y terminaciones</li><li>Equipamiento y ambientación</li></ul>
   </div>
-  <div class="ph rv" style="grid-column:7 / span 6"><img src="../assets/img/proyectos/gl06/GL06-01.webp" alt="Living luminoso con sillones de terciopelo naranja" loading="lazy" style="object-position:55% 50%"></div>
+  <a class="ph rv" data-cur="Ver proyecto" href="../proyectos/gl06-piso-en-av-del-libertador/" aria-label="Ver proyecto: Piso en Av. del Libertador" style="grid-column:7 / span 6"><img src="../assets/img/proyectos/gl06/GL06-01.webp" alt="Living luminoso con sillones de terciopelo naranja" loading="lazy" style="object-position:55% 50%"></a>
 </section>
 
 <section class="g svc blk" id="llave-en-mano">
-  <div class="ph rv" style="grid-column:1 / span 6"><img src="../assets/img/proyectos/gl06/GL06-16.webp" alt="Dormitorio armado, con ropa de cama, manta y almohadones" loading="lazy" style="object-position:62% 50%"></div>
+  <a class="ph rv" data-cur="Ver proyecto" href="../proyectos/gl06-piso-en-av-del-libertador/" aria-label="Ver proyecto: Piso en Av. del Libertador" style="grid-column:1 / span 6"><img src="../assets/img/proyectos/gl06/GL06-16.webp" alt="Dormitorio armado, con ropa de cama, manta y almohadones" loading="lazy" style="object-position:62% 50%"></a>
   <div class="txt rv" style="grid-column:8 / span 4">
     <h3 class="it">Llave en mano</h3>
     <p class="bajada">La vivienda, entregada completa.</p>
     <p>El estudio resuelve todo lo necesario para que una casa esté <strong>lista para habitar desde el primer día</strong>. Además del mobiliario y la iluminación, se ocupa de cada elemento de la vida cotidiana y entrega la vivienda armada, ordenada y limpia.</p>
     <ul class="inc"><li>Mobiliario e iluminación</li><li>Cortinas y textiles</li><li>Ropa blanca y de cama</li><li>Vajilla y objetos de uso diario</li><li>Arte y objetos</li><li>Plantas y flores</li><li>Puesta a punto</li><li>Limpieza final</li></ul>
-    <a class="u" href="../proyectos/gl02-piso-en-bajo-belgrano/">Ver proyecto · Piso en Bajo Belgrano</a>
   </div>
 </section>
 
@@ -136,14 +136,13 @@
     <figure><img src="../assets/img/proyectos/gl05/GL05-06.webp" alt="Mesada y estantes de madera en una cocina" draggable="false" loading="lazy"><figcaption>Mesada y estantes · Piso Incas</figcaption></figure>
     <figure><img src="../assets/img/proyectos/gl03/GL03-05.webp" alt="Escritorio y estantes en un dormitorio" draggable="false" loading="lazy"><figcaption>Escritorio y guardado · Piso Olleros</figcaption></figure>
     <figure><img src="../assets/img/proyectos/gl11/GL11-06.webp" alt="Biblioteca iluminada con objetos" draggable="false" loading="lazy"><figcaption>Biblioteca · Living en Casa Villanueva</figcaption></figure>
-    <figure><img src="../assets/img/proyectos/gl01/GL01-32.webp" alt="Pared revestida en tela junto a dos colgantes" draggable="false" loading="lazy"><figcaption>Pared tapizada · Dúplex en Palermo</figcaption></figure>
+    <figure><div class="ph fade"><img src="../assets/img/proyectos/gl05/GL05-08.webp" alt="Pieza de madera del lavadero con el tendedero oculto" draggable="false" loading="lazy"><img src="../assets/img/proyectos/gl05/GL05-09.webp" alt="" aria-hidden="true" draggable="false" loading="lazy"></div><figcaption>Lavadero con tendedero oculto · Piso Incas</figcaption></figure>
   </div>
 </section>
 
 <section class="proc" id="proceso" aria-labelledby="proc-t">
   <div class="proc-h">
     <h2 class="sec-t rv" id="proc-t">El proceso</h2>
-    <p class="rv">Siete etapas, de la primera conversación a la casa terminada, bajo una misma dirección.</p>
   </div>
   <div class="g">
     <figure class="stage" aria-hidden="true">
@@ -196,6 +195,7 @@
 </section>
 </main>
 
+<div class="cur" id="cur" aria-hidden="true">Ver proyecto</div>
 <a class="wa-float" id="wa" href="#" aria-label="Escribir al estudio por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
 
 <footer class="ft">
@@ -263,6 +263,16 @@
   row.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dx=e.clientX;dl=row.scrollLeft;row.classList.add('drag')});
   addEventListener('pointermove',e=>{if(dx!==null)row.scrollLeft=dl-(e.clientX-dx)});
   addEventListener('pointerup',()=>{if(dx===null)return;dx=null;row.classList.remove('drag');const s=step();row.scrollTo({left:Math.round(row.scrollLeft/s)*s,behavior:'smooth'})});
+
+  // Etiqueta que sigue al mouse sobre las fotos con link
+  const lbl=document.getElementById('cur');let cx=0,cy=0,tx=0,ty=0,raf=0;
+  const loop=()=>{cx+=(tx-cx)*.22;cy+=(ty-cy)*.22;lbl.style.transform=`translate(${cx+16}px,${cy+18}px)`;raf=Math.abs(tx-cx)+Math.abs(ty-cy)>.3?requestAnimationFrame(loop):0};
+  document.querySelectorAll('[data-cur]').forEach(a=>{
+    a.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse')return;lbl.textContent=a.dataset.cur;cx=tx=e.clientX;cy=ty=e.clientY;lbl.style.transform=`translate(${cx+16}px,${cy+18}px)`;lbl.classList.add('on')});
+    a.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;tx=e.clientX;ty=e.clientY;lbl.classList.add('on');if(!raf)raf=requestAnimationFrame(loop)});
+    a.addEventListener('pointerleave',()=>lbl.classList.remove('on'));
+  });
+  addEventListener('scroll',()=>lbl.classList.remove('on'),{passive:true});
 
   // Formulario de muestra
   const form=document.getElementById('form');
