@@ -323,7 +323,6 @@
 </footer>
 
 <div class="tune" aria-label="Pruebas del sketch">
-  <label>Tono <select id="tono"><option value="sereno">Sereno</option><option value="directo">Directo</option></select></label>
   <label>Títulos <select id="font"><option value="cormorant">Cormorant</option><option value="bellefair">Bellefair</option><option value="tenor">Tenor Sans</option></select></label>
   <label>Footer <select id="foot">
     <option value="#4A3B30">Nogal</option><option value="#7E5443">Arcilla</option>
@@ -346,6 +345,8 @@
   let PNL={};try{PNL=JSON.parse(localStorage.getItem('gl-panel'))||{}}catch(e){}
   const keep=()=>{try{localStorage.setItem('gl-panel',JSON.stringify(PNL))}catch(e){}};
   if(!TONOS[PNL.tono])PNL.tono='sereno';
+  // Texto inicial definitivo (correcciones de las socias, dic. 2026): versión «Tono directo», solo en la portada
+  const LEMA=TONOS.directo.lema;
   // Portada: [foto, nombre, título, ficha]
   // Elegidas por Marti en «Fotos del hero» (ver claude/home-web.md)
   const SLIDES=[
@@ -358,7 +359,7 @@
   const ESC=[
     ['GL01-38','Arquitectura','La casa','La distribución, la luz y la obra, resueltas como un todo.','50% 50%'],
     ['GL06-14','Interiorismo','El ambiente','Materiales, iluminación y terminaciones pensados para cada forma de vivir.','50% 50%'],
-    ['GL02-05','Piezas a medida','El mueble','Cuando un espacio lo pide, el estudio diseña muebles y carpinterías propios.','50% 50%'],
+    ['GL02-05','Piezas a medida','El mueble','Cuando un espacio lo pide, el estudio diseña muebles y equipamiento propios.','50% 50%'],
     ['GL06-16','Llave en mano','La casa habitada','La vivienda entregada completa: hasta la vajilla, la ropa blanca y las flores.','62% 50%']
   ];
   // Proyectos: [foto, título, barrio, ficha, módulo (w ancha / v vertical), columnas, margen superior]
@@ -381,8 +382,8 @@
   const slides=document.getElementById('slides');
   slides.innerHTML=SLIDES.map(([f],i)=>`<div class="sl${i?'':' on'}"><img src="${im(f)}" alt="" ${i?'loading="lazy"':'fetchpriority="high"'}></div>`).join('');
   const lema=document.getElementById('lema');
-  const setLema=k=>{const L=TONOS[k].lema;lema.setAttribute('aria-label',L.join(' '));lema.innerHTML=L.map((l,i)=>`<span class="ln" aria-hidden="true"><span style="transition-delay:${(.15+i*.16).toFixed(2)}s">${esc(l)}</span></span>`).join('')};
-  setLema(PNL.tono);
+  const setLema=()=>{const L=LEMA;lema.setAttribute('aria-label',L.join(' '));lema.innerHTML=L.map((l,i)=>`<span class="ln" aria-hidden="true"><span style="transition-delay:${(.15+i*.16).toFixed(2)}s">${esc(l)}</span></span>`).join('')};
+  setLema();
   document.getElementById('escl').innerHTML=ESC.map(([f,s,t,l,op],i)=>`<li class="${i?'':'on'}"><span class="lbl">${esc(t)}</span><h3>${esc(s)}</h3><p>${esc(l)}</p><div class="mimg"><img src="${im(f)}" alt="" loading="lazy" style="object-position:${op}"></div></li>`).join('');
   const frame=document.getElementById('frame');
   frame.innerHTML=ESC.map(([f,s,t,l,op],i)=>`<img src="${im(f)}" alt="" loading="lazy" class="${i?'':'on'}" style="object-position:${op}">`).join('')+'<figcaption id="fcap"></figcaption>';
@@ -392,7 +393,7 @@
   const setTono=k=>{const T=TONOS[k];
     mt.innerHTML=T.man.split(' ').map(w=>`<span>${esc(w)}</span>`).join(' ');words=[...mt.children];
     document.getElementById('ct-t').textContent=T.ct;document.getElementById('ft-lema').textContent=T.ft};
-  setTono(PNL.tono);
+  setTono('sereno');
 
   // --- Links que ruedan ---
   document.querySelectorAll('.lk').forEach(a=>{const t=a.textContent.trim();a.innerHTML=`<span class="roll"><b>${esc(t)}</b><b aria-hidden="true">${esc(t)}</b></span>`});
@@ -451,11 +452,9 @@
   const FONTS={cormorant:["'Cormorant Garamond'",300],bellefair:["'Bellefair'",400],tenor:["'Tenor Sans'",400]};
   const R=document.documentElement.style;
   const setFont=k=>{R.setProperty('--display',FONTS[k][0]+', serif');R.setProperty('--dw',FONTS[k][1]);setTimeout(fit,300)};
-  const sTono=document.getElementById('tono'),sFont=document.getElementById('font'),sFoot=document.getElementById('foot');
-  sTono.value=PNL.tono;
+  const sFont=document.getElementById('font'),sFoot=document.getElementById('foot');
   if(FONTS[PNL.font]){sFont.value=PNL.font;setFont(PNL.font)}
   if([...sFoot.options].some(o=>o.value===PNL.foot)){sFoot.value=PNL.foot;R.setProperty('--foot',PNL.foot)}
-  sTono.addEventListener('change',e=>{PNL.tono=e.target.value;keep();setLema(PNL.tono);setTono(PNL.tono);hero.classList.remove('go');void hero.offsetWidth;hero.classList.add('go');scrollTo({top:0,behavior:'smooth'})});
   sFont.addEventListener('change',e=>{PNL.font=e.target.value;keep();setFont(PNL.font)});
   sFoot.addEventListener('change',e=>{PNL.foot=e.target.value;keep();R.setProperty('--foot',PNL.foot)});
 }

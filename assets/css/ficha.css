@@ -277,3 +277,10 @@ fieldset{border:0;margin:0;padding:0}
   .mats li{grid-column:span 3 !important;margin-top:0 !important}
   .creds div{grid-column:span 3 !important;margin-top:0 !important}
 }
+
+/* ---------- Epígrafes y video (correcciones dic. 2026) ---------- */
+.epi{margin:14px 0 0;font-size:15px;line-height:1.45;color:var(--soft);max-width:30em}
+.par + .epi{padding:0 var(--pad)}
+figure.ph-f{margin:0}
+.vid{padding:0}
+.vid video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#e6e2db}
