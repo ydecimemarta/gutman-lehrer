@@ -281,7 +281,12 @@
   <div class="bx">
     <h2 class="hl rv" id="ct-t">Todo empieza con una conversación</h2>
     <p class="sub rv">Reformas integrales, interiorismo en obra nueva y proyectos llave en mano.</p>
-    <form id="form" class="rv" novalidate>
+    <div class="actions ct-go rv">
+        <a class="btn solid" href="https://wa.me/5491157008479?text=Hola%2C%20les%20escribo%20desde%20la%20web%20de%20Gutman%20%2B%20Lehrer." target="_blank" rel="noopener" aria-label="Escribir al estudio por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa-i"/></svg>Escribir por WhatsApp</a>
+        <a class="btn line" href="mailto:estudio@gl-arquitectura.com.ar">Escribir un mail</a>
+      </div>
+    <!-- Formulario oculto hasta conectarlo a un servicio de envío (15/12/2026). Para mostrarlo: sacar «hidden». -->
+    <form id="form" class="rv" novalidate hidden>
       <label data-req><span class="fl lbl">Nombre *</span><input type="text" name="nombre" required autocomplete="name"><span class="err">Falta el nombre.</span></label>
       <label data-req><span class="fl lbl">Email *</span><input type="email" name="email" required autocomplete="email"><span class="err">Falta un email válido.</span></label>
       <label><span class="fl lbl">Teléfono o WhatsApp <i>(opcional)</i></span><input type="tel" name="tel" autocomplete="tel"></label>
