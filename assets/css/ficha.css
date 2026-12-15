@@ -216,9 +216,13 @@ fieldset{border:0;margin:0;padding:0}
 .btn.line:hover{background:var(--ink);color:var(--bg)}
 .btn svg{width:18px;height:18px;flex:none}
 .ok{display:none;margin:0;font-size:14.5px;color:var(--soft)}
-.wa-float{border-radius:4px;position:fixed;right:18px;bottom:18px;z-index:55;display:flex;align-items:center;gap:10px;min-height:50px;padding:0 18px 0 14px;background:var(--ink);color:var(--bg);text-decoration:none;font:500 12.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;box-shadow:0 8px 24px rgba(0,0,0,.18);opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .4s,transform .4s}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:55;display:flex;align-items:center;height:48px;min-width:48px;padding:0 14px;border-radius:999px;background:rgba(244,242,238,.72);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);border:.5px solid rgba(20,20,20,.14);box-shadow:0 1px 2px rgba(0,0,0,.05),0 10px 30px rgba(0,0,0,.10);color:var(--ink);text-decoration:none;font:500 14px/1 var(--sans);letter-spacing:0;opacity:0;transform:scale(.9);pointer-events:none;transition:opacity .4s ease,transform .5s cubic-bezier(.2,.8,.2,1),background .3s ease}
 .wa-float.on{opacity:1;transform:none;pointer-events:auto}
-.wa-float svg{width:20px;height:20px}
+.wa-float svg{width:20px;height:20px;flex:none}
+.wa-float span{display:inline-block;max-width:0;margin-left:0;overflow:hidden;white-space:nowrap;opacity:0;transition:max-width .45s cubic-bezier(.2,.8,.2,1),margin-left .45s cubic-bezier(.2,.8,.2,1),opacity .3s ease}
+@media (hover:hover){.wa-float:hover,.wa-float:focus-visible{background:rgba(250,249,246,.9)}.wa-float:hover span,.wa-float:focus-visible span{max-width:90px;margin-left:9px;opacity:1}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.wa-float{background:rgba(244,242,238,.97)}}
+@media (prefers-reduced-motion:reduce){.wa-float,.wa-float span{transition:opacity .2s ease}.wa-float{transform:none}}
 
 /* ---------- Footer ---------- */
 .ft{background:var(--foot);color:var(--on-foot);padding:clamp(60px,8vw,110px) var(--pad) 0;overflow:hidden;transition:background .5s}
