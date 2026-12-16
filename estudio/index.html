@@ -18,6 +18,7 @@
 .ptop{padding:calc(150px + 5vw) var(--pad) 0;text-align:center}
 .ptop h1{margin:0;font:500 11.5px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.16em;color:var(--mute)}
 .lead{padding:clamp(28px,3vw,40px) var(--pad) clamp(70px,8vw,120px);text-align:center}
+.lead p{margin:clamp(44px,4.5vw,64px) auto 0;max-width:560px;font-size:18px;line-height:1.6;color:var(--soft)}
 .lead h2{margin:0 auto;max-width:780px;font:var(--dw) clamp(32px,3.8vw,54px)/1.14 var(--display);letter-spacing:.035em;text-transform:uppercase;text-wrap:balance}
 
 /* Foto plena con parallax suave */
@@ -36,15 +37,6 @@
 .soc .txt .lbl{display:block;margin-bottom:22px}
 .soc h2{margin:0;font:var(--dw) clamp(30px,3.2vw,48px)/1.08 var(--display);text-transform:uppercase}
 .soc .txt p{margin:26px 0 0;font-size:18px;line-height:1.6;color:var(--soft);max-width:26em}
-.soc .duo{grid-column:7 / span 6;display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
-.soc figure{margin:0}
-.soc figure:nth-child(2){margin-top:clamp(50px,7vw,110px)}
-.por{position:relative;aspect-ratio:4/5;overflow:hidden;background:#E3DED6;display:grid;place-items:center}
-.por b{font:300 clamp(60px,7vw,120px)/1 var(--serif);color:rgba(20,20,20,.16)}
-.por small{position:absolute;left:14px;bottom:12px;font:500 10.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
-.soc figcaption{margin-top:16px}
-.soc figcaption strong{display:block;font:var(--dw) 20px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
-.soc figcaption span{display:block;margin-top:6px;font-size:14.5px;color:var(--soft)}
 
 /* Cierre: cómo trabaja */
 .modo{margin:clamp(140px,16vw,230px) auto 0;max-width:760px;padding:0 var(--pad);text-align:center}
@@ -52,11 +44,36 @@
 .modo p.s{margin:30px auto 0;max-width:540px;font-size:18px;line-height:1.6;color:var(--soft)}
 
 @media (max-width:860px){
-  .soc .txt,.soc .duo{grid-column:1 / -1}
-  .soc .duo{margin-top:50px}
+  .soc .txt,.soc .sfoto{grid-column:1 / -1}
 }
-@media (max-width:560px){.soc .duo{gap:12px}.plena{height:clamp(320px,58vh,500px)}}
+@media (max-width:560px){.plena{height:clamp(320px,58vh,500px)}}
 @media (prefers-reduced-motion:reduce){.plena img{transform:none!important}}
+.soc .sfoto{grid-column:7 / span 5;margin:0}
+.soc .sfoto .ph{aspect-ratio:1199/1312}
+.soc .sfoto img{height:100%;object-fit:cover}
+.soc figcaption{margin-top:16px}
+.soc figcaption strong{display:block;font:var(--dw) 20px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
+.soc figcaption span{display:block;margin-top:6px;font-size:14.5px;color:var(--soft)}
+@media (max-width:860px){.soc .sfoto{grid-column:1 / -1;margin-top:50px;max-width:560px}}
+/* Par de fotos a la misma altura */
+.par{display:flex;gap:var(--gap);padding:0 var(--pad);margin-top:clamp(70px,8vw,120px)}
+.par figure{margin:0}
+.par img{height:auto}
+@media (max-width:700px){.par{flex-direction:column}}
+/* Equipo: texto y dos retratos chicos */
+.equipo{margin-top:clamp(90px,10vw,150px);align-items:center}
+.equipo p{grid-column:2 / span 4;margin:0;font-size:18px;line-height:1.6;color:var(--soft)}
+.equipo figure{margin:0}
+.equipo .ph{aspect-ratio:3/4}
+.equipo img{height:100%;object-fit:cover}
+.equipo .a{grid-column:7 / span 2}
+.equipo .b{grid-column:9 / span 2;margin-top:clamp(40px,5vw,80px)}
+.equipo .c{grid-column:11 / span 2}
+.equipo figcaption{margin-top:12px}
+.equipo figcaption strong{display:block;font:var(--dw) 17px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
+.equipo figcaption span{display:block;margin-top:4px;font-size:13.5px;color:var(--soft)}
+@media (max-width:860px){.equipo{display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:var(--gap)}.equipo p{grid-column:1 / -1;margin-bottom:36px}}
+@media (max-width:700px){.g.equipo > figure{grid-column:auto !important}}
 </style>
 </head>
 <body>
@@ -69,10 +86,11 @@
 <section class="ptop"><h1 class="rv">Estudio</h1></section>
 
 <section class="lead">
-  <h2 class="rv">La síntesis como camino hacia una arquitectura honesta y funcional</h2>
+  <h2 class="rv">Espacios a la medida de quienes los viven</h2>
+  <p class="rv">Gutman + Lehrer es un estudio de arquitectura e interiorismo de Buenos Aires. Desde 1996 proyecta y dirige reformas integrales, interiores de obra nueva y viviendas llave en mano, de la idea a la última pieza de mobiliario.</p>
 </section>
 
-<figure class="plena"><img id="plx" src="../assets/img/proyectos/gl01/GL01-16.webp" alt="Living sereno y luminoso, con sillones claros frente a un ventanal" width="1920" height="1280"></figure>
+<figure class="plena"><img id="plx" src="../assets/img/proyectos/gl02/GL02-15.webp" alt="Estar con sillones giratorios, mesas bajas y obra de arte sobre el muro de la chimenea" width="1920" height="1280"></figure>
 
 <section class="filo">
   <p class="rv"><strong>Cada espacio se piensa a partir de quienes lo van a habitar.</strong> No hay un estilo impuesto: el proyecto parte de los deseos, las necesidades y las posibilidades reales de cada cliente.</p>
@@ -84,15 +102,23 @@
     <h2 id="soc-t">Buenos Aires, desde 1996</h2>
     <p>Giselle Gutman y Mariana Lehrer fundaron el estudio después de trabajar en Europa, con una misma manera de entender la arquitectura. Desde entonces desarrollaron más de cien proyectos de vivienda.</p>
   </div>
-  <div class="duo">
-    <figure class="rv"><div class="por"><b>G</b><small>Retrato · sesión pendiente</small></div><figcaption><strong>Giselle Gutman</strong><span>Arquitecta (UBA) · Socia fundadora</span></figcaption></figure>
-    <figure class="rv"><div class="por"><b>M</b><small>Retrato · sesión pendiente</small></div><figcaption><strong>Mariana Lehrer</strong><span>Arquitecta (UBA) · Socia fundadora</span></figcaption></figure>
-  </div>
+  <figure class="sfoto rv"><div class="ph"><img src="../assets/img/estudio/socias.webp" width="1199" height="1312" alt="Giselle Gutman y Mariana Lehrer en el estudio, junto a una biblioteca con muestras de materiales" loading="lazy"></div><figcaption><strong>Giselle Gutman y Mariana Lehrer</strong><span>Arquitectas (UBA) · Socias fundadoras</span></figcaption></figure>
 </section>
 
 <section class="modo">
   <p class="hl rv">Las dos socias dirigen cada proyecto, del primer boceto a la entrega</p>
-  <p class="s rv">Las acompañan un equipo propio y una red estable de especialistas: paisajistas, iluminadores, ingenieros, ebanistas, talleres artesanales y artistas.</p>
+</section>
+
+<div class="par">
+  <figure class="rv" style="flex:.75"><div class="ph"><img src="../assets/img/estudio/estudio-escritorio.webp" width="1086" height="1448" alt="Una de las socias dibuja sobre un plano, con muestras de madera, piedra y tela sobre el escritorio" loading="lazy"></div></figure>
+  <figure class="rv" style="flex:1.5"><div class="ph"><img src="../assets/img/proyectos/gl02/GL02-13.webp" width="1920" height="1280" alt="Dormitorio con vista a los árboles; una de las socias está por cruzar la puerta del vestidor" loading="lazy"></div></figure>
+</div>
+
+<section class="g equipo">
+  <p class="rv">Las acompañan un equipo propio y una red estable de especialistas: paisajistas, iluminadores, ingenieros, ebanistas, talleres artesanales y artistas.</p>
+  <figure class="rv a"><div class="ph"><img src="../assets/img/estudio/estudio-equipo.webp" width="1086" height="1448" alt="Marina, del equipo de proyecto del estudio, sentada en una silla canasto" loading="lazy"></div><figcaption><strong>Marina</strong><span>Equipo de proyecto</span></figcaption></figure>
+  <figure class="rv b"><div class="ph"><img src="../assets/img/estudio/estudio-taller.webp" width="1086" height="1448" alt="La mano de un ebanista sobre una tabla de madera oscura, en el taller" loading="lazy"></div></figure>
+  <figure class="rv c"><div class="ph"><img src="../assets/img/estudio/estudio-iluminacion.webp" width="1086" height="1448" alt="Un colaborador ajusta una lámpara colgante" loading="lazy"></div></figure>
 </section>
 
 <section class="contact" id="contacto">
