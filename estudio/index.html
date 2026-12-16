@@ -59,6 +59,16 @@
 .par figure{margin:0}
 .par img{height:auto}
 @media (max-width:700px){.par{flex-direction:column}}
+/* Equipo: texto y dos retratos chicos */
+.equipo{margin-top:clamp(90px,10vw,150px);align-items:center}
+.equipo p{grid-column:2 / span 4;margin:0;font-size:18px;line-height:1.6;color:var(--soft)}
+.equipo figure{margin:0}
+.equipo .ph{aspect-ratio:3/4}
+.equipo img{height:100%;object-fit:cover}
+.equipo .a{grid-column:7 / span 2}
+.equipo .b{grid-column:9 / span 2;margin-top:clamp(40px,5vw,80px)}
+@media (max-width:860px){.equipo{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--gap)}.equipo p{grid-column:1 / -1;margin-bottom:36px}}
+@media (max-width:700px){.g.equipo > figure{grid-column:auto !important}}
 </style>
 </head>
 <body>
@@ -91,13 +101,18 @@
 
 <section class="modo">
   <p class="hl rv">Las dos socias dirigen cada proyecto, del primer boceto a la entrega</p>
-  <p class="s rv">Las acompañan un equipo propio y una red estable de especialistas: paisajistas, iluminadores, ingenieros, ebanistas, talleres artesanales y artistas.</p>
 </section>
 
 <div class="par">
   <figure class="rv" style="flex:.75"><div class="ph"><img src="../assets/img/estudio/estudio-escritorio.webp" width="1086" height="1448" alt="Una de las socias dibuja sobre un plano, con muestras de madera, piedra y tela sobre el escritorio" loading="lazy"></div></figure>
   <figure class="rv" style="flex:1.5"><div class="ph"><img src="../assets/img/proyectos/gl02/GL02-13.webp" width="1920" height="1280" alt="Dormitorio con vista a los árboles; una de las socias está por cruzar la puerta del vestidor" loading="lazy"></div></figure>
 </div>
+
+<section class="g equipo">
+  <p class="rv">Las acompañan un equipo propio y una red estable de especialistas: paisajistas, iluminadores, ingenieros, ebanistas, talleres artesanales y artistas.</p>
+  <figure class="rv a"><div class="ph"><img src="../assets/img/estudio/estudio-socia-muestras.webp" width="1086" height="1448" alt="Una de las socias elige muestras de piedra y tela en su escritorio" loading="lazy"></div></figure>
+  <figure class="rv b"><div class="ph"><img src="../assets/img/estudio/estudio-equipo.webp" width="1086" height="1448" alt="Retrato de una integrante del equipo del estudio" loading="lazy"></div></figure>
+</section>
 
 <section class="contact" id="contacto">
   <div class="bgimg"><img src="../assets/img/proyectos/gl02/GL02-03.webp" width="1920" height="1280" alt=""></div>
