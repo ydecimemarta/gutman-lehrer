@@ -36,15 +36,6 @@
 .soc .txt .lbl{display:block;margin-bottom:22px}
 .soc h2{margin:0;font:var(--dw) clamp(30px,3.2vw,48px)/1.08 var(--display);text-transform:uppercase}
 .soc .txt p{margin:26px 0 0;font-size:18px;line-height:1.6;color:var(--soft);max-width:26em}
-.soc .duo{grid-column:7 / span 6;display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
-.soc figure{margin:0}
-.soc figure:nth-child(2){margin-top:clamp(50px,7vw,110px)}
-.por{position:relative;aspect-ratio:4/5;overflow:hidden;background:#E3DED6;display:grid;place-items:center}
-.por b{font:300 clamp(60px,7vw,120px)/1 var(--serif);color:rgba(20,20,20,.16)}
-.por small{position:absolute;left:14px;bottom:12px;font:500 10.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
-.soc figcaption{margin-top:16px}
-.soc figcaption strong{display:block;font:var(--dw) 20px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
-.soc figcaption span{display:block;margin-top:6px;font-size:14.5px;color:var(--soft)}
 
 /* Cierre: cómo trabaja */
 .modo{margin:clamp(140px,16vw,230px) auto 0;max-width:760px;padding:0 var(--pad);text-align:center}
@@ -52,11 +43,17 @@
 .modo p.s{margin:30px auto 0;max-width:540px;font-size:18px;line-height:1.6;color:var(--soft)}
 
 @media (max-width:860px){
-  .soc .txt,.soc .duo{grid-column:1 / -1}
-  .soc .duo{margin-top:50px}
+  .soc .txt,.soc .sfoto{grid-column:1 / -1}
 }
-@media (max-width:560px){.soc .duo{gap:12px}.plena{height:clamp(320px,58vh,500px)}}
+@media (max-width:560px){.plena{height:clamp(320px,58vh,500px)}}
 @media (prefers-reduced-motion:reduce){.plena img{transform:none!important}}
+.soc .sfoto{grid-column:7 / span 5;margin:0}
+.soc .sfoto .ph{aspect-ratio:1199/1312}
+.soc .sfoto img{height:100%;object-fit:cover}
+.soc figcaption{margin-top:16px}
+.soc figcaption strong{display:block;font:var(--dw) 20px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
+.soc figcaption span{display:block;margin-top:6px;font-size:14.5px;color:var(--soft)}
+@media (max-width:860px){.soc .sfoto{grid-column:1 / -1;margin-top:50px;max-width:560px}}
 </style>
 </head>
 <body>
@@ -84,10 +81,7 @@
     <h2 id="soc-t">Buenos Aires, desde 1996</h2>
     <p>Giselle Gutman y Mariana Lehrer fundaron el estudio después de trabajar en Europa, con una misma manera de entender la arquitectura. Desde entonces desarrollaron más de cien proyectos de vivienda.</p>
   </div>
-  <div class="duo">
-    <figure class="rv"><div class="por"><b>G</b><small>Retrato · sesión pendiente</small></div><figcaption><strong>Giselle Gutman</strong><span>Arquitecta (UBA) · Socia fundadora</span></figcaption></figure>
-    <figure class="rv"><div class="por"><b>M</b><small>Retrato · sesión pendiente</small></div><figcaption><strong>Mariana Lehrer</strong><span>Arquitecta (UBA) · Socia fundadora</span></figcaption></figure>
-  </div>
+  <figure class="sfoto rv"><div class="ph"><img src="../assets/img/estudio/socias.webp" width="1199" height="1312" alt="Giselle Gutman y Mariana Lehrer en el estudio, junto a una biblioteca con muestras de materiales" loading="lazy"></div><figcaption><strong>Giselle Gutman y Mariana Lehrer</strong><span>Arquitectas (UBA) · Socias fundadoras</span></figcaption></figure>
 </section>
 
 <section class="modo">
