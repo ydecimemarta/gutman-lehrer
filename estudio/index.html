@@ -69,6 +69,9 @@
 .equipo .a{grid-column:7 / span 2}
 .equipo .b{grid-column:9 / span 2;margin-top:clamp(40px,5vw,80px)}
 .equipo .c{grid-column:11 / span 2}
+.equipo figcaption{margin-top:12px}
+.equipo figcaption strong{display:block;font:var(--dw) 17px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
+.equipo figcaption span{display:block;margin-top:4px;font-size:13.5px;color:var(--soft)}
 @media (max-width:860px){.equipo{display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:var(--gap)}.equipo p{grid-column:1 / -1;margin-bottom:36px}}
 @media (max-width:700px){.g.equipo > figure{grid-column:auto !important}}
 </style>
@@ -113,7 +116,7 @@
 
 <section class="g equipo">
   <p class="rv">Las acompañan un equipo propio y una red estable de especialistas: paisajistas, iluminadores, ingenieros, ebanistas, talleres artesanales y artistas.</p>
-  <figure class="rv a"><div class="ph"><img src="../assets/img/estudio/estudio-equipo.webp" width="1086" height="1448" alt="Retrato de una integrante del equipo del estudio" loading="lazy"></div></figure>
+  <figure class="rv a"><div class="ph"><img src="../assets/img/estudio/estudio-equipo.webp" width="1086" height="1448" alt="Marina, del equipo de proyecto del estudio, sentada en una silla canasto" loading="lazy"></div><figcaption><strong>Marina</strong><span>Equipo de proyecto</span></figcaption></figure>
   <figure class="rv b"><div class="ph"><img src="../assets/img/estudio/estudio-taller.webp" width="1086" height="1448" alt="La mano de un ebanista sobre una tabla de madera oscura, en el taller" loading="lazy"></div></figure>
   <figure class="rv c"><div class="ph"><img src="../assets/img/estudio/estudio-iluminacion.webp" width="1086" height="1448" alt="Un colaborador ajusta una lámpara colgante" loading="lazy"></div></figure>
 </section>
