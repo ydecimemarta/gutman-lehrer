@@ -2,6 +2,7 @@
 // Lee los datos de la página en <script type="application/json" id="ficha-data"> y la carpeta de fotos en <body data-img>.
 {
   const D=JSON.parse(document.getElementById('ficha-data').textContent);
+  const EN=document.documentElement.lang==='en';
   const IMG=document.body.dataset.img;
 
   // Portada: palabras escalonadas
@@ -66,8 +67,8 @@
   const size=()=>{const wr=cmp.parentElement,cs=getComputedStyle(wr),side=cs.flexDirection==='row'&&tabs.offsetWidth?tabs.offsetWidth+parseFloat(cs.columnGap):0,maxW=wr.clientWidth-side,maxH=innerHeight*.82;let w=Math.min(maxW,maxH*pr.r);cmp.style.width=w+'px';cmp.style.height=(w/pr.r)+'px'};
   const setPair=i=>{
     pr=pairs[i];
-    imgA.src=`${IMG}${pr.a}.webp`;imgA.alt=`${pr.name}, antes de la reforma`;
-    imgB.src=`${IMG}${pr.b}.webp`;imgB.alt=`${pr.name}, después de la reforma`;
+    imgA.src=`${IMG}${pr.a}.webp`;imgA.alt=`${pr.name}, ${EN?'before the renovation':'antes de la reforma'}`;
+    imgB.src=`${IMG}${pr.b}.webp`;imgB.alt=`${pr.name}, ${EN?'after the renovation':'después de la reforma'}`;
     [...tabs.children].forEach((t,j)=>t.setAttribute('aria-selected',j===i));
     rng.value=50;slide();size();
   };

@@ -1,0 +1,77 @@
+# Home (index.html). Los textos del <script> están entre comillas simples en el HTML.
+
+# ---------- Portada: lema (en tres líneas) y textos de los tonos
+ES: Portada
+EN: Introduction
+ES: Arquitectura
+EN: Architecture
+ES: e interiorismo,
+EN: and interior design,
+ES: de principio a fin
+EN: from start to finish
+ES: Arquitectura e interiorismo, de principio a fin
+EN: Architecture and interior design, from start to finish
+ES: De la primera idea
+EN: From the first idea
+ES: a la última pieza
+EN: to the last piece
+ES: de mobiliario
+EN: of furniture
+ES: Reformas integrales, interiorismo y proyectos llave en mano, dirigidos personalmente por sus dos socias.
+EN: Full renovations, interior design and turnkey projects, personally led by the studio's two partners.
+ES: Cada proyecto empieza con una conversación
+EN: Every project begins with a conversation
+
+# ---------- Manifiesto
+ES: El estudio
+EN: The studio
+ES: Treinta años transformando espacios para vivir mejor. Cuando un espacio cambia, cambia también la vida que transcurre en él.
+EN: Thirty years transforming spaces for better living. When a space changes, so does the life that unfolds within it.
+
+# ---------- Una casa, en todas sus escalas
+ES: Una casa, en todas sus escalas
+EN: A home, at every scale
+ES: El estudio resuelve cada una con el mismo cuidado, de la obra a la última pieza.
+EN: The studio brings the same care to each one, from the building work to the very last piece.
+ES: La casa
+EN: The home
+ES: La distribución, la luz y la obra, resueltas como un todo.
+EN: Layout, light and construction, resolved as a whole.
+ES: Interiorismo
+EN: Interior design
+ES: El ambiente
+EN: The room
+ES: Materiales, iluminación y terminaciones pensados para cada forma de vivir.
+EN: Materials, lighting and finishes chosen for every way of living.
+ES: El mueble
+EN: The furniture
+ES: Cuando un espacio lo pide, el estudio diseña muebles y equipamiento propios.
+EN: When a space calls for it, the studio designs its own furniture and fittings.
+ES: La casa habitada
+EN: The lived-in home
+ES: La vivienda entregada completa: hasta la vajilla, la ropa blanca y las flores.
+EN: The home handed over complete, down to the tableware, the linen and the flowers.
+
+# ---------- Servicios
+ES: La transformación completa de una vivienda, del proyecto a la dirección de obra.
+EN: The complete transformation of a home, from design to site management.
+ES: La vivienda entregada completa y lista para habitar.
+EN: The home handed over complete and ready to live in.
+ES: Conocer
+EN: Discover
+
+# ---------- Socias
+ES: Un estudio dirigido por sus socias
+EN: A studio led by its partners
+ES: Giselle Gutman y Mariana Lehrer dirigen cada proyecto: participan en el diseño y supervisan la obra hasta la entrega.
+EN: Giselle Gutman and Mariana Lehrer lead every project: they shape the design and oversee the works through to handover.
+ES: Conocer el estudio
+EN: Meet the studio
+
+# ---------- Contacto
+ES: Rincón con sillón verde, biblioteca y hogar
+EN: Corner with a green armchair, bookcase and fireplace
+ES: Contacto directo
+EN: Direct contact
+ES: Las Cañitas · Buenos Aires
+EN: Las Cañitas · Buenos Aires

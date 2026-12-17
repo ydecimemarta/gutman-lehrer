@@ -1,0 +1,79 @@
+# GL08 · Piso Basavilbaso
+ES: Piso Basavilbaso · Gutman + Lehrer
+EN: Basavilbaso Apartment · Gutman + Lehrer
+ES: Remodelación integral y arquitectura interior
+EN: Full remodel and interior architecture
+ES: Un departamento blanco, hecho de luz
+EN: A white apartment, made of light
+ES: En esta remodelación, el estudio transformó integralmente el departamento para crear espacios <strong>más luminosos, funcionales y adaptados</strong> a las necesidades de la vida cotidiana.
+EN: In this remodel, the studio transformed the entire apartment to create spaces that are <strong>brighter, more functional and better suited</strong> to the needs of everyday life.
+ES: Continuidad
+EN: Continuity
+ES: Más luz, más amplitud
+EN: More light, more space
+ES: A partir de <strong>una paleta predominantemente blanca</strong>, el estudio buscó potenciar la luz natural y generar una sensación de mayor amplitud y continuidad entre los distintos ambientes.
+EN: Working from <strong>a predominantly white palette</strong>, the studio set out to amplify the natural light and create a greater sense of space and continuity between the rooms.
+ES: Cocina
+EN: Kitchen
+ES: Renovada por completo
+EN: Completely renewed
+ES: La cocina fue <strong>completamente renovada</strong>, con mobiliario diseñado a medida, amplias superficies de trabajo y soluciones de guardado que permiten mantener el espacio organizado y funcional.
+EN: The kitchen was <strong>completely renewed</strong>, with bespoke units, generous work surfaces and storage solutions that keep the space organised and functional.
+ES: Todo integrado
+EN: Fully integrated
+ES: Una cocina que desaparece
+EN: A kitchen that disappears
+ES: Heladera, horno, lavavajillas y lavarropas <strong>quedan integrados por completo en el mobiliario</strong> diseñado a medida, junto a alacenas de puertas rebatibles para la vajilla de todos los días. Con las puertas cerradas, la cocina se lee como <strong>un único plano blanco</strong> y el ambiente gana calma y amplitud.
+EN: Fridge, oven, dishwasher and washing machine are <strong>fully integrated into the bespoke units</strong>, alongside lift-up wall cupboards for everyday tableware. With the doors closed, the kitchen reads as <strong>a single white plane</strong> and the room gains calm and space.
+ES: Heladera, lavavajillas y lavarropas, ocultos detrás de un mismo frente blanco
+EN: Fridge, dishwasher and washing machine, hidden behind a single white front
+ES: El baño también fue <strong>reformado en su totalidad</strong>, combinando materiales claros, líneas simples y una iluminación cuidadosamente planificada para lograr un ambiente cómodo, moderno y visualmente sereno.
+EN: The bathroom was also <strong>entirely renovated</strong>, combining pale materials, simple lines and carefully planned lighting to create a comfortable, modern and visually serene room.
+ES: Dormitorio
+EN: Bedroom
+ES: Trabajar sin interrumpir el descanso
+EN: Working without disturbing rest
+ES: En el dormitorio, el estudio incorporó <strong>un sector de escritorio integrado</strong>, pensado para trabajar o estudiar sin interferir con el área de descanso.
+EN: In the bedroom, the studio added <strong>a built-in desk area</strong>, designed for working or studying without intruding on the space for rest.
+ES: Cada rincón
+EN: Every corner
+ES: El mobiliario a medida permite <strong>aprovechar cada rincón</strong> y sumar capacidad de guardado, manteniendo una estética limpia y armoniosa.
+EN: Bespoke furniture makes it possible to <strong>use every corner</strong> and add storage, while keeping a clean, harmonious look.
+ES: Esta obra es una <strong style="font-weight:500;color:var(--ink)">remodelación integral de departamento</strong>: el estudio renueva cocina y baño, diseña el mobiliario a medida, integra los electrodomésticos y define materiales e iluminación para la vida cotidiana.
+EN: This project is a <strong style="font-weight:500;color:var(--ink)">full apartment remodel</strong>: the studio renews the kitchen and bathroom, designs the bespoke furniture, integrates the appliances and defines materials and lighting for everyday life.
+
+# ---------- Luz y materia
+ES: Espejo dorado y cerámica
+EN: Gilt mirror and ceramics
+ES: Escritorio frente a la ventana
+EN: Desk facing the window
+ES: Puerta espejada en el baño
+EN: Mirrored door in the bathroom
+ES: Espejo y escritorio bajo la luz de la mañana
+EN: Mirror and desk in the morning light
+ES: Cocina, balcón y espejo dorado
+EN: Kitchen, balcony and gilt mirror
+ES: Pared espejada completa que duplica visualmente el ambiente
+EN: A fully mirrored wall that visually doubles the room
+
+# ---------- Fotos (texto alternativo)
+ES: Ambiente blanco con la cocina integrada, dos puertas balcón con barandas de hierro verde y un espejo antiguo de marco dorado entre ellas
+EN: White room with the integrated kitchen, two French windows with green iron railings and an antique gilt-framed mirror between them
+ES: Entrada con puerta blanca y biblioteca, que se abre a un ambiente luminoso con un espejo dorado entre dos balcones
+EN: Entrance with a white door and a bookcase, opening onto a bright room with a gilt mirror between two balconies
+ES: Pasillo con biblioteca blanca y un espejo dorado que conduce a un escritorio junto a la ventana
+EN: Corridor with a white bookcase and a gilt mirror, leading to a desk by the window
+ES: Mesada blanca con bacha de acero bajo muebles altos blancos, frente a una puerta balcón con baranda de hierro verde
+EN: White worktop with a steel sink beneath white wall units, facing a French window with a green iron railing
+ES: Cocina blanca con todo cerrado: un mismo frente liso de muebles bajos, alacenas y columnas
+EN: White kitchen with everything closed: one flush front of base units, wall cupboards and tall units
+ES: Cocina blanca con las puertas abiertas: heladera, horno, lavavajillas y lavarropas integrados en el mobiliario
+EN: White kitchen with the doors open: fridge, oven, dishwasher and washing machine integrated into the units
+ES: Bacha de apoyo blanca sobre mueble de madera clara, con revestimiento blanco biselado y un gran espejo
+EN: White countertop basin on a pale wood vanity, with bevelled white tiles and a large mirror
+ES: Dormitorio con un gran espejo dorado que refleja la cama, junto a un escritorio integrado y una ventana a los árboles
+EN: Bedroom with a large gilt mirror reflecting the bed, beside a built-in desk and a window onto the trees
+ES: Dormitorio blanco con espejo dorado, biblioteca empotrada y escritorio de madera bajo muebles altos
+EN: White bedroom with a gilt mirror, built-in bookcase and a wooden desk beneath wall units
+ES: Escritorio de madera con silla de alambre blanca, bajo muebles altos abiertos con plantas, libros y cerámicas
+EN: Wooden desk with a white wire chair, beneath open wall units with plants, books and ceramics

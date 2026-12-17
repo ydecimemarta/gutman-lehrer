@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<!-- Versión en inglés generada por tools/i18n.py a partir de index.html. No editar a mano: los cambios se hacen en castellano y en i18n/. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gutman + Lehrer</title>
+<!-- i18n:alt --><link rel="alternate" hreflang="es" href="https://gutmanlehrer.com/"><link rel="alternate" hreflang="en" href="https://gutmanlehrer.com/en/"><link rel="alternate" hreflang="x-default" href="https://gutmanlehrer.com/"><!-- /i18n:alt -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/ficha.css?v=20261217g">
+<style>
+/* VOICE: un estudio con treinta años de oficio; habla poco y con frases cortas, la fotografía manda.
+   IDEA: una visita a la casa que se acerca de a poco: de la vivienda entera al último objeto («de la idea a la última pieza»).
+   PICTURE: portada a pantalla completa con fotos que se funden; un cuadro fijo que pasa de la casa al detalle al bajar.
+   COLOUR and TYPE: los de ficha.css (blanco cálido, casi negro, footer a elegir); títulos a elegir en mayúsculas, Cormorant 300 para el manifiesto, Instrument Sans para el texto.
+   LAYOUT: grilla de 12; mucho aire; ningún párrafo de más de dos líneas. */
+
+/* ---------- Links: el texto sube y lo reemplaza una copia que viene de abajo (sin subrayado ni flecha) ---------- */
+.lk{display:inline-block;padding:12px 0;font:500 12.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:inherit}
+.roll{display:inline-grid;overflow:hidden;vertical-align:bottom;line-height:1.3}
+.roll > b{grid-area:1 / 1;font-weight:inherit;white-space:nowrap;transition:transform .55s cubic-bezier(.77,0,.18,1)}
+.roll > b + b{transform:translateY(105%)}
+:is(.lk,.pj,.sv):is(:hover,:focus-visible) .roll > b{transform:translateY(-105%)}
+:is(.lk,.pj,.sv):is(:hover,:focus-visible) .roll > b + b{transform:none}
+.pj .bo .roll{justify-items:end}
+
+/* ---------- Telón de entrada (una vez por sesión) ---------- */
+.curtain{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:transform 1.25s cubic-bezier(.77,0,.18,1)}
+.curtain.up{transform:translateY(-100%)}
+.curtain .mk{text-align:center;line-height:1}
+.curtain b{display:block;font:var(--dw) clamp(26px,3vw,40px)/1 var(--display);letter-spacing:.16em}
+.curtain small{display:block;margin-top:12px;font:400 11px/1 var(--sans);letter-spacing:.5em}
+.no-curtain .curtain{display:none}
+
+/* ---------- Líneas que suben desde una máscara (como Elicyon) ---------- */
+.ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.ln > span{display:block;transform:translateY(108%);transition:transform 1.45s cubic-bezier(.77,0,.18,1)}
+.go .ln > span{transform:none}
+.fade-in{opacity:0;transform:translateY(12px);transition:opacity 1.2s ease,transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.go .fade-in,.go.fade-in{opacity:1;transform:none}
+
+/* ---------- Portada ---------- */
+.hx{position:relative;height:100svh;min-height:620px;overflow:hidden;color:var(--bg)}
+.hx .sl{position:absolute;inset:0;opacity:0;transition:opacity 1.8s ease}
+.hx .sl.on{opacity:1;z-index:1}
+.hx .sl img{position:absolute;inset:0;height:100%;object-fit:cover;transform:scale(1.09);transition:transform 9s cubic-bezier(.2,.6,.3,1)}
+.hx .sl.on img{transform:scale(1)}
+.hx .veil{position:absolute;inset:0;z-index:2;background:radial-gradient(ellipse 62% 48% at 50% 50%,rgba(0,0,0,.30),rgba(0,0,0,0) 72%),linear-gradient(180deg,rgba(0,0,0,.48) 0%,rgba(0,0,0,.2) 24%,rgba(0,0,0,.22) 66%,rgba(0,0,0,.55) 100%);opacity:calc(1 + var(--dim,0)*.6)}
+.hx .in{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 var(--pad)}
+.hx .now{position:absolute;z-index:3;left:var(--pad);bottom:28px;display:flex;align-items:center;gap:16px;color:var(--bg);text-decoration:none}
+.hx .now .bar{position:relative;display:block;width:44px;height:1px;background:rgba(244,242,238,.35);overflow:hidden;transition:width .6s cubic-bezier(.77,0,.18,1)}
+.hx .now .bar b{position:absolute;inset:0;background:var(--bg);transform-origin:left;transform:scaleX(0)}
+.hx .now .bar b.run{animation:prog var(--dur,6.5s) linear forwards}
+@keyframes prog{to{transform:scaleX(1)}}
+.hx .now span{font:500 12.5px/1.2 var(--sans);letter-spacing:.15em;text-transform:uppercase;transition:opacity .6s ease,transform .6s ease}
+.hx .now span.out{opacity:0;transform:translateY(6px)}
+.hx .now:hover .bar{width:64px}
+.hx h1{margin:0;font:var(--dw) clamp(44px,7.2vw,124px)/.98 var(--display);text-transform:uppercase;letter-spacing:.015em}
+
+/* ---------- Manifiesto ---------- */
+.mani{position:relative;padding:clamp(170px,20vw,300px) var(--pad) clamp(170px,20vw,290px);text-align:center}
+.mani .lbl{display:block;margin-bottom:34px}
+.mani p.mt{position:relative;z-index:2;margin:0 auto;max-width:min(820px,64vw);font:300 clamp(30px,4.1vw,64px)/1.12 var(--serif);letter-spacing:.03em;text-transform:uppercase;text-wrap:balance}
+.mani p.mt span{color:rgba(20,20,20,.14);transition:color .5s ease}
+.mani p.mt span.on{color:var(--ink)}
+.flt{position:absolute;z-index:1;margin:0;overflow:hidden;background:#e6e2db;will-change:transform}
+.flt img{height:100%;object-fit:cover}
+.flt.a{left:3.5vw;top:8%;width:clamp(110px,12vw,200px);aspect-ratio:2/3}
+.flt.b{right:3.5vw;top:46%;width:clamp(120px,13vw,220px);aspect-ratio:3/4}
+.flt.c{left:9vw;bottom:4%;width:clamp(100px,10vw,170px);aspect-ratio:4/5}
+
+
+/* ---------- Escalas: de la casa al detalle ---------- */
+.esc{position:relative;height:430vh;margin-top:clamp(140px,16vw,240px)}
+.esc .pin{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding:0 var(--pad);align-items:center}
+.esc .side{grid-column:2 / span 4}
+.esc .bj{margin:0 0 clamp(30px,4.5vh,52px);font-size:17px;line-height:1.55;color:var(--soft);max-width:24em}
+.esc h2{margin:0 0 18px;font:var(--dw) clamp(30px,3.2vw,48px)/1.06 var(--display);text-transform:uppercase;letter-spacing:.02em;text-wrap:balance}
+.esc ol{list-style:none;margin:0;padding:0}
+.esc li{padding:16px 0;border-top:1px solid var(--line);opacity:.3;transition:opacity .3s}
+.esc li.on{opacity:1}
+.esc li .lbl{color:var(--mute)}
+.esc li h3{margin:8px 0 4px;font:600 clamp(28px,2.5vw,38px)/1.05 var(--serif);letter-spacing:0}
+.esc li p{margin:0;font-size:15.5px;line-height:1.5;color:var(--soft);max-height:0;overflow:hidden;transition:max-height .4s ease}
+.esc li.on p{max-height:4.6em}
+.esc .frame{grid-column:7 / span 6;position:relative;height:min(84vh,900px);overflow:hidden;background:#e6e2db}
+.esc .frame img{position:absolute;inset:0;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);transform:scale(1.08);transition:clip-path .7s cubic-bezier(.65,0,.25,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.esc .frame img.on,.esc .frame img.past{clip-path:inset(0 0 0 0);transform:scale(1)}
+.esc .frame img.on{z-index:2}
+.esc .frame figcaption{position:absolute;z-index:3;left:18px;bottom:16px;font:500 11.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--bg)}
+.esc .mimg{display:none}
+
+/* ---------- Proyectos: composición editorial, la foto manda ---------- */
+.pidx{margin-top:clamp(140px,16vw,230px)}
+.pidx > h2{margin:0 0 clamp(50px,6vw,90px);text-align:center;font:var(--dw) clamp(30px,3.4vw,50px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
+.pgrid{row-gap:clamp(70px,9vw,140px)}
+.pj{display:block;text-decoration:none}
+.pj .ph{position:relative;clip-path:inset(12% 0 0 0);transition:clip-path 1.5s cubic-bezier(.77,0,.18,1)}
+.pj.in .ph{clip-path:inset(0 0 0 0)}
+.pj .ph img{height:100%;object-fit:cover;transform:scale(1.12);transition:transform 2.2s cubic-bezier(.2,.7,.2,1)}
+.pj.in .ph img{transform:scale(1)}
+.pj .cp{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:16px}
+.pj .nm{font:400 clamp(21px,1.75vw,27px)/1.2 var(--serif);letter-spacing:.005em}
+.pj.in .ph{transition:clip-path .9s cubic-bezier(.65,0,.25,1)}
+.pj.in:hover .ph,.pj.in:focus-visible .ph{clip-path:inset(3.5% 3.5% 3.5% 3.5%)}
+.pj.in:hover .ph img,.pj.in:focus-visible .ph img{transform:scale(1.1);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.pj .ph::after{content:"";position:absolute;inset:0;background:#141414;opacity:0;transition:opacity .9s}
+.pj:hover .ph::after{opacity:.08}
+.pj .bo{font:500 12px/1 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+.pj.w .ph{aspect-ratio:3/2}
+.pj.v .ph{aspect-ratio:4/5}
+.pidx .all{text-align:center;margin-top:clamp(60px,7vw,100px)}
+
+/* ---------- Servicios: tres paneles altos con foto; el que se señala se abre ---------- */
+.svs{margin:clamp(140px,16vw,230px) 0 0;padding:0 var(--pad)}
+.svs .hdr{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:clamp(28px,3vw,44px)}
+.svs .hdr h2{margin:0;font:var(--dw) clamp(30px,3.4vw,50px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
+.svs .cards{display:flex;gap:var(--gap);height:min(78vh,760px);min-height:480px}
+.sv{position:relative;flex:1 1 0;overflow:hidden;color:var(--bg);text-decoration:none;transition:flex-grow .6s cubic-bezier(.22,1,.36,1)}
+.sv img{position:absolute;inset:0;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.sv::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.08) 30%,rgba(0,0,0,.62) 100%);transition:opacity .8s}
+.sv .tx{position:absolute;z-index:2;left:clamp(22px,2.4vw,36px);right:clamp(22px,2.4vw,36px);bottom:clamp(24px,2.6vw,40px)}
+.sv .k{display:block;font:500 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.sv h3{margin:14px 0 0;font:var(--dw) clamp(26px,2.4vw,38px)/1.05 var(--display);text-transform:uppercase;letter-spacing:.03em;text-wrap:balance}
+.sv p{margin:0;max-width:26em;font:400 16px/1.5 var(--sans);max-height:0;opacity:0;overflow:hidden;transition:max-height .45s cubic-bezier(.22,1,.36,1),opacity .35s,margin .45s}
+.sv .lk{margin-top:6px;opacity:0;transition:opacity .35s}
+.cards:hover .sv{flex-grow:.8}
+.cards .sv:hover,.cards .sv:focus-visible{flex-grow:1.7}
+.sv:hover img,.sv:focus-visible img{transform:scale(1)}
+.sv:hover p,.sv:focus-visible p{max-height:6em;opacity:1;margin-top:14px}
+.sv:hover .lk,.sv:focus-visible .lk{opacity:1}
+
+/* ---------- Las socias ---------- */
+.soc{margin-top:clamp(150px,17vw,250px);align-items:center}
+.soc .txt{grid-column:2 / span 4}
+.soc .txt .lbl{display:block;margin-bottom:22px}
+.soc h2{margin:0;font-size:clamp(30px,3.2vw,48px);line-height:1.08}
+.soc .txt p{margin:26px 0 0;font-size:18px;line-height:1.6;color:var(--soft);max-width:26em}
+.soc .txt .lk{margin-top:22px}
+
+/* ---------- Contacto partido ---------- */
+.ct{margin-top:clamp(150px,17vw,250px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);background:#E9E4DC}
+.ct .pic{grid-column:1 / span 6;position:relative;min-height:100%;overflow:hidden}
+.ct .pic img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:60% 50%}
+.ct .bx{grid-column:8 / span 4;padding:clamp(80px,9vw,130px) 0}
+.ct h2{margin:0;font-size:clamp(30px,3vw,44px);line-height:1.1}
+.ct .sub{margin:18px 0 0;color:var(--soft);font-size:17px}
+.ct .sub{margin-bottom:34px}
+.sel{position:relative;display:block}
+.sel::after{content:"";position:absolute;right:4px;top:50%;width:7px;height:7px;margin-top:-6px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);transform:rotate(45deg);pointer-events:none}
+.sel select{appearance:none;-webkit-appearance:none;width:100%;font:400 16px/1.4 var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1px solid rgba(20,20,20,.35);border-radius:0;padding:8px 24px 8px 0;cursor:pointer;outline:0}
+.sel select:focus{border-bottom-color:var(--ink)}
+.sel select:invalid{color:var(--mute)}
+/* Contacto directo: aparte del formulario, como Elicyon («General enquiries») */
+.dirs{padding:clamp(80px,9vw,130px) var(--pad);max-width:1240px;margin:0 auto}
+.dirs h2{margin:0 0 clamp(36px,4vw,56px);text-align:center;font:var(--dw) clamp(22px,2vw,30px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
+.dirs .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;border-top:1px solid var(--line)}
+.dirs .cols > div{padding:26px 22px 4px;text-align:center}
+.dirs .cols > div + div{border-left:1px solid var(--line)}
+.dirs .lbl{display:block;margin-bottom:12px}
+.dirs .v{display:block;font:400 16px/1.5 var(--sans);color:var(--ink)}
+.dirs a.chip{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 18px;border:1px solid rgba(20,20,20,.3);border-radius:4px;font:500 14.5px/1 var(--sans);letter-spacing:.01em;color:var(--ink);text-decoration:none;white-space:nowrap;transition:background .25s,color .25s,border-color .25s}
+.dirs a.chip:hover,.dirs a.chip:focus-visible{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.dirs a.chip svg{width:16px;height:16px;flex:none}
+@media (max-width:1180px){.dirs .cols{grid-template-columns:1fr 1fr}.dirs .cols > div:nth-child(3){border-left:0}.dirs .cols > div:nth-child(n+3){border-top:1px solid var(--line);margin-top:14px}}
+
+/* ---------- Mobile ---------- */
+@media (max-width:860px){
+  .flt.c{display:none}
+  .esc{height:auto;margin-top:120px}
+  .esc .pin{position:static;height:auto;display:block}
+  .esc .frame{display:none}
+  .esc li{opacity:1}
+  .esc li p{max-height:none}
+  .esc .mimg{display:block;margin-top:16px;aspect-ratio:4/5;overflow:hidden}
+  .esc .mimg img{height:100%;object-fit:cover}
+  .svs .cards{flex-direction:column;height:auto;min-height:0}
+  .sv{flex:none;aspect-ratio:4/5}
+  .sv p{max-height:none;opacity:1;margin-top:12px}
+  .sv .lk{opacity:1}
+  .cards:hover .sv,.cards .sv:hover{flex-grow:0}
+  .soc .txt,.soc .sfoto{grid-column:1 / -1}
+  .ct{display:block}
+  .ct .pic{aspect-ratio:4/3;min-height:0}
+  .ct .bx{padding:60px var(--pad) 80px}
+}
+@media (max-width:700px){
+  .dirs .cols{grid-template-columns:1fr}
+  .dirs .cols > div + div{border-left:0;border-top:1px solid var(--line);margin-top:14px}
+  .dirs .cols > div{padding:24px 0 8px}
+  .mani{padding-top:140px;padding-bottom:200px}
+  .mani p.mt{max-width:none;font-size:27px}
+  .flt.a{top:28px;left:var(--pad);width:70px}
+  .flt.b{top:auto;bottom:40px;right:var(--pad);width:84px}
+  .svs .hdr{flex-wrap:wrap}
+  /* Auditoría mobile 17/12/2026 */
+  .hx h1{font-size:clamp(28px,8.6vw,44px);line-height:1.04;letter-spacing:.01em}
+  .hx .in{padding:0 20px}
+  html[lang=en] .hx h1{font-size:clamp(24px,7.3vw,44px)} /* el lema en inglés es más largo: así cada línea entra entera */
+  .hx .now{right:var(--pad);bottom:calc(24px + env(safe-area-inset-bottom))}
+  .hx .now span{font-size:11.5px;letter-spacing:.13em}
+  .flt{transform:none !important}
+  .mani{padding-top:40px}
+  .flt.a{top:24px}
+  .mani .lbl{margin-top:118px}
+  .flt.b{bottom:48px}
+  .mani{padding-bottom:190px}
+  .pj .cp{flex-direction:column;align-items:flex-start;gap:6px;margin-top:14px}
+  .pj .bo .roll{justify-items:start}
+  .pgrid{row-gap:64px}
+  .pidx,.svs,.soc,.ct{margin-top:110px}
+  .esc{margin-top:90px}
+  .esc .mimg{aspect-ratio:4/3}
+  .sv{aspect-ratio:4/5;max-height:76svh}
+  .ct .pic{aspect-ratio:4/3}
+  .dirs{padding-top:72px;padding-bottom:72px}
+}
+@media (prefers-reduced-motion:reduce){
+  .ln > span{transform:none}
+  .fade-in{opacity:1;transform:none}
+  .mani p.mt span{color:var(--ink)}
+  .esc .frame img{clip-path:none}
+  .curtain{display:none}
+}
+.soc .sfoto{grid-column:7 / span 5;margin:0}
+.soc .sfoto .ph{aspect-ratio:1199/1312}
+.soc .sfoto img{height:100%;object-fit:cover}
+.soc figcaption{margin-top:16px}
+.soc figcaption strong{display:block;font:var(--dw) 20px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
+.soc figcaption span{display:block;margin-top:6px;font-size:14.5px;color:var(--soft)}
+@media (max-width:860px){.soc .sfoto{grid-column:1 / -1;margin-top:50px;max-width:560px}}
+</style>
+</head>
+<body>
+<div class="curtain" id="curtain" aria-hidden="true"><div class="mk"><span class="ln"><span><b>GUTMAN + LEHRER</b></span></span></div></div>
+
+<header class="hd" id="hd">
+  <nav aria-label="Main"><a href="projects/">Projects</a><a href="services/">Services</a><a href="studio/">Studio</a></nav>
+  <a class="logo" href="./" aria-current="page"><b>GUTMAN + LEHRER</b></a>
+  <div class="right"><span class="lang" role="group" aria-label="Language"><a href="../" hreflang="es" lang="es" data-lang="es">ES</a><i aria-hidden="true">/</i><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a></span><a class="u" href="#contacto">Contact</a><button class="burger" aria-label="Open menu">MENU</button></div>
+</header>
+
+<main>
+<section class="hx" id="hero" aria-label="Introduction">
+  <div id="slides"></div>
+  <div class="veil" id="veil"></div>
+  <div class="in">
+    <h1 id="lema"></h1>
+  </div>
+  <a class="now fade-in" id="now" href="#" style="transition-delay:1.6s"><i class="bar"><b id="bar"></b></i><span id="nowt"></span></a>
+</section>
+
+<section class="mani" id="mani" aria-label="The studio">
+  <figure class="flt a" data-s=".16"><img src="../assets/img/proyectos/gl06/GL06-13.webp" alt="" loading="lazy"></figure>
+  <figure class="flt b" data-s="-.12"><img src="../assets/img/proyectos/gl09/GL09-11.webp" alt="" loading="lazy"></figure>
+  <figure class="flt c" data-s=".26"><img src="../assets/img/proyectos/gl03/GL03-12.webp" alt="" loading="lazy"></figure>
+  <span class="lbl rv">Buenos Aires, since 1996</span>
+  <p class="mt" id="mt">Thirty years transforming spaces for better living. When a space changes, so does the life that unfolds within it.</p>
+</section>
+
+<section class="esc" id="esc" aria-labelledby="esc-t">
+  <div class="pin">
+    <div class="side">
+      <h2 id="esc-t" class="rv">A home, at every scale</h2>
+      <p class="bj rv">The studio brings the same care to each one, from the building work to the very last piece.</p>
+      <ol id="escl"></ol>
+    </div>
+    <figure class="frame" id="frame" aria-hidden="true"></figure>
+  </div>
+</section>
+
+<section class="pidx" aria-labelledby="pi-t">
+  <h2 id="pi-t" class="rv">Projects</h2>
+  <div class="g pgrid" id="pgrid"></div>
+  <p class="all rv"><a class="lk" href="projects/">View all projects</a></p>
+</section>
+
+<section class="svs" aria-labelledby="sv-t">
+  <div class="hdr rv"><h2 id="sv-t">Services</h2><a class="lk" href="services/">View services</a></div>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section class="g soc" aria-labelledby="soc-t">
+  <div class="txt rv">
+    <span class="lbl">The partners</span>
+    <h2 class="hl" id="soc-t">A studio led by its partners</h2>
+    <p>Giselle Gutman and Mariana Lehrer lead every project: they shape the design and oversee the works through to handover.</p>
+    <a class="lk" href="studio/">Meet the studio</a>
+  </div>
+  <figure class="sfoto rv"><div class="ph"><img src="../assets/img/estudio/socias.webp" width="1199" height="1312" alt="Giselle Gutman and Mariana Lehrer in the studio, beside a bookcase filled with material samples" loading="lazy"></div><figcaption><strong>Giselle Gutman and Mariana Lehrer</strong><span>Architects (UBA) · Founding partners</span></figcaption></figure>
+</section>
+
+<section class="ct" id="contacto" aria-labelledby="ct-t">
+  <div class="pic"><img src="../assets/img/proyectos/gl10/GL10-11.webp" alt="Corner with a green armchair, bookcase and fireplace" loading="lazy"></div>
+  <div class="bx">
+    <h2 class="hl rv" id="ct-t">It all begins with a conversation</h2>
+    <p class="sub rv">Full renovations, interiors for new builds and turnkey projects.</p>
+    <div class="actions ct-go rv">
+        <a class="btn solid" href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener" aria-label="Message the studio on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa-i"/></svg>Message on WhatsApp</a>
+        <a class="btn line" href="mailto:estudio@gl-arquitectura.com.ar">Send an email</a>
+      </div>
+    <!-- Formulario oculto hasta conectarlo a un servicio de envío (15/12/2026). Para mostrarlo: sacar «hidden». -->
+    <form id="form" class="rv" novalidate hidden>
+      <label data-req><span class="fl lbl">Name *</span><input type="text" name="nombre" required autocomplete="name"><span class="err">Please enter your name.</span></label>
+      <label data-req><span class="fl lbl">Email *</span><input type="email" name="email" required autocomplete="email"><span class="err">Please enter a valid email address.</span></label>
+      <label><span class="fl lbl">Phone or WhatsApp <i>(optional)</i></span><input type="tel" name="tel" autocomplete="tel"></label>
+      <label><span class="fl lbl">Property location</span><input type="text" name="ubicacion" placeholder="Neighbourhood and city"></label>
+      <label class="wide"><span class="fl lbl">Type of project</span><span class="sel"><select name="tipo" required><option value="" selected disabled>Choose an option</option><option>Full renovation</option><option>Interiors for new builds</option><option>Turnkey</option><option>Other</option></select></span></label>
+      <label class="chk wide" data-req><input type="checkbox" required> <span>I agree that the studio may use these details to reply to my enquiry, in line with the privacy policy.</span></label>
+      <div class="actions wide">
+        <button class="btn solid" type="submit">Send enquiry</button>
+        <a class="btn line" href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener" aria-label="Message the studio on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa-i"/></svg>Message on WhatsApp</a>
+      </div>
+      <p class="ok wide" id="ok" role="status">Sample form: on the final website, the enquiry goes straight to the studio.</p>
+    </form>
+  </div>
+</section>
+
+<section class="dirs" aria-labelledby="dir-t">
+  <h2 class="rv" id="dir-t">Direct contact</h2>
+  <div class="cols">
+    <div class="rv"><span class="lbl">Email</span><a class="chip" href="mailto:estudio@gl-arquitectura.com.ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>estudio@gl-arquitectura.com.ar</a></div>
+    <div class="rv"><span class="lbl">WhatsApp</span><a class="chip" href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa-i"/></svg>+54 9 11 5700-8479</a></div>
+    <div class="rv"><span class="lbl">Instagram</span><a class="chip" href="https://www.instagram.com/estudiogl/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg>@estudiogl</a></div>
+    <div class="rv"><span class="lbl">Studio</span><span class="v">Las Cañitas · Buenos Aires</span></div>
+  </div>
+</section>
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa-i" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol></svg>
+<a class="wa-float" id="wa" href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener" aria-label="Message the studio on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa-i"/></svg><span>WhatsApp</span></a>
+
+<footer class="ft">
+  <div class="g" style="padding:0;row-gap:40px">
+    <p class="lema hl" id="ft-lema">From the first idea to the last piece of furniture</p>
+    <div class="col"><span class="lbl">Navigation</span><a href="projects/">Projects</a><br><a href="services/">Services</a><br><a href="studio/">Studio</a><br><a href="#contacto">Contact</a></div>
+    <div class="col"><span class="lbl">Contact</span><a href="mailto:estudio@gl-arquitectura.com.ar">estudio@gl-arquitectura.com.ar</a><br><a href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener">WhatsApp +54 9 11 5700-8479</a><br><a href="https://www.instagram.com/estudiogl/" target="_blank" rel="noopener">Instagram @estudiogl</a></div>
+    <div class="col"><span class="lbl">Studio</span>Buenos Aires<br>Since 1996</div>
+    <div class="legal"><span>© 2026 Gutman + Lehrer</span><span><span class="lang" role="group" aria-label="Language"><a href="../" hreflang="es" lang="es" data-lang="es">ES</a><i aria-hidden="true">/</i><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a></span> · <a href="#">Privacy</a></span></div>
+  </div>
+  <div class="giant" aria-hidden="true"><span id="giant">GUTMAN + LEHRER</span></div>
+</footer>
+
+
+<script>
+{
+  const IMG='../assets/img/proyectos/', P='projects/';
+  const im=f=>`${IMG}${f.slice(0,4).toLowerCase()}/${f}.webp`;
+  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  // Tonos de la home: cambian solo el lema, el manifiesto, el título del contacto y la frase del footer
+  const TONOS={
+    sereno:{lema:['From the first idea','to the last piece','of furniture'],man:'Thirty years transforming spaces for better living. When a space changes, so does the life that unfolds within it.',ct:'It all begins with a conversation',ft:'From the first idea to the last piece of furniture'},
+    directo:{lema:['Architecture','and interior design,','from start to finish'],man:'Full renovations, interior design and turnkey projects, personally led by the studio\'s two partners.',ct:'Every project begins with a conversation',ft:'Architecture and interior design, from start to finish'}
+  };
+  // Texto inicial definitivo (correcciones de las socias, dic. 2026): versión «Tono directo», solo en la portada
+  const LEMA=TONOS.directo.lema;
+  // Portada: [foto, nombre, título, ficha]
+  // Elegidas por Marti en «Fotos del hero» (ver claude/home-web.md)
+  const SLIDES=[
+    ['GL06-01','Apartment on Av. del Libertador','A duplex overlooking the trees','gl06-apartment-on-av-del-libertador'],
+    ['GL01-01','Duplex in Palermo','A duplex that opens onto the terrace','gl01-duplex-in-palermo'],
+    ['GL09-01','Apartment in Bajo Belgrano','An apartment that gained light and space','gl09-apartment-in-bajo-belgrano-2016'],
+    ['GL12-02','Kitchen at Casa Villanueva','A kitchen that keeps pace with three athletes','gl12-kitchen-at-casa-villanueva']
+  ];
+  // Escalas: [foto, escala, título, línea, posición de la foto]
+  const ESC=[
+    ['GL01-38','Architecture','The home','Layout, light and construction, resolved as a whole.','50% 50%'],
+    ['GL06-14','Interior design','The room','Materials, lighting and finishes chosen for every way of living.','50% 50%'],
+    ['GL02-05','Bespoke pieces','The furniture','When a space calls for it, the studio designs its own furniture and fittings.','50% 50%'],
+    ['GL06-16','Turnkey','The lived-in home','The home handed over complete, down to the tableware, the linen and the flowers.','62% 50%']
+  ];
+  // Proyectos: [foto, título, barrio, ficha, módulo (w ancha / v vertical), columnas, margen superior]
+  const PROJ=[
+    ['GL01-33','A duplex that opens onto the terrace','Palermo','gl01-duplex-in-palermo','w','1 / span 7','0'],
+    ['GL06-03','A duplex overlooking the trees','Belgrano','gl06-apartment-on-av-del-libertador','v','9 / span 4','clamp(80px,12vw,200px)'],
+    ['GL02-17','A warm, elegant apartment','Bajo Belgrano','gl02-apartment-in-bajo-belgrano','v','2 / span 4','0'],
+    ['GL08-00','An apartment made of light','Retiro','gl08-basavilbaso-apartment','w','7 / span 6','clamp(100px,15vw,260px)'],
+    ['GL05-10','A kitchen that does more with less','Belgrano R','gl05-incas-apartment','w','3 / span 8','0']
+  ];
+  // Servicios: [título, línea, ancla, foto, posición]
+  const SERV=[
+    ['Full renovation','The complete transformation of a home, from design to site management.','reforma-integral','GL01-29','40% 50%'],
+    ['Interiors for new builds','Interiors, lighting and furnishings defined from the very start of construction.','obra-nueva','GL06-12','50% 50%'],
+    ['Turnkey','The home handed over complete and ready to live in.','llave-en-mano','GL03-01','35% 50%']
+  ];
+  // Textos sueltos del script (la versión en inglés los traduce con tools/i18n.py)
+  const T={ver:'View project',conocer:'Discover'}, SV='services/';
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+
+  // --- Render ---
+  const slides=document.getElementById('slides');
+  slides.innerHTML=SLIDES.map(([f],i)=>`<div class="sl${i?'':' on'}"><img src="${im(f)}" alt="" ${i?'loading="lazy"':'fetchpriority="high"'}></div>`).join('');
+  const lema=document.getElementById('lema');
+  const setLema=()=>{const L=LEMA;lema.setAttribute('aria-label',L.join(' '));lema.innerHTML=L.map((l,i)=>`<span class="ln" aria-hidden="true"><span style="transition-delay:${(.15+i*.16).toFixed(2)}s">${esc(l)}</span></span>`).join('')};
+  setLema();
+  document.getElementById('escl').innerHTML=ESC.map(([f,s,t,l,op],i)=>`<li class="${i?'':'on'}"><span class="lbl">${esc(t)}</span><h3>${esc(s)}</h3><p>${esc(l)}</p><div class="mimg"><img src="${im(f)}" alt="" loading="lazy" style="object-position:${op}"></div></li>`).join('');
+  const frame=document.getElementById('frame');
+  frame.innerHTML=ESC.map(([f,s,t,l,op],i)=>`<img src="${im(f)}" alt="" loading="lazy" class="${i?'':'on'}" style="object-position:${op}">`).join('')+'<figcaption id="fcap"></figcaption>';
+  document.getElementById('pgrid').innerHTML=PROJ.map(([f,n,b,sl,k,c,mt])=>`<a class="pj ${k} rv" href="${P}${sl}/" style="grid-column:${c};margin-top:${mt}"><div class="ph"><img src="${im(f)}" alt="${esc(n)}" loading="lazy"></div><div class="cp"><span class="nm">${esc(n)}</span><span class="bo"><span class="roll"><b>${esc(b)}</b><b aria-hidden="true">${esc(T.ver)}</b></span></span></div></a>`).join('');
+  document.getElementById('cards').innerHTML=SERV.map(([t,p,a,f,op])=>`<a class="sv rv" href="${SV}#${a}"><img src="${im(f)}" alt="" loading="lazy" style="object-position:${op}"><span class="tx"><h3>${esc(t)}</h3><p>${esc(p)}</p><span class="lk">${esc(T.conocer)}</span></span></a>`).join('');
+  const mt=document.getElementById('mt');let words=[];
+  const setTono=k=>{const T=TONOS[k];
+    mt.innerHTML=T.man.split(' ').map(w=>`<span>${esc(w)}</span>`).join(' ');words=[...mt.children];
+    document.getElementById('ct-t').textContent=T.ct;document.getElementById('ft-lema').textContent=T.ft};
+  setTono('sereno');
+
+  // --- Links que ruedan ---
+  document.querySelectorAll('.lk').forEach(a=>{const t=a.textContent.trim();a.innerHTML=`<span class="roll"><b>${esc(t)}</b><b aria-hidden="true">${esc(t)}</b></span>`});
+
+  // --- Telón de entrada y arranque de la portada ---
+  const hero=document.getElementById('hero'),curtain=document.getElementById('curtain');
+  let seen=false;try{seen=sessionStorage.getItem('gl-intro')==='1';sessionStorage.setItem('gl-intro','1')}catch(e){}
+  const startHero=()=>{hero.classList.add('go');now.classList.add('go');runSlides()};
+  if(seen||reduce){document.documentElement.classList.add('no-curtain');requestAnimationFrame(()=>requestAnimationFrame(startHero))}
+  else{requestAnimationFrame(()=>requestAnimationFrame(()=>curtain.classList.add('go')));
+    setTimeout(()=>curtain.classList.add('up'),1700);setTimeout(startHero,2050);setTimeout(()=>curtain.remove(),3100)}
+
+  // --- Portada: fotos que se funden y proyecto que rota ---
+  const sls=[...slides.children],now=document.getElementById('now'),nowt=document.getElementById('nowt'),bar=document.getElementById('bar');
+  const DUR=6500;let si=0;
+  const label=i=>{const [,n,t,sl]=SLIDES[i];now.href=`${P}${sl}/`;now.setAttribute('aria-label',`${T.ver}: ${t} (${n})`);nowt.textContent=t};
+  const kick=()=>{bar.classList.remove('run');void bar.offsetWidth;bar.style.setProperty('--dur',DUR+'ms');bar.classList.add('run')};
+  const show=i=>{sls[si].classList.remove('on');si=i;sls[si].classList.add('on');nowt.classList.add('out');setTimeout(()=>{label(si);nowt.classList.remove('out')},600);kick()};
+  label(0);
+  function runSlides(){if(reduce)return;kick();setInterval(()=>{if(!document.hidden)show((si+1)%sls.length)},DUR)}
+
+  // --- Scroll: header, velo, manifiesto, fotos flotantes, escalas, WhatsApp ---
+  const hd=document.getElementById('hd'),veil=document.getElementById('veil'),wa=document.getElementById('wa'),contact=document.getElementById('contacto');
+  const flts=[...document.querySelectorAll('.flt')],escS=document.getElementById('esc'),lis=[...document.getElementById('escl').children],fimgs=[...frame.querySelectorAll('img')],fcap=document.getElementById('fcap');
+  let last=0,tick=false,ei=-1;
+  const setEsc=i=>{if(i===ei)return;ei=i;lis.forEach((l,j)=>l.classList.toggle('on',j===i));fimgs.forEach((m,j)=>{m.classList.toggle('on',j===i);m.classList.toggle('past',j<i)});fcap.textContent=ESC[i][2]};
+  const frameFn=()=>{
+    const y=scrollY,h=innerHeight;
+    veil.style.setProperty('--dim',Math.min(1,y/h).toFixed(3));
+    hd.classList.toggle('solid',y>h*.85);
+    hd.classList.toggle('hide',y>h*.5&&y>last);
+    const cr=contact.getBoundingClientRect();wa.classList.toggle('on',y>h*.9&&!(cr.top<h&&cr.bottom>0));
+    const r=mt.getBoundingClientRect();
+    {const p=Math.max(0,Math.min(1,(h*.82-r.top)/(r.height+h*.32)));const n=Math.round(p*words.length);
+      words.forEach((w,j)=>w.classList.toggle('on',j<n||reduce))}
+    flts.forEach(f=>{const b=f.getBoundingClientRect();if(b.bottom<-200||b.top>h+200)return;f.style.transform=`translate3d(0,${((b.top+b.height/2-h/2)*+f.dataset.s).toFixed(1)}px,0)`});
+    if(frame.offsetParent){const er=escS.getBoundingClientRect();const p=Math.max(0,Math.min(.999,-er.top/(er.height-h)));setEsc(Math.floor(p*ESC.length))}
+    last=y;tick=false};
+  addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(frameFn)}},{passive:true});
+  addEventListener('resize',frameFn);setEsc(0);frameFn();
+
+  // --- Entrada de bloques ---
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+  // --- Formulario de muestra ---
+  const form=document.getElementById('form');
+  form.addEventListener('submit',e=>{e.preventDefault();let ok=true;
+    form.querySelectorAll('[data-req]').forEach(l=>{const inp=l.querySelector('input');const bad=!inp.checkValidity()||(inp.type!=='checkbox'&&!inp.value.trim());l.classList.toggle('bad',bad);if(bad)ok=false});
+    document.getElementById('ok').style.display=ok?'block':'none'});
+
+  // --- Nombre gigante del footer ---
+  const gi=document.getElementById('giant');
+  const fit=()=>{gi.style.transform='none';gi.style.transform=`scale(${gi.parentElement.clientWidth/gi.offsetWidth})`};
+  new ResizeObserver(fit).observe(gi.parentElement);document.fonts&&document.fonts.ready.then(fit);
+}
+</script>
+<script src="../assets/js/menu.js?v=20261217g"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+# GL03 · Piso Olleros
+ES: Piso Olleros · Gutman + Lehrer
+EN: Olleros Apartment · Gutman + Lehrer
+ES: Remodelación y arquitectura interior
+EN: Remodelling and interior architecture
+ES: Dos suites
+EN: Two suites
+ES: Dos suites juveniles pensadas para acompañar una etapa de mayor autonomía
+EN: Two suites for young people, designed for a new stage of independence
+ES: Esta fue la tercera intervención del estudio en este dúplex que ya conocía bien. El nuevo proyecto se centró en <strong>rediseñar por completo las dos suites</strong> de los hijos jóvenes de la familia para crear espacios <strong>más cómodos, luminosos y adaptados a la vida cotidiana</strong> de cada uno.
+EN: This was the studio's third intervention in a duplex it already knew well. The new project focused on <strong>completely redesigning the two suites</strong> of the family's young sons and daughters, to create spaces that are <strong>more comfortable, brighter and better suited to each one's daily life</strong>.
+ES: El proyecto
+EN: The project
+ES: Los dos dormitorios se pensaron para acompañar el crecimiento y las necesidades actuales de quienes los usan: cada uno tiene <strong>una cama doble y un escritorio generoso</strong> para estudiar con comodidad.
+EN: Both bedrooms were designed to grow with the people who use them and meet their current needs: each has <strong>a double bed and a generous desk</strong> for studying in comfort.
+ES: <strong>Mobiliario diseñado a medida, guardado integrado</strong> y una paleta de materiales cálida y contemporánea dan como resultado ambientes <strong>ordenados, funcionales y serenos</strong>, con áreas de descanso, estudio y trabajo que no restan amplitud ni armonía.
+EN: <strong>Bespoke furniture, built-in storage</strong> and a warm, contemporary palette of materials result in rooms that are <strong>orderly, functional and serene</strong>, with areas for rest, study and work that take nothing away from their sense of space or harmony.
+ES: Primera suite
+EN: First suite
+ES: Gris y azul
+EN: Grey and blue
+ES: Sobre una paleta neutra dominada por los grises, <strong>el azul aparece</strong> en los muebles laqueados, los almohadones y las obras, y le da a la suite una personalidad propia.
+EN: Against a neutral palette dominated by greys, <strong>blue appears</strong> in the lacquered furniture, the cushions and the artworks, giving the suite a personality of its own.
+ES: Acentos de color
+EN: Touches of colour
+ES: Para personalizar
+EN: A personal touch
+ES: <strong>Una cómoda laqueada en azul</strong>, con estructura negra, y dos obras de colores personalizan el espacio. Un revestimiento de paneles grises recorre el muro a media altura y une la cabecera con el resto del equipamiento.
+EN: <strong>A blue lacquered chest of drawers</strong> on a black frame and two colourful artworks personalise the space. Grey panelling runs along the wall at half height, tying the headboard to the rest of the furniture.
+ES: Madera y luz
+EN: Wood and light
+ES: La madera natural y los tonos neutros generan una atmósfera acogedora y atemporal.
+EN: Natural wood and neutral tones create a welcoming, timeless atmosphere.
+ES: Escritorio
+EN: Desk
+ES: Para estudiar
+EN: For studying
+ES: <strong>Un plano de madera natural, flotante</strong>, con cajones, se apoya en un mueble de guardado gris a medida. Los estantes tienen luz integrada y acompañan las horas de estudio.
+EN: <strong>A floating natural wood desktop</strong> with drawers rests on a bespoke grey storage unit. The shelves have integrated lighting for the long hours of study.
+ES: Distintas escenas de luz acompañan el estudio, el descanso y el encuentro, y destacan cada pieza del equipamiento
+EN: Different lighting scenes accompany study, rest and time with friends, and highlight every piece of furniture
+ES: Segunda suite
+EN: Second suite
+ES: Madera y luz cálida
+EN: Wood and warm light
+ES: Aquí <strong>dominan los tonos cálidos y la madera</strong>. Los acentos en negro, en el aplique y en la mesa auxiliar, ordenan la composición.
+EN: Here <strong>warm tones and wood take the lead</strong>. Black accents, in the wall light and the side table, bring order to the composition.
+ES: Una vitrina iluminada
+EN: A lit display case
+ES: <strong>El escritorio recorre todo el muro</strong> y continúa en la mesa de luz. Encima, una vitrina con luz exhibe las colecciones de quien vive allí.
+EN: <strong>The desk runs the full length of the wall</strong> and continues as the bedside table. Above it, a lit display case shows off the collections of the room's occupant.
+ES: Colecciones
+EN: Collections
+ES: Un cuarto propio
+EN: A room of one's own
+ES: <strong>Las camisetas y bufandas deportivas enmarcadas</strong> ocupan todo un muro y, junto con la vitrina que exhibe su colección de modelos de <strong>Lego</strong>, hacen que la suite hable de quien la habita.
+EN: <strong>Framed sports shirts and scarves</strong> cover an entire wall and, together with the display case for a collection of <strong>Lego</strong> models, make the suite speak of the person who lives in it.
+ES: Descanso
+EN: Rest
+ES: Luz rasante
+EN: Grazing light
+ES: <strong>Una línea de luz recorre el respaldo</strong> y baña el muro. Junto a la cama, un aplique orientable para leer y una mesa auxiliar negra.
+EN: <strong>A line of light runs along the headboard</strong> and washes the wall. Beside the bed, an adjustable reading light and a black side table.
+ES: Despojado y sereno
+EN: Pared back and serene
+ES: Dormitorios personalizados, donde cada rincón se diseñó para mejorar el uso diario: ambientes despojados y contemporáneos, con un aire minimalista, funcionales y serenos, y <strong>una estética que perdura en el tiempo</strong>.
+EN: Personalised bedrooms, where every corner was designed to make daily life easier: pared-back, contemporary rooms with a minimalist air, functional and serene, and <strong>an aesthetic built to last</strong>.
+ES: Esta obra es una <strong style="font-weight:500;color:var(--ink)">remodelación con arquitectura interior</strong>: mobiliario a medida, guardado integrado e iluminación, resueltos con un mismo criterio.
+EN: This project is a <strong style="font-weight:500;color:var(--ink)">remodel with interior architecture</strong>: bespoke furniture, built-in storage and lighting, resolved with the same approach.
+
+# ---------- Luz y materia
+ES: Globo blanco sobre bandeja de madera
+EN: White globe on a wooden tray
+ES: Estantes con luz integrada sobre el escritorio
+EN: Shelves with integrated lighting above the desk
+ES: Aplique negro y luz rasante en el respaldo
+EN: Black wall light and grazing light on the headboard
+ES: Cómoda laqueada en azul y obras de color
+EN: Blue lacquered chest of drawers and colourful artworks
+ES: Vitrina iluminada sobre el escritorio
+EN: Lit display case above the desk
+
+# ---------- Fotos (texto alternativo)
+ES: Dormitorio con cama doble, almohadones azules, cuadro de un gato sobre el respaldo y ventanal hacia la ciudad
+EN: Bedroom with a double bed, blue cushions, a painting of a cat above the headboard and a large window over the city
+ES: Dormitorio con cama doble, almohadones azules, cuadro de un gato en rombos azules sobre el respaldo, mesas de luz azules con tapa de madera y ventana a la ciudad
+EN: Bedroom with a double bed, blue cushions, a painting of a cat in blue diamonds above the headboard, blue bedside tables with wooden tops and a window over the city
+ES: Cómoda azul laqueada con patas negras bajo dos obras de colores, sobre un zócalo de paneles grises
+EN: Blue lacquered chest of drawers on black legs beneath two colourful artworks, against grey panelling
+ES: Lámpara de mesa con globo blanco sobre una mesa de luz con bandeja de madera
+EN: Table lamp with a white globe on a bedside table with a wooden tray
+ES: Lámpara de madera torneada sobre la cómoda azul
+EN: Turned wood lamp on the blue chest of drawers
+ES: Escritorio flotante de madera con lámpara negra, estantes iluminados y guardado gris a medida
+EN: Floating wooden desk with a black lamp, lit shelves and bespoke grey storage
+ES: Dormitorio con cama doble, aplique negro, luz rasante sobre la cabecera y escritorio con silla verde
+EN: Bedroom with a double bed, a black wall light, grazing light over the headboard and a desk with a green chair
+ES: Escritorio de madera con silla verde y vitrina iluminada con maquetas de edificios
+EN: Wooden desk with a green chair and a lit display case of building models
+ES: Dormitorio con escritorio y vitrina iluminada al fondo, y camisetas y bufandas de fútbol enmarcadas en el muro
+EN: Bedroom with a desk and lit display case beyond, and framed football shirts and scarves on the wall
+ES: Aplique negro sobre la cabecera, mesa auxiliar negra y luz rasante junto a la cortina
+EN: Black wall light above the headboard, a black side table and grazing light beside the curtain
+ES: Dormitorio con cama doble, aplique negro, vitrina iluminada y escritorio a lo largo del muro
+EN: Bedroom with a double bed, a black wall light, a lit display case and a desk along the wall

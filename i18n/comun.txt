@@ -1,0 +1,292 @@
+# Textos que se repiten en varias páginas: header, footer, contacto, formulario, tarjetas de «Otros proyectos».
+# Inglés británico (colour, centre), con el vocabulario de los estudios de referencia (bespoke, joinery, turnkey).
+# Glosario: reforma integral = full renovation · interiorismo en obra nueva = interiors for new builds ·
+# llave en mano = turnkey · piezas a medida = bespoke pieces · piso / departamento = apartment · Luz y materia = Light and material
+
+# ---------- Header, menú y footer
+ES: GUTMAN + LEHRER
+EN: GUTMAN + LEHRER
+ES: MENÚ
+EN: MENU
+ES: Abrir menú
+EN: Open menu
+ES: Idioma
+EN: Language
+ES: Principal
+EN: Main
+ES: Proyectos
+EN: Projects
+ES: Servicios
+EN: Services
+ES: Estudio
+EN: Studio
+ES: Contacto
+EN: Contact
+ES: Navegación
+EN: Navigation
+ES: De la primera idea a la última pieza de mobiliario
+EN: From the first idea to the last piece of furniture
+ES: estudio@gl-arquitectura.com.ar
+EN: estudio@gl-arquitectura.com.ar
+ES: WhatsApp +54 9 11 5700-8479
+EN: WhatsApp +54 9 11 5700-8479
+ES: Instagram @estudiogl
+EN: Instagram @estudiogl
+ES: <span class="lbl">Estudio</span>Buenos Aires
+EN: <span class="lbl">Studio</span>Buenos Aires
+ES: Desde 1996
+EN: Since 1996
+ES: Buenos Aires, desde 1996
+EN: Buenos Aires, since 1996
+ES: © 2026 Gutman + Lehrer
+EN: © 2026 Gutman + Lehrer
+ES: · <a href="#">Privacidad</a>
+EN: · <a href="#">Privacy</a>
+
+# ---------- Contacto
+ES: Todo empieza con una conversación
+EN: It all begins with a conversation
+ES: Reformas integrales, interiorismo en obra nueva y proyectos llave en mano.
+EN: Full renovations, interiors for new builds and turnkey projects.
+ES: Escribir por WhatsApp
+EN: Message on WhatsApp
+ES: Escribir un mail
+EN: Send an email
+ES: Escribir al estudio por WhatsApp
+EN: Message the studio on WhatsApp
+
+# ---------- Formulario (oculto hasta conectarlo)
+ES: Nombre *
+EN: Name *
+ES: Falta el nombre.
+EN: Please enter your name.
+ES: Email *
+EN: Email *
+ES: Falta un email válido.
+EN: Please enter a valid email address.
+ES: Teléfono o WhatsApp <i>(opcional)</i>
+EN: Phone or WhatsApp <i>(optional)</i>
+ES: Ubicación de la propiedad
+EN: Property location
+ES: Barrio y ciudad
+EN: Neighbourhood and city
+ES: ¿Qué necesitás?
+EN: What are you looking for?
+ES: Tipo de proyecto
+EN: Type of project
+ES: Elegir una opción
+EN: Choose an option
+ES: Reforma integral
+EN: Full renovation
+ES: Interiorismo en obra nueva
+EN: Interiors for new builds
+ES: Llave en mano
+EN: Turnkey
+ES: Otro
+EN: Other
+ES: Mensaje
+EN: Message
+ES: Acepto que el estudio use estos datos para responder la consulta, según la política de privacidad.
+EN: I agree that the studio may use these details to reply to my enquiry, in line with the privacy policy.
+ES: Enviar consulta
+EN: Send enquiry
+ES: Formulario de muestra: en la web final, la consulta llega al estudio.
+EN: Sample form: on the final website, the enquiry goes straight to the studio.
+
+# ---------- Fichas: estructura común
+ES: Deslizar
+EN: Scroll
+ES: Tipo
+EN: Type
+ES: Programa
+EN: Programme
+ES: Ubicación
+EN: Location
+ES: Superficie
+EN: Area
+ES: Fotografía
+EN: Photography
+ES: Detalles
+EN: Details
+ES: Luz y materia
+EN: Light and material
+ES: Detalles: arrastrar o usar las flechas
+EN: Details: drag or use the arrow keys
+ES: Seguir recorriendo
+EN: Keep exploring
+ES: Otros proyectos
+EN: More projects
+ES: Ver todos los proyectos
+EN: View all projects
+ES: Conocer los servicios
+EN: Explore the services
+ES: Ver servicios
+EN: View services
+ES: Ver proyecto
+EN: View project
+ES: Antes / después
+EN: Before / after
+ES: El resultado
+EN: The result
+ES: A medida
+EN: Bespoke
+ES: Comedor diario
+EN: Breakfast room
+ES: Baño
+EN: Bathroom
+ES: Balcón
+EN: Balcony
+ES: Iluminación
+EN: Lighting
+ES: El arte
+EN: The art
+ES: El gran sillón
+EN: The large sofa
+ES: Claro y sereno
+EN: Light and serene
+ES: Piezas a medida
+EN: Bespoke pieces
+ES: Las socias
+EN: The partners
+ES: Giselle Gutman y Mariana Lehrer
+EN: Giselle Gutman and Mariana Lehrer
+ES: Arquitectas (UBA) · Socias fundadoras
+EN: Architects (UBA) · Founding partners
+ES: Giselle Gutman y Mariana Lehrer en el estudio, junto a una biblioteca con muestras de materiales
+EN: Giselle Gutman and Mariana Lehrer in the studio, beside a bookcase filled with material samples
+ES: Interiores, iluminación y equipamiento definidos desde el inicio de la construcción.
+EN: Interiors, lighting and furnishings defined from the very start of construction.
+
+# ---------- Nombres de los proyectos (los barrios no se traducen)
+ES: Dúplex en Palermo
+EN: Duplex in Palermo
+ES: Piso en Bajo Belgrano
+EN: Apartment in Bajo Belgrano
+ES: Piso Olleros
+EN: Olleros Apartment
+ES: Suite Villanueva
+EN: Villanueva Suite
+ES: Piso Incas
+EN: Incas Apartment
+ES: Piso en Av. del Libertador
+EN: Apartment on Av. del Libertador
+ES: Casa en Altamira
+EN: House in Altamira
+ES: Piso Basavilbaso
+EN: Basavilbaso Apartment
+ES: Loft urbano en Espacio Walmer 2018
+EN: Urban loft at Espacio Walmer 2018
+ES: Living en Casa Villanueva
+EN: Living Room at Casa Villanueva
+ES: Cocina en Casa Villanueva
+EN: Kitchen at Casa Villanueva
+ES: Piso en Bajo Belgrano · Gutman + Lehrer
+EN: Apartment in Bajo Belgrano · Gutman + Lehrer
+
+# ---------- Títulos descriptivos de los proyectos
+ES: Un dúplex abierto a la terraza
+EN: A duplex that opens onto the terrace
+ES: Un departamento cálido y elegante
+EN: A warm, elegant apartment
+ES: Dos suites para hijos que crecen
+EN: Two suites for growing children
+ES: Una suite con todo en su lugar
+EN: A suite with everything in its place
+ES: Una cocina que hace más con menos
+EN: A kitchen that does more with less
+ES: Un dúplex con vista al bosque
+EN: A duplex overlooking the trees
+ES: Una cocina para una familia de seis
+EN: A kitchen for a family of six
+ES: Un departamento hecho de luz
+EN: An apartment made of light
+ES: Un departamento que ganó luz y espacio
+EN: An apartment that gained light and space
+ES: Un loft urbano para un millennial
+EN: An urban loft for a millennial
+ES: Un living para recibir a muchos
+EN: A living room for entertaining
+ES: Una cocina al ritmo de tres deportistas
+EN: A kitchen that keeps pace with three athletes
+
+# ---------- Tarjetas: tipo · barrio
+ES: Reforma integral · Palermo
+EN: Full renovation · Palermo
+ES: Equipamiento y diseño interior · Belgrano
+EN: Furnishing and interior design · Belgrano
+ES: Proyecto integral de interiores · Bajo Belgrano
+EN: Complete interiors project · Bajo Belgrano
+ES: Remodelación y arquitectura interior · Belgrano
+EN: Remodelling and interior architecture · Belgrano
+ES: Optimización y diseño de cocina · Belgrano R
+EN: Kitchen optimisation and design · Belgrano R
+ES: Remodelación integral de cocina · Barrio Altamira
+EN: Full kitchen remodel · Barrio Altamira
+ES: Espacio Walmer 2018 · Retiro
+EN: Espacio Walmer 2018 · Retiro
+ES: Remodelación integral y arquitectura interior · Retiro
+EN: Full remodel and interior architecture · Retiro
+ES: Reforma integral de cocina · Belgrano
+EN: Full kitchen renovation · Belgrano
+ES: Rediseño de family room y estar principal · Belgrano
+EN: Redesign of the family room and main living room · Belgrano
+ES: Belgrano, Buenos Aires
+EN: Belgrano, Buenos Aires
+ES: Bajo Belgrano, Buenos Aires
+EN: Bajo Belgrano, Buenos Aires
+ES: Retiro, Buenos Aires
+EN: Retiro, Buenos Aires
+ES: Daniel Karp
+EN: Daniel Karp
+ES: Federico Kulekdjian
+EN: Federico Kulekdjian
+ES: 160 m²
+EN: 160 m²
+ES: 90 m²
+EN: 90 m²
+
+# ---------- Fotos que se repiten (texto alternativo)
+ES: Escritorio vidriado abierto a una terraza con plantas
+EN: Glazed study opening onto a planted terrace
+ES: Living luminoso con sillones de terciopelo naranja
+EN: Bright living room with orange velvet armchairs
+ES: Sillón de terciopelo verde con puf junto al hogar, frente a un gran cuadro de Josemiel Platz
+EN: Green velvet armchair and pouf by the fireplace, facing a large painting by Josemiel Platz
+ES: Living de un piso en Bajo Belgrano con sillones giratorios y ventanal
+EN: Living room of an apartment in Bajo Belgrano, with swivel armchairs and a picture window
+ES: Dormitorio con cama doble y ventanal en esquina hacia la ciudad
+EN: Bedroom with a double bed and a corner window looking over the city
+ES: Mesa de madera bajo colgantes negros junto a la isla de cocina
+EN: Wooden table beneath black pendant lights beside the kitchen island
+ES: Cocina luminosa con cortinas de madera y una pieza central de madera
+EN: Bright kitchen with wooden blinds and a central wooden unit
+ES: Cocina con isla blanca, colgantes cromados y ventanal hacia el jardín
+EN: Kitchen with a white island, chrome pendant lights and a large window onto the garden
+ES: Estar con sillones giratorios, mesas bajas y obra de arte sobre el muro de la chimenea
+EN: Sitting room with swivel armchairs, low tables and an artwork on the chimney wall
+ES: Dormitorio con ventanal hacia la ciudad y almohadones azules
+EN: Bedroom with a large window over the city and blue cushions
+ES: Estar con sillón claro en L, butacas de cuero y madera y luz de tarde
+EN: Sitting room with a pale L-shaped sofa, leather and wood armchairs and afternoon light
+
+# ---------- Nombres que no cambian
+ES: Gutman + Lehrer
+EN: Gutman + Lehrer
+ES: WhatsApp
+EN: WhatsApp
+ES: Email
+EN: Email
+ES: Instagram
+EN: Instagram
+ES: @estudiogl
+EN: @estudiogl
+ES: Palermo
+EN: Palermo
+ES: Belgrano
+EN: Belgrano
+ES: Bajo Belgrano
+EN: Bajo Belgrano
+ES: Belgrano R
+EN: Belgrano R
+ES: Retiro
+EN: Retiro

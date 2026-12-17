@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- Versión en inglés generada por tools/i18n.py a partir de estudio/index.html. No editar a mano: los cambios se hacen en castellano y en i18n/. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio · Gutman + Lehrer</title>
+<!-- i18n:alt --><link rel="alternate" hreflang="es" href="https://gutmanlehrer.com/estudio/"><link rel="alternate" hreflang="en" href="https://gutmanlehrer.com/en/studio/"><link rel="alternate" hreflang="x-default" href="https://gutmanlehrer.com/estudio/"><!-- /i18n:alt -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/ficha.css?v=20261217g">
+<style>
+/* VOICE: el estudio habla poco: una frase del estudio, quiénes son y cómo trabajan. Nada más.
+   IDEA: una carta de presentación; mucho aire, una sola foto grande, las dos socias.
+   COLOUR and TYPE: los de ficha.css. Display en mayúsculas para lo destacado; sans para leer. */
+.hd{background:var(--bg);color:var(--ink)}
+.hd nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.ptop{padding:calc(150px + 5vw) var(--pad) 0;text-align:center}
+.ptop h1{margin:0;font:500 11.5px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.16em;color:var(--mute)}
+.lead{padding:clamp(28px,3vw,40px) var(--pad) clamp(70px,8vw,120px);text-align:center}
+.lead p{margin:clamp(44px,4.5vw,64px) auto 0;max-width:560px;font-size:18px;line-height:1.6;color:var(--soft)}
+.lead h2{margin:0 auto;max-width:780px;font:var(--dw) clamp(32px,3.8vw,54px)/1.14 var(--display);letter-spacing:.035em;text-transform:uppercase;text-wrap:balance}
+
+/* Foto plena con parallax suave */
+.plena{display:block;width:100%;margin:0;position:relative;height:clamp(420px,72vh,820px);overflow:hidden;background:#e6e2db}
+.plena img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;will-change:transform}
+
+/* Filosofía */
+.filo{margin:clamp(110px,13vw,190px) auto 0;max-width:640px;padding:0 var(--pad);text-align:center}
+.filo p{margin:0;font-size:clamp(18px,1.4vw,20px);line-height:1.65;color:var(--soft)}
+.filo p + p{margin-top:1.1em}
+.filo strong{font-weight:500;color:var(--ink)}
+
+/* Las socias */
+.soc{margin-top:clamp(140px,16vw,230px);align-items:center}
+.soc .txt{grid-column:2 / span 4}
+.soc .txt .lbl{display:block;margin-bottom:22px}
+.soc h2{margin:0;font:var(--dw) clamp(30px,3.2vw,48px)/1.08 var(--display);text-transform:uppercase}
+.soc .txt p{margin:26px 0 0;font-size:18px;line-height:1.6;color:var(--soft);max-width:26em}
+
+/* Cierre: cómo trabaja */
+.modo{margin:clamp(140px,16vw,230px) auto 0;max-width:760px;padding:0 var(--pad);text-align:center}
+.modo .hl{margin:0;font-size:clamp(26px,3vw,42px);line-height:1.2}
+.modo p.s{margin:30px auto 0;max-width:540px;font-size:18px;line-height:1.6;color:var(--soft)}
+
+@media (max-width:860px){
+  .soc .txt,.soc .sfoto{grid-column:1 / -1}
+}
+@media (max-width:560px){.plena{height:clamp(320px,58vh,500px)}}
+@media (prefers-reduced-motion:reduce){.plena img{transform:none!important}}
+.soc .sfoto{grid-column:7 / span 5;margin:0}
+.soc .sfoto .ph{aspect-ratio:1199/1312}
+.soc .sfoto img{height:100%;object-fit:cover}
+.soc figcaption{margin-top:16px}
+.soc figcaption strong{display:block;font:var(--dw) 20px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
+.soc figcaption span{display:block;margin-top:6px;font-size:14.5px;color:var(--soft)}
+@media (max-width:860px){.soc .sfoto{grid-column:1 / -1;margin-top:50px;max-width:560px}}
+/* Par de fotos a la misma altura */
+.par{display:flex;gap:var(--gap);padding:0 var(--pad);margin-top:clamp(70px,8vw,120px)}
+.par figure{margin:0}
+.par img{height:auto}
+@media (max-width:700px){.par{flex-direction:column}}
+/* Equipo: texto y dos retratos chicos */
+.equipo{margin-top:clamp(90px,10vw,150px);align-items:center}
+.equipo p{grid-column:2 / span 4;margin:0;font-size:18px;line-height:1.6;color:var(--soft)}
+.equipo p strong{font-weight:500;color:var(--ink)}
+.equipo figure{margin:0}
+.equipo .ph{aspect-ratio:3/4}
+.equipo img{height:100%;object-fit:cover}
+.equipo .a{grid-column:7 / span 2}
+.equipo .b{grid-column:9 / span 2;margin-top:clamp(40px,5vw,80px)}
+.equipo .c{grid-column:11 / span 2}
+.equipo figcaption{margin-top:12px}
+.equipo figcaption strong{display:block;font:var(--dw) 17px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
+.equipo figcaption span{display:block;margin-top:4px;font-size:13.5px;color:var(--soft)}
+@media (max-width:860px){.equipo{display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:var(--gap)}.equipo p{grid-column:1 / -1;margin-bottom:36px}}
+@media (max-width:700px){.g.equipo > figure{grid-column:auto !important}}
+</style>
+</head>
+<body>
+<header class="hd" id="hd">
+  <nav aria-label="Main"><a href="../projects/">Projects</a><a href="../services/">Services</a><a href="./" aria-current="page">Studio</a></nav>
+  <a class="logo" href="../"><b>GUTMAN + LEHRER</b></a>
+  <div class="right"><span class="lang" role="group" aria-label="Language"><a href="../../estudio/" hreflang="es" lang="es" data-lang="es">ES</a><i aria-hidden="true">/</i><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a></span><a class="u" href="#contacto">Contact</a><button class="burger" aria-label="Open menu">MENU</button></div>
+</header>
+<main>
+<section class="ptop"><h1 class="rv">Studio</h1></section>
+
+<section class="lead">
+  <h2 class="rv">Spaces made to measure for the people who live in them</h2>
+  <p class="rv">Gutman + Lehrer is an architecture and interior design studio based in Buenos Aires. Since 1996 it has designed and led full renovations, interiors for new builds and turnkey homes, from the first idea to the last piece of furniture.</p>
+</section>
+
+<figure class="plena"><img id="plx" src="../../assets/img/proyectos/gl02/GL02-15.webp" alt="Sitting room with swivel armchairs, low tables and an artwork on the chimney wall" width="1920" height="1280"></figure>
+
+<section class="filo">
+  <p class="rv"><strong>Every space is conceived around the people who will live in it.</strong> There is no imposed style: each project starts from the wishes, the needs and the real possibilities of each client.</p>
+</section>
+
+<section class="g soc" aria-labelledby="soc-t">
+  <div class="txt rv">
+    <span class="lbl">The partners</span>
+    <h2 id="soc-t">Buenos Aires, since 1996</h2>
+    <p>Giselle Gutman and Mariana Lehrer founded the studio after working in Europe, sharing the same way of understanding architecture. Since then they have completed more than a hundred residential projects.</p>
+  </div>
+  <figure class="sfoto rv"><div class="ph"><img src="../../assets/img/estudio/socias.webp" width="1199" height="1312" alt="Giselle Gutman and Mariana Lehrer in the studio, beside a bookcase filled with material samples" loading="lazy"></div><figcaption><strong>Giselle Gutman and Mariana Lehrer</strong><span>Architects (UBA) · Founding partners</span></figcaption></figure>
+</section>
+
+<section class="modo">
+  <p class="hl rv">Both partners lead every project, from the first sketch to handover</p>
+</section>
+
+<div class="par">
+  <figure class="rv" style="flex:.75"><div class="ph"><img src="../../assets/img/estudio/estudio-escritorio.webp" width="1086" height="1448" alt="One of the partners drawing on a plan, with samples of wood, stone and fabric on the desk" loading="lazy"></div></figure>
+  <figure class="rv" style="flex:1.5"><div class="ph"><img src="../../assets/img/proyectos/gl02/GL02-13.webp" width="1920" height="1280" alt="Bedroom overlooking the trees; one of the partners is about to step through the dressing-room door" loading="lazy"></div></figure>
+</div>
+
+<section class="g equipo">
+  <p class="rv">They are supported by <strong>their own team</strong> and a steady network of specialists: landscape designers, lighting designers, engineers, cabinetmakers, craft workshops and artists.</p>
+  <figure class="rv a"><div class="ph"><img src="../../assets/img/estudio/estudio-equipo.webp" width="1086" height="1448" alt="Marina, from the studio's design team, sitting in a wicker basket chair" loading="lazy"></div><figcaption><strong>Marina</strong><span>Design team</span></figcaption></figure>
+  <figure class="rv b"><div class="ph"><img src="../../assets/img/estudio/estudio-taller.webp" width="1086" height="1448" alt="A cabinetmaker's hand on a board of dark wood, in the workshop" loading="lazy"></div></figure>
+  <figure class="rv c"><div class="ph"><img src="../../assets/img/estudio/estudio-iluminacion.webp" width="1086" height="1448" alt="A collaborator adjusting a pendant lamp" loading="lazy"></div></figure>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="bgimg"><img src="../../assets/img/proyectos/gl08/GL08-00.webp" width="1900" height="1267" alt=""></div>
+  <div class="box rv">
+    <h2 class="hl">It all begins with a conversation</h2>
+    <p class="sub">Full renovations, interiors for new builds and turnkey projects.</p>
+    <div class="actions ct-go">
+        <a class="btn solid" href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener" aria-label="Message the studio on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Message on WhatsApp</a>
+        <a class="btn line" href="mailto:estudio@gl-arquitectura.com.ar">Send an email</a>
+      </div>
+  </div>
+</section>
+</main>
+
+<a class="wa-float" id="wa" href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener" aria-label="Message the studio on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+
+<footer class="ft">
+  <div class="g" style="padding:0;row-gap:40px">
+    <p class="lema hl">From the first idea to the last piece of furniture</p>
+    <div class="col"><span class="lbl">Navigation</span><a href="../projects/">Projects</a><br><a href="../services/">Services</a><br><a href="./">Studio</a><br><a href="#contacto">Contact</a></div>
+    <div class="col"><span class="lbl">Contact</span><a href="mailto:estudio@gl-arquitectura.com.ar">estudio@gl-arquitectura.com.ar</a><br><a href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener">WhatsApp +54 9 11 5700-8479</a><br><a href="https://www.instagram.com/estudiogl/" target="_blank" rel="noopener">Instagram @estudiogl</a></div>
+    <div class="col"><span class="lbl">Studio</span>Buenos Aires<br>Since 1996</div>
+    <div class="legal"><span>© 2026 Gutman + Lehrer</span><span><span class="lang" role="group" aria-label="Language"><a href="../../estudio/" hreflang="es" lang="es" data-lang="es">ES</a><i aria-hidden="true">/</i><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a></span> · <a href="#">Privacy</a></span></div>
+  </div>
+  <div class="giant" aria-hidden="true"><span id="giant">GUTMAN + LEHRER</span></div>
+</footer>
+
+<script>
+{
+  const hd=document.getElementById('hd'),wa=document.getElementById('wa'),contact=document.getElementById('contacto'),plx=document.getElementById('plx');
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let last=0,tick=false;
+  const fr=()=>{const y=scrollY,h=innerHeight;hd.classList.toggle('hide',y>200&&y>last);
+    const r=contact.getBoundingClientRect();wa.classList.toggle('on',y>h*.6&&!(r.top<h&&r.bottom>0));
+    if(!still){const b=plx.parentElement.getBoundingClientRect();if(b.bottom>0&&b.top<h){const p=(b.top+b.height/2-h/2)/(h+b.height);plx.style.transform=`translate3d(0,${(-p*14).toFixed(2)}%,0)`}}
+    last=y;tick=false};
+  addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(fr)}},{passive:true});addEventListener('resize',fr);fr();
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  const gi=document.getElementById('giant');
+  const fit=()=>{gi.style.transform='none';gi.style.transform=`scale(${gi.parentElement.clientWidth/gi.offsetWidth})`};
+  new ResizeObserver(fit).observe(gi.parentElement);document.fonts&&document.fonts.ready.then(fit);
+}
+</script>
+<script src="../../assets/js/menu.js?v=20261217g"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+# Página Proyectos (proyectos/index.html)
+ES: Proyectos · Gutman + Lehrer
+EN: Projects · Gutman + Lehrer
+ES: Proyectos del estudio
+EN: The studio's projects
+ES: Suite funcional contemporánea · Belgrano
+EN: Functional contemporary suite · Belgrano
+ES: Reforma completa con ampliación · Bajo Belgrano
+EN: Complete renovation and extension · Bajo Belgrano
+ES: Muestra Espacio Walmer 2018 · Retiro
+EN: Espacio Walmer 2018 exhibition · Retiro
+ES: Rediseño de living y family room · Belgrano
+EN: Redesign of the living and family rooms · Belgrano
+ES: La transformación completa de una vivienda existente, del proyecto a la dirección de obra.
+EN: The complete transformation of an existing home, from design to site management.
+ES: La vivienda entregada completa y lista para habitar, hasta el último objeto.
+EN: The home handed over complete and ready to live in, down to the very last object.
+ES: Living con sillones giratorios, mesas bajas redondas y ventanal
+EN: Living room with swivel armchairs, round low tables and a picture window
+ES: Suite con cama tapizada en gris, escritorio bajo el ventanal y luz perimetral
+EN: Suite with a grey upholstered bed, a desk beneath the window and perimeter lighting
+ES: Lámpara colgante verde agua sobre una mesada de madera, junto a un plano espejado
+EN: Aqua-green pendant lamp above a wooden worktop, beside a mirrored panel
+ES: Dormitorio blanco con un espejo antiguo de marco dorado
+EN: White bedroom with an antique gilt-framed mirror
+ES: Balcón cerrado con dos sillones grises frente a un ventanal
+EN: Enclosed balcony with two grey armchairs facing a large window
+ES: Living con sillón en L, butacas de madera y luz de tarde entre cortinas
+EN: Living room with an L-shaped sofa, wooden armchairs and afternoon light through the curtains

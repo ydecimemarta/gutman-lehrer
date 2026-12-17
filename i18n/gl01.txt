@@ -1,0 +1,241 @@
+# GL01 · Dúplex en Palermo
+ES: Dúplex en Palermo · Gutman + Lehrer
+EN: Duplex in Palermo · Gutman + Lehrer
+ES: Palermo, Buenos Aires
+EN: Palermo, Buenos Aires
+ES: Plantas
+EN: Floors
+ES: Piso 8 y piso 9
+EN: 8th and 9th floors
+ES: Una reforma integral pensada para transformar la manera de habitar la casa
+EN: A full renovation designed to transform the way the home is lived in
+ES: En este dúplex de Palermo, el estudio intervino las dos plantas con una misma idea: dar a los espacios <strong>una identidad común, más contemporánea, cálida y serena</strong>. La propuesta combina una paleta neutra, maderas claras, textiles y <strong>muebles diseñados a medida</strong>, con especial atención a la iluminación, el guardado y las proporciones.
+EN: In this Palermo duplex, the studio worked on both floors with a single idea: to give the spaces <strong>a shared identity, more contemporary, warm and serene</strong>. The scheme combines a neutral palette, pale woods, textiles and <strong>bespoke furniture</strong>, with particular attention to lighting, storage and proportion.
+
+# ---------- Piso 8
+ES: Piso 8
+EN: 8th floor
+ES: Lo cotidiano
+EN: Everyday life
+ES: Cada ambiente conserva su propia personalidad, pero todos forman parte de un mismo lenguaje, con continuidad y armonía a lo largo de toda la planta.
+EN: Each room keeps its own personality, yet all of them share a single language, with continuity and harmony throughout the floor.
+ES: Recibidor
+EN: Entrance hall
+ES: La entrada
+EN: The entrance
+ES: La atmósfera de este recibidor anticipa el mood general de la casa: <strong>luz suave y difusa, líneas sintéticas y materiales nobles</strong>.
+EN: The atmosphere of this entrance hall sets the mood for the whole home: <strong>soft, diffused light, pared-back lines and noble materials</strong>.
+ES: Acceso
+EN: Arrival
+ES: Escultura y biblioteca divisoria
+EN: Sculpture and dividing bookcase
+ES: Al abrir la puerta de acceso, nos recibe una escultura de <strong>Edgardo Giménez</strong>, encargada especialmente para este ambiente. El espejo de piso a techo aporta mayor luminosidad y replica la obra. Una serie de estantes conforma <strong>una biblioteca semitransparente</strong> que divide la sala de TV del acceso de una forma sutil.
+EN: Opening the front door, visitors are greeted by a sculpture by <strong>Edgardo Giménez</strong>, commissioned especially for this space. The floor-to-ceiling mirror brings in more light and reflects the work. A series of shelves forms <strong>a semi-transparent bookcase</strong> that subtly separates the TV room from the entrance.
+ES: Living
+EN: Living room
+ES: Hacia los árboles
+EN: Towards the trees
+ES: El living se abre al balcón. <strong>La luz indirecta en los cielorrasos</strong> y los paneles de listones ordenan los muros y dan calidez a la planta.
+EN: The living room opens onto the balcony. <strong>Indirect light in the ceilings</strong> and slatted panels bring order to the walls and warmth to the floor.
+ES: Living-comedor
+EN: Living and dining room
+ES: Texturas y materiales
+EN: Textures and materials
+ES: En este ambiente se combinan diversas texturas y materiales: <strong>el cuero, las maderas claras y oscuras, la piedra</strong> de la mesa del comedor y del revestimiento de las paredes, en contraste con el metal negro de los artefactos de iluminación. Esta combinación genera un ambiente contemporáneo, cálido y equilibrado.
+EN: This room brings together a range of textures and materials: <strong>leather, pale and dark woods, and the stone</strong> of the dining table and the wall cladding, set against the black metal of the light fittings. Together they create a contemporary, warm and balanced space.
+ES: Estar
+EN: Sitting room
+ES: Biblioteca a medida
+EN: Bespoke bookcase
+ES: <strong>Una biblioteca diseñada a medida</strong> enmarca el estar íntimo y sala de TV, con luz integrada en cada estante.
+EN: <strong>A bespoke bookcase</strong> frames the snug and TV room, with lighting built into every shelf.
+ES: Cocina
+EN: Kitchen
+ES: Luz continua
+EN: Continuous light
+ES: Superficies blancas, madera clara y líneas de luz que recorren cielorraso y zócalos. <strong>Todo queda guardado detrás de frentes lisos</strong>.
+EN: White surfaces, pale wood and lines of light running along the ceiling and skirting. <strong>Everything is stored away behind flush fronts</strong>.
+ES: Un estar más
+EN: One more sitting area
+ES: El balcón suma un estar entre el interior y las copas de los árboles.
+EN: The balcony adds a sitting area between the interior and the treetops.
+ES: Una casa donde interior y exterior dialogan, y donde cada ambiente conserva su personalidad dentro de un mismo lenguaje
+EN: A home where inside and outside are in dialogue, and where each room keeps its personality within a single language
+ES: Escalera
+EN: Staircase
+ES: Hacia arriba
+EN: Going up
+ES: <strong>Una escalera de madera y vidrio</strong> une las dos plantas y lleva del día a día a la parte más íntima de la casa.
+EN: <strong>A wood and glass staircase</strong> links the two floors, leading from everyday life to the most private part of the home.
+ES: Dormitorio
+EN: Bedroom
+ES: Habitación de nietos
+EN: Grandchildren's room
+ES: Habitación de huéspedes
+EN: Guest room
+
+# ---------- Piso 9
+ES: Piso 9
+EN: 9th floor
+ES: Lo íntimo
+EN: Private life
+ES: El piso superior fue concebido como un ámbito flexible y conectado con el exterior. La suite principal y el escritorio conforman un sector sereno y luminoso, pensado para el descanso y el trabajo cotidiano. Esta planta incorpora también un quincho destinado a encuentros familiares y sociales, y un gimnasio dedicado al bienestar y la actividad física.
+EN: The upper floor was conceived as a flexible space, connected to the outdoors. The principal suite and the study form a serene, light-filled area for rest and everyday work. This floor also includes an entertaining room for family and social gatherings, and a gym devoted to wellbeing and exercise.
+ES: Escritorio
+EN: Study
+ES: Trabajar entre plantas
+EN: Working among plants
+ES: <strong>Dos frentes vidriados</strong> lo abren a la terraza. Las cortinas filtran el sol y el ambiente cambia con la luz del día.
+EN: <strong>Two glazed walls</strong> open it onto the terrace. The blinds filter the sun and the room changes with the daylight.
+ES: Suite principal
+EN: Principal suite
+ES: Descanso
+EN: Rest
+ES: Luz indirecta, un revestimiento textil detrás de la cama y <strong>un vestidor con puertas de vidrio</strong>. Un cuidadoso trabajo de iluminación permite generar distintas escenas según el momento del día.
+EN: Indirect light, a fabric wall covering behind the bed and <strong>a dressing room with glass doors</strong>. A carefully planned lighting scheme creates different scenes for each moment of the day.
+ES: Mueble de TV con coffee station
+EN: TV unit with coffee station
+ES: Hall de entrada hacia la habitación
+EN: Entrance hall leading to the bedroom
+ES: Agua y luz natural
+EN: Water and natural light
+ES: <strong>Mármol, una cabina vidriada de sauna húmedo y una bañera con hidromasaje</strong> bajo la ventana. Los estantes con plantas traen el verde del exterior al interior del ambiente.
+EN: <strong>Marble, a glazed steam room and a whirlpool bath</strong> beneath the window. Shelves of plants bring the green of the outdoors into the room.
+ES: Circulación
+EN: Circulation
+ES: Hacia lo social
+EN: Towards the social spaces
+ES: Una circulación espejada lleva del área más privada al sector social, compuesto por <strong>el quincho y el gimnasio</strong>.
+EN: A mirrored corridor leads from the most private area to the social wing, made up of <strong>the entertaining room and the gym</strong>.
+ES: Quincho
+EN: Entertaining room
+ES: Para reunirse
+EN: For getting together
+ES: El quincho se proyectó como <strong>un espacio distendido para reunirse</strong>, compartir y disfrutar en familia. Reúne cocina, comedor, estar y un sector de entrenamiento.
+EN: The entertaining room was designed as <strong>a relaxed space for getting together</strong>, sharing and enjoying time as a family. It brings together a kitchen, dining area, sitting area and a workout corner.
+ES: Terraza
+EN: Terrace
+ES: Interior y exterior
+EN: Inside and outside
+ES: La terraza funciona como una extensión natural de los interiores, con vegetación, sectores de estar y distintos usos a lo largo del día. El resultado es una planta donde <strong>interior y exterior dialogan de manera fluida</strong>.
+EN: The terrace works as a natural extension of the interiors, with planting, sitting areas and different uses throughout the day. The result is a floor where <strong>inside and outside flow into one another</strong>.
+ES: Recorrido por la terraza
+EN: A walk across the terrace
+
+# ---------- Antes y después
+ES: Antes y después
+EN: Before and after
+ES: Antes
+EN: Before
+ES: Después
+EN: After
+ES: Las fotos del antes son del registro de obra del estudio; no están tomadas desde exactamente el mismo punto que las finales.
+EN: The "before" photos come from the studio's site records; they were not taken from exactly the same viewpoint as the final ones.
+ES: Elegir comparación
+EN: Choose a comparison
+ES: Deslizar para comparar antes y después
+EN: Slide to compare before and after
+ES: Cocina · vista general
+EN: Kitchen · overview
+ES: Cocina · mesada
+EN: Kitchen · worktop
+
+# ---------- Servicio
+ES: Esta obra es una <strong style="font-weight:500;color:var(--ink)">reforma integral</strong>: el estudio proyecta la nueva distribución, define materiales, iluminación y terminaciones, y dirige la obra hasta el final.
+EN: This project is a <strong style="font-weight:500;color:var(--ink)">full renovation</strong>: the studio designs the new layout, defines materials, lighting and finishes, and manages the works through to completion.
+ES: Conocer el servicio
+EN: Explore the service
+
+# ---------- Luz y materia
+ES: Cocina con barra de madera y lámpara colgante verde
+EN: Kitchen with a wooden breakfast bar and a green pendant lamp
+ES: Estante con luz integrada sobre muebles bajos
+EN: Shelf with integrated lighting above low cabinets
+ES: Luz cálida sobre madera clara
+EN: Warm light on pale wood
+ES: Nicho de mármol iluminado junto a la cama
+EN: Lit marble niche beside the bed
+ES: Biblioteca de madera en el quincho
+EN: Wooden bookcase in the entertaining room
+ES: Colgante de vidrio sobre muro textil
+EN: Glass pendant against a fabric-covered wall
+ES: Escritorio bajo luz filtrada
+EN: Study in filtered light
+ES: Repisa iluminada en el recibidor
+EN: Lit shelf in the entrance hall
+
+# ---------- Fotos (texto alternativo)
+ES: Escritorio vidriado abierto a la terraza, con muebles bajos blancos y piso de madera
+EN: Glazed study opening onto the terrace, with low white cabinets and a wooden floor
+ES: Living con sillones en ele, mesas bajas y ventanal hacia los árboles
+EN: Living room with L-shaped sofas, low tables and a large window onto the trees
+ES: Recibidor con luz difusa en el cielorraso, planta y obra enmarcada
+EN: Entrance hall with diffused ceiling light, a plant and a framed artwork
+ES: Escultura de Edgardo Giménez frente al espejo de piso a techo y biblioteca semitransparente
+EN: Sculpture by Edgardo Giménez in front of the floor-to-ceiling mirror and the semi-transparent bookcase
+ES: Sillón de cuero claro, lámpara de pie negra y panel de listones
+EN: Pale leather armchair, black floor lamp and slatted panel
+ES: Living con sillón curvo, mesas ovaladas y biblioteca iluminada al fondo
+EN: Living room with a curved sofa, oval tables and a lit bookcase beyond
+ES: Detalle del comedor: sillas tapizadas, cuencos de cerámica y aplique de luz vertical
+EN: Dining room detail: upholstered chairs, ceramic bowls and a vertical wall light
+ES: Living con sillones claros, mesa baja de piedra y comedor al fondo
+EN: Living room with pale sofas, a stone coffee table and the dining room beyond
+ES: Sillón de cuero claro junto a un panel de listones y aplique negro
+EN: Pale leather armchair beside a slatted panel and a black wall light
+ES: Comedor con mesa de piedra y colgantes de metal negro
+EN: Dining room with a stone table and black metal pendants
+ES: Estar con biblioteca a medida iluminada, pantalla con un paisaje de montañas en la niebla y cortinas de lino
+EN: Sitting room with a lit bespoke bookcase, a screen showing misty mountains and linen curtains
+ES: Sala de TV con biblioteca a medida iluminada, pantalla con un paisaje de montañas en la niebla y cortinas de lino
+EN: TV room with a lit bespoke bookcase, a screen showing misty mountains and linen curtains
+ES: Cocina con isla blanca, muebles de madera clara y líneas de luz en el cielorraso
+EN: Kitchen with a white island, pale wood units and lines of light in the ceiling
+ES: Detalle de la cocina: frentes lisos y mesada con luz bajo alacenas
+EN: Kitchen detail: flush fronts and a worktop lit from beneath the wall units
+ES: Balcón cerrado con vidrio, cielorraso de madera y dos sillones tejidos
+EN: Glass-enclosed balcony with a wooden ceiling and two woven armchairs
+ES: Escalera de madera con baranda de vidrio y pasillo con cuadros
+EN: Wooden staircase with a glass balustrade and a corridor hung with pictures
+ES: Escalera con baranda de vidrio bajo un colgante circular
+EN: Staircase with a glass balustrade beneath a circular pendant
+ES: Habitación de nietos con cama casita, papel floral y colgantes de vidrio
+EN: Grandchildren's room with a house-shaped bed, floral wallpaper and glass pendants
+ES: Habitación de huéspedes con escritorio flotante y pantalla en la pared
+EN: Guest room with a floating desk and a wall-mounted screen
+ES: Habitación de huéspedes: cama con respaldo tapizado, mantas gris y azul, cortina de voile y ventanal
+EN: Guest room: bed with an upholstered headboard, grey and blue throws, a voile curtain and a large window
+ES: Escritorio con mesa blanca y silla gris frente a un ventanal con plantas
+EN: Study with a white desk and grey chair facing a large window with plants
+ES: Escritorio con cortinas bajas y luz filtrada sobre el piso de madera
+EN: Study with lowered blinds and filtered light on the wooden floor
+ES: Suite con cabecera tapizada, colgantes de vidrio, revestimiento textil iluminado y vestidor
+EN: Suite with an upholstered headboard, glass pendants, a lit fabric wall and a dressing room
+ES: Mesa de luz con lámpara blanca y vestidor iluminado
+EN: Bedside table with a white lamp and the lit dressing room
+ES: Vestidor con puertas de vidrio y perfilería negra
+EN: Dressing room with glass doors and black frames
+ES: Mueble de TV de la suite con coffee station y listones de madera
+EN: The suite's TV unit with a coffee station and wooden slats
+ES: Coffee station integrada al mueble de TV, junto al ventanal
+EN: Coffee station built into the TV unit, beside the window
+ES: Hall de entrada a la habitación con nicho iluminado y muebles bajos
+EN: Entrance hall to the bedroom with a lit niche and low cabinets
+ES: Baño con cabina vidriada de sauna húmedo, bañera con hidromasaje revestida en mármol y estantes con plantas
+EN: Bathroom with a glazed steam room, a marble-clad whirlpool bath and shelves with plants
+ES: Vanitory de mármol con doble bacha y espejo iluminado
+EN: Marble vanity with a double basin and an illuminated mirror
+ES: Circulación espejada con banco blanco y obra enmarcada
+EN: Mirrored corridor with a white bench and a framed artwork
+ES: Quincho con cocina de madera, mesa redonda de mármol y biblioteca iluminada
+EN: Entertaining room with a wooden kitchen, a round marble table and a lit bookcase
+ES: Sector de entrenamiento con espaldar de madera junto al comedor del quincho y pantalla con un cerezo en blanco y negro
+EN: Workout corner with wooden wall bars beside the dining area, and a screen showing a cherry tree in black and white
+ES: Detalle de la biblioteca de madera con una escultura
+EN: Detail of the wooden bookcase with a sculpture
+ES: Estar del quincho con sillón tejido, mesa baja y ventanal hacia la vegetación
+EN: Sitting area of the entertaining room with a woven armchair, low table and a large window onto the greenery
+ES: Quincho con biblioteca de madera, pantalla en la pared, estantería metálica y bicicleta fija
+EN: Entertaining room with a wooden bookcase, wall-mounted screen, metal shelving and an exercise bike
+ES: Terraza al atardecer con sillones, plantas y el escritorio vidriado iluminado
+EN: Terrace at dusk with armchairs, plants and the glazed study lit up

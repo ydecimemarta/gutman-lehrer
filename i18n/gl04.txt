@@ -1,0 +1,77 @@
+# GL04 · Suite Villanueva
+ES: Suite Villanueva · Gutman + Lehrer
+EN: Villanueva Suite · Gutman + Lehrer
+ES: Suite: dormitorio, estudio y baño
+EN: Suite: bedroom, study and bathroom
+ES: Una suite pensada para un deportista de alto rendimiento
+EN: A suite designed for a high-performance athlete
+ES: Fue la <strong>tercera intervención del estudio</strong> en este departamento urbano. En etapas anteriores se reformaron y diseñaron la cocina, el lavadero, el living y una gran family room. Esta vez, el proyecto se centró en la suite de uno de los hijos: <strong>un joven deportista de alto rendimiento</strong>, con necesidades muy específicas y un estilo de vida dinámico.
+EN: This was the <strong>studio's third intervention</strong> in this city apartment. Earlier phases saw the kitchen, laundry, living room and a large family room renovated and designed. This time, the project focused on the suite of one of the sons: <strong>a young high-performance athlete</strong> with very specific needs and a dynamic lifestyle.
+ES: Guardado
+EN: Storage
+ES: Un lugar para cada cosa
+EN: A place for everything
+ES: El diseño contempló un <strong>amplio espacio de guardado para ropa y calzado deportivo</strong>, un sector de estudio funcional, estanterías para exhibir sus trofeos y un área cómoda para recibir amigos.
+EN: The design provides <strong>generous storage for clothes and sports shoes</strong>, a practical study area, shelving to display his trophies and a comfortable corner for having friends over.
+ES: Cada detalle fue pensado para lograr una experiencia de uso práctica, estética y totalmente personalizada
+EN: Every detail was considered to make the room practical, beautiful and entirely personal
+ES: Dormitorio
+EN: Bedroom
+ES: Luz para cada momento
+EN: Light for every moment
+ES: La iluminación del dormitorio y del baño fue especialmente cuidada, con <strong>escenas que permiten adaptar el clima</strong> según el momento del día y la actividad.
+EN: The lighting in the bedroom and bathroom was given special care, with <strong>scenes that adapt the mood</strong> to the time of day and the activity.
+ES: Todos los textiles se eligieron <strong>en tonos grises</strong>, con una mezcla de texturas que aportan calidez, coherencia visual y personalidad.
+EN: All the textiles were chosen <strong>in shades of grey</strong>, with a mix of textures that brings warmth, visual coherence and personality.
+ES: Cine en casa
+EN: Home cinema
+ES: Películas y partidos desde la cama
+EN: Films and matches from bed
+ES: Se diseñó también <strong>una cama funcional</strong> desde la cual se puede disfrutar de una <strong>pantalla de proyección</strong> para ver películas o partidos.
+EN: The studio also designed <strong>a practical bed</strong> from which to enjoy a <strong>projection screen</strong> for watching films or matches.
+ES: Escritorio junto al ventanal
+EN: A desk by the window
+ES: Un escritorio corrido acompaña el ventanal, entre <strong>estanterías iluminadas</strong> y un banco con almohadones para recibir amigos.
+EN: A long desk runs beneath the window, between <strong>lit shelves</strong> and a cushioned bench for friends.
+ES: Negros, grises y brillo
+EN: Blacks, greys and shine
+ES: El baño fue completamente rediseñado con una <strong>estética sofisticada en negros y grises</strong>, con materiales brillantes y una paleta contemporánea.
+EN: The bathroom was completely redesigned with <strong>a sophisticated look in blacks and greys</strong>, glossy materials and a contemporary palette.
+ES: Se eliminó la bañera existente para dar lugar a una <strong>ducha amplia con banco interior revestido y mampara completa</strong>, priorizando la funcionalidad y el confort.
+EN: The existing bath was removed to make way for <strong>a spacious shower with a clad built-in bench and a full glass screen</strong>, putting function and comfort first.
+ES: Esta obra es una <strong style="font-weight:500;color:var(--ink)">reforma integral de una suite</strong>: el estudio rediseña el dormitorio, el estudio y el baño, diseña el mobiliario a medida y resuelve materiales, iluminación y textiles.
+EN: This project is a <strong style="font-weight:500;color:var(--ink)">full renovation of a suite</strong>: the studio redesigns the bedroom, study and bathroom, designs the bespoke furniture and resolves materials, lighting and textiles.
+
+# ---------- Luz y materia
+ES: Estantes iluminados junto al escritorio
+EN: Lit shelves beside the desk
+ES: Placard gris con nicho iluminado
+EN: Grey wardrobe with a lit niche
+ES: Bacha de piedra y espejo curvo
+EN: Stone basin and curved mirror
+ES: Banco con guardado bajo el ventanal
+EN: Bench with storage beneath the window
+ES: Puerta corrediza de madera
+EN: Wooden sliding door
+ES: Escritorio bajo la ventana
+EN: Desk beneath the window
+
+# ---------- Fotos (texto alternativo)
+ES: Suite con cama tapizada en gris, banco con almohadones bajo el ventanal, vitrina iluminada y luz perimetral en el cielorraso
+EN: Suite with a grey upholstered bed, a cushioned bench beneath the window, a lit display case and perimeter lighting in the ceiling
+ES: Escritorio de madera bajo el ventanal, banco tapizado con almohadones y vitrina iluminada con calzado deportivo
+EN: Wooden desk beneath the window, an upholstered bench with cushions and a lit display case of sports shoes
+ES: Vista de la suite: escritorio y banco junto al ventanal, vitrina de puertas de vidrio con zapatillas y cama con cabecero tapizado
+EN: View of the suite: desk and bench by the window, a glass-fronted display case of trainers and a bed with an upholstered headboard
+ES: Cama con cabecero tapizado en gris, colgantes negros, lámpara de lectura y luz perimetral bajo una fotografía en blanco y negro
+EN: Bed with a grey upholstered headboard, black pendants, a reading lamp and perimeter lighting beneath a black and white photograph
+ES: Pantalla de proyección que baja del cielorraso frente a la cama, sobre un placard gris de piso a techo
+EN: Projection screen lowering from the ceiling opposite the bed, in front of a floor-to-ceiling grey wardrobe
+ES: Escritorio de madera junto al ventanal, estantes iluminados y, al fondo, la puerta abierta hacia el baño
+EN: Wooden desk by the window, lit shelves and, beyond, the open door to the bathroom
+ES: Escritorio con silla ergonómica bajo el ventanal y banco tapizado con almohadones
+EN: Desk with an ergonomic chair beneath the window and an upholstered bench with cushions
+ES: Ducha con mampara de vidrio, revestimiento negro veteado, banco interior y luz lineal; a la izquierda, la bacha de piedra gris
+EN: Shower with a glass screen, veined black cladding, a built-in bench and linear lighting; on the left, the grey stone basin
+ES: Bacha de piedra gris, espejo curvo iluminado, colgantes de madera y vitrina de guardado con frente de vidrio
+EN: Grey stone basin, an illuminated curved mirror, wooden pendants and a glass-fronted storage cabinet

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<!-- Versión en inglés generada por tools/i18n.py a partir de servicios/index.html. No editar a mano: los cambios se hacen en castellano y en i18n/. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services · Gutman + Lehrer</title>
+<!-- i18n:alt --><link rel="alternate" hreflang="es" href="https://gutmanlehrer.com/servicios/"><link rel="alternate" hreflang="en" href="https://gutmanlehrer.com/en/services/"><link rel="alternate" hreflang="x-default" href="https://gutmanlehrer.com/servicios/"><!-- /i18n:alt -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/ficha.css?v=20261217g">
+<style>
+/* VOICE: el mismo estudio sobrio de las fichas; acá explica cómo trabaja, sin vender.
+   IDEA: el cuaderno de obra: de la conversación a la casa terminada, una etapa por página.
+   PICTURE: en el proceso, una imagen fija que cambia con cada etapa (muestra, planta, moodboard, tela, obra terminada).
+   COLOUR and TYPE: los de ficha.css; el proceso va sobre una banda #E9E4DC de borde a borde; números en display.
+   LAYOUT: grilla de 12; servicios en foto + texto alternados; proceso en dos columnas con imagen fija a la izquierda. */
+.hd{background:var(--bg);color:var(--ink)}
+.hd nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.ptop{padding:calc(150px + 5vw) var(--pad) 0;text-align:center}
+.ptop h1{margin:0;font:500 11.5px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.16em;color:var(--mute)}
+.lead{padding:clamp(28px,3vw,40px) var(--pad) clamp(50px,6vw,100px);text-align:center}
+.lead h2{margin:0 auto;max-width:720px;font:300 clamp(32px,3.8vw,54px)/1.14 var(--serif);letter-spacing:.035em;text-transform:uppercase;text-wrap:balance}
+.lead p{margin:clamp(44px,4.5vw,64px) auto 0;max-width:560px;font-size:18px;line-height:1.6;color:var(--soft)}
+
+/* Servicios: foto + texto alternados */
+.svc{scroll-margin-top:90px}
+.svc .ph{aspect-ratio:4/5}
+.svc .ph img{height:100%;object-fit:cover}
+.svc .txt h3{margin:0 0 10px}
+.svc .txt .bajada{margin:0 0 22px;font:500 19px/1.35 var(--serif);color:var(--ink)}
+.inc{margin:28px 0 0;padding:0;list-style:none;columns:2;column-gap:28px;font-size:15px;line-height:1.5;color:var(--soft)}
+.inc li{break-inside:avoid;padding:6px 0;border-top:1px solid var(--line)}
+.svc a.ph{display:block;cursor:pointer}
+.svc a.ph img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.svc a.ph:hover img{transform:scale(1.025)}
+/* Etiqueta «Ver proyecto» que acompaña al mouse sobre una foto con link */
+.cur{position:fixed;left:0;top:0;z-index:60;pointer-events:none;padding:8px 13px 7px;background:rgba(244,242,238,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:var(--ink);font:500 10.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;opacity:0;transition:opacity .25s ease}
+.cur.on{opacity:1}
+@media (hover:none),(pointer:coarse){.cur{display:none}}
+
+/* Piezas a medida */
+.piezas{margin-top:clamp(120px,15vw,200px)}
+.piezas .sec-t{text-align:center;margin-bottom:18px}
+.piezas .bj{margin:0 auto 46px;max-width:520px;text-align:center;font-size:18px;color:var(--soft);padding:0 var(--pad)}
+
+/* Proceso */
+.proc{margin-top:clamp(120px,15vw,200px);background:#E9E4DC;padding:clamp(90px,10vw,150px) 0 clamp(140px,15vw,240px)}
+.proc-h{text-align:center;padding:0 var(--pad);margin-bottom:clamp(60px,7vw,100px)}
+.stage{grid-column:1 / span 6;position:sticky;top:15vh;margin:0}
+.stage .frame{position:relative;aspect-ratio:4/5;width:min(100%,500px,calc(66vh * .8));margin-left:auto;background:#ddd7ce;overflow:hidden}
+.stage img{position:absolute;inset:0;height:100%;object-fit:cover;opacity:0;transform:scale(1.03);transition:opacity .9s ease,transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.stage img.on{opacity:1;transform:none}
+.stage figcaption{margin:14px 0 0 auto;width:min(100%,500px,calc(66vh * .8));font-size:14px;color:var(--soft);min-height:1.5em}
+.steps{grid-column:8 / span 4;list-style:none;margin:0;padding:0 0 30vh}
+.step{min-height:66vh;padding:0;display:flex;flex-direction:column;justify-content:flex-start;opacity:.28;transition:opacity .35s}
+.step p strong{font-weight:600;color:var(--ink)}
+.step.on{opacity:1}
+.num{font:var(--dw) clamp(40px,3.8vw,58px)/.9 var(--display);color:var(--mute);letter-spacing:.02em}
+.step h3{margin:14px 0 16px;font:600 clamp(28px,2.6vw,38px)/1.08 var(--serif)}
+.step p{margin:0;color:var(--soft);max-width:30em}
+.step figure{display:none}
+.junto{margin:clamp(110px,12vw,200px) auto 0;max-width:760px;text-align:center;padding:0 var(--pad)}
+.junto p.hl{margin:0;font-size:clamp(26px,3vw,42px);line-height:1.2}
+.junto p.s{margin:28px auto 0;max-width:520px;font-size:18px;color:var(--soft)}
+
+/* Red de especialistas y otros encargos */
+.mas{margin-top:clamp(120px,14vw,190px);row-gap:clamp(70px,8vw,110px)}
+.mas h2{grid-column:2 / span 4;margin:0;font:var(--dw) clamp(26px,2.4vw,34px)/1.15 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.mas div{grid-column:7 / span 5}
+.mas p{margin:0;color:var(--soft)}
+.mas p + p{margin-top:18px}
+
+@media (max-width:860px){
+  .proc .g{display:block}
+  .stage{display:none}
+  .step{min-height:0;opacity:1;padding:0 0 64px}
+  .steps{padding-bottom:0}
+  .step figure{display:block;margin:22px 0 0;max-width:440px}
+  .step figure .ph{aspect-ratio:4/5}
+  .step figure img{height:100%;object-fit:cover}
+  .step figcaption{margin-top:10px;font-size:14px;color:var(--soft)}
+}
+@media (max-width:700px){.inc{columns:1}.svc .ph{order:-1}
+  .mas{row-gap:0}.mas h2 + div{margin-top:20px !important}.mas div + h2{margin-top:72px !important}}
+.mas .bul{margin:.6em 0 0;padding:0 0 0 1.1em;list-style:disc;color:var(--soft)}
+.mas .bul li{margin:.3em 0;padding-left:.2em}
+.mas .bul li::marker{color:var(--soft)}
+</style>
+</head>
+<body>
+<header class="hd" id="hd">
+  <nav aria-label="Main"><a href="../projects/">Projects</a><a href="./" aria-current="page">Services</a><a href="../studio/">Studio</a></nav>
+  <a class="logo" href="../"><b>GUTMAN + LEHRER</b></a>
+  <div class="right"><span class="lang" role="group" aria-label="Language"><a href="../../servicios/" hreflang="es" lang="es" data-lang="es">ES</a><i aria-hidden="true">/</i><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a></span><a class="u" href="#contacto">Contact</a><button class="burger" aria-label="Open menu">MENU</button></div>
+</header>
+<main>
+<section class="ptop"><h1 class="rv">Services</h1></section>
+
+<section class="lead">
+  <h2 class="rv">Designing, building and furnishing a home until it is ready to live in</h2>
+  <p class="rv">The studio is devoted to complete residential projects. Each commission brings together the disciplines it needs, <strong>coordinated by a single team and led by the partners</strong>. The result is a home that is coherent at every scale, from the layout of its spaces to the very last object.</p>
+</section>
+
+<section class="g svc blk" id="reforma-integral">
+  <a class="ph rv" data-cur="View project" href="../projects/gl01-duplex-in-palermo/" aria-label="View project: Duplex in Palermo" style="grid-column:1 / span 6"><img src="../../assets/img/proyectos/gl01/GL01-01.webp" alt="Glazed study opening onto a planted terrace" loading="lazy"></a>
+  <div class="txt rv" style="grid-column:8 / span 4">
+    <h3 class="it">Full renovation</h3>
+    <p class="bajada">The complete transformation of an existing home.</p>
+    <p>The studio designs the new layout, defines materials, lighting and finishes, and <strong>manages the works through to completion</strong>. It coordinates the trades and runs the build, so that clients take part in the important decisions <strong>without having to deal with the day-to-day of the site</strong>.</p>
+    <ul class="inc"><li>Survey and design</li><li>Technical drawings</li><li>Materials and finishes</li><li>Site management</li><li>Trades and suppliers</li><li>Furnishing and styling</li></ul>
+  </div>
+</section>
+
+<section class="g svc blk" id="obra-nueva">
+  <div class="txt rv" style="grid-column:2 / span 4">
+    <h3 class="it">Interiors for new builds</h3>
+    <p class="bajada">Interiors, considered from the very start of the build.</p>
+    <p>While a home is under construction is the moment to define its interiors. Doing so from the outset means services, lighting, joinery and furnishings are resolved in good time, and <strong>avoids late changes</strong>. The studio works alongside the design team and the site management so that architecture and interiors answer to a single idea.</p>
+    <ul class="inc"><li>Interior design</li><li>Lighting design</li><li>Bespoke joinery</li><li>Materials and finishes</li><li>Furnishing and styling</li></ul>
+  </div>
+  <a class="ph rv" data-cur="View project" href="../projects/gl06-apartment-on-av-del-libertador/" aria-label="View project: Apartment on Av. del Libertador" style="grid-column:7 / span 6"><img src="../../assets/img/proyectos/gl06/GL06-01.webp" alt="Bright living room with orange velvet armchairs" loading="lazy" style="object-position:55% 50%"></a>
+</section>
+
+<section class="g svc blk" id="llave-en-mano">
+  <a class="ph rv" data-cur="View project" href="../projects/gl06-apartment-on-av-del-libertador/" aria-label="View project: Apartment on Av. del Libertador" style="grid-column:1 / span 6"><img src="../../assets/img/proyectos/gl06/GL06-16.webp" alt="A fully dressed bedroom, with bed linen, a throw and cushions" loading="lazy" style="object-position:62% 50%"></a>
+  <div class="txt rv" style="grid-column:8 / span 4">
+    <h3 class="it">Turnkey</h3>
+    <p class="bajada">The home, handed over complete.</p>
+    <p>The studio takes care of everything a home needs to be <strong>ready to live in from the very first day</strong>. Beyond furniture and lighting, it sees to every element of daily life and hands the home over fully set up, in order and clean.</p>
+    <ul class="inc"><li>Furniture and lighting</li><li>Curtains and textiles</li><li>Household and bed linen</li><li>Tableware and everyday objects</li><li>Art and objects</li><li>Plants and flowers</li><li>Final preparation</li><li>Final clean</li></ul>
+  </div>
+</section>
+
+<section class="piezas" aria-labelledby="pz-t">
+  <h2 class="sec-t rv" id="pz-t">Bespoke pieces</h2>
+  <p class="bj rv">When a space calls for it, the studio designs bespoke furniture, joinery and storage, made by trusted workshops.</p>
+  <div class="row rv" id="row" tabindex="0" aria-label="Bespoke pieces: scroll sideways to see more">
+    <figure><img src="../../assets/img/proyectos/gl02/GL02-05.webp" alt="Wooden bookcase with integrated lighting" draggable="false" loading="lazy"><figcaption>Bookcase with integrated lighting · Apartment in Bajo Belgrano</figcaption></figure>
+    <figure><img src="../../assets/img/proyectos/gl05/GL05-06.webp" alt="Wooden worktop and shelving in a kitchen" draggable="false" loading="lazy"><figcaption>Worktop and shelving · Incas Apartment</figcaption></figure>
+    <figure><img src="../../assets/img/proyectos/gl03/GL03-05.webp" alt="Desk and shelving in a bedroom" draggable="false" loading="lazy"><figcaption>Desk and storage · Olleros Apartment</figcaption></figure>
+    <figure><img src="../../assets/img/proyectos/gl11/GL11-06.webp" alt="Lit bookcase with objects" draggable="false" loading="lazy"><figcaption>Bookcase · Living Room at Casa Villanueva</figcaption></figure>
+    <figure><div class="ph fade"><img src="../../assets/img/proyectos/gl05/GL05-08.webp" alt="Wooden laundry unit with the drying rack concealed" draggable="false" loading="lazy"><img src="../../assets/img/proyectos/gl05/GL05-09.webp" alt="" aria-hidden="true" draggable="false" loading="lazy"></div><figcaption>Laundry with a concealed drying rack · Incas Apartment</figcaption></figure>
+  </div>
+</section>
+
+<section class="proc" id="proceso" aria-labelledby="proc-t">
+  <div class="proc-h">
+    <h2 class="sec-t rv" id="proc-t">The process</h2>
+  </div>
+  <div class="g">
+    <figure class="stage" aria-hidden="true">
+      <div class="frame" id="frame"></div>
+      <figcaption id="cap"></figcaption>
+    </figure>
+    <ol class="steps" id="steps"></ol>
+  </div>
+  <div class="junto">
+    <p class="hl rv">Both partners take part in every stage, from the first conversation to handover</p>
+    <p class="s rv">The studio brings design, management and construction under a single direction and guides every decision, so that transforming a home is an experience to enjoy as much as the result.</p>
+  </div>
+</section>
+
+<section class="g mas">
+  <h2 class="rv">A network of specialists</h2>
+  <div class="rv"><p>On every project, the studio works with a trusted circle of professionals: landscape designers, lighting designers, engineers, acoustic and insulation consultants, cabinetmakers, craft workshops and artists.</p><p><strong>The studio coordinates them and answers for the final result.</strong></p></div>
+  <h2 class="rv">Other commissions</h2>
+  <div class="rv"><p>The studio also undertakes:</p><ul class="bul"><li>Design-only projects, without site management.</li><li>Complete furnishing of new homes.</li><li>Properties intended for rental.</li><li>New builds.</li></ul></div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="bgimg"><img src="../../assets/img/proyectos/gl09/GL09-01.webp" width="1920" height="1280" alt=""></div>
+  <div class="box rv">
+    <h2 class="hl">Every project begins with a conversation</h2>
+    <p class="sub">Full renovations, interiors for new builds and turnkey projects.</p>
+    <div class="actions ct-go">
+        <a class="btn solid" href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener" aria-label="Message the studio on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Message on WhatsApp</a>
+        <a class="btn line" href="mailto:estudio@gl-arquitectura.com.ar">Send an email</a>
+      </div>
+    <!-- Formulario oculto hasta conectarlo a un servicio de envío (15/12/2026). Para mostrarlo: sacar «hidden». -->
+    <form id="form" novalidate hidden>
+      <label data-req><span class="fl lbl">Name *</span><input type="text" name="nombre" required autocomplete="name"><span class="err">Please enter your name.</span></label>
+      <label data-req><span class="fl lbl">Email *</span><input type="email" name="email" required autocomplete="email"><span class="err">Please enter a valid email address.</span></label>
+      <label><span class="fl lbl">Phone or WhatsApp <i>(optional)</i></span><input type="tel" name="tel" autocomplete="tel"></label>
+      <label><span class="fl lbl">Property location</span><input type="text" name="ubicacion" placeholder="Neighbourhood and city"></label>
+      <fieldset class="wide">
+        <legend class="fl lbl">What are you looking for?</legend>
+        <div class="chips">
+          <label><input type="radio" name="tipo" value="Full renovation"><span>Full renovation</span></label>
+          <label><input type="radio" name="tipo" value="Interiors for new builds"><span>Interiors for new builds</span></label>
+          <label><input type="radio" name="tipo" value="Turnkey"><span>Turnkey</span></label>
+          <label><input type="radio" name="tipo" value="Other"><span>Other</span></label>
+        </div>
+      </fieldset>
+      <label class="wide"><span class="fl lbl">Message</span><textarea name="msg" rows="2"></textarea></label>
+      <label class="chk wide" data-req><input type="checkbox" required> <span>I agree that the studio may use these details to reply to my enquiry, in line with the privacy policy.</span></label>
+      <div class="actions wide">
+        <button class="btn solid" type="submit">Send enquiry</button>
+        <a class="btn line" href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener" aria-label="Message the studio on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Message on WhatsApp</a>
+      </div>
+      <p class="ok wide" id="ok" role="status">Sample form: on the final website, the enquiry goes straight to the studio.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<div class="cur" id="cur" aria-hidden="true">View project</div>
+<a class="wa-float" id="wa" href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener" aria-label="Message the studio on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
+
+<footer class="ft">
+  <div class="g" style="padding:0;row-gap:40px">
+    <p class="lema hl">From the first idea to the last piece of furniture</p>
+    <div class="col"><span class="lbl">Navigation</span><a href="../projects/">Projects</a><br><a href="./">Services</a><br><a href="../studio/">Studio</a><br><a href="#contacto">Contact</a></div>
+    <div class="col"><span class="lbl">Contact</span><a href="mailto:estudio@gl-arquitectura.com.ar">estudio@gl-arquitectura.com.ar</a><br><a href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener">WhatsApp +54 9 11 5700-8479</a><br><a href="https://www.instagram.com/estudiogl/" target="_blank" rel="noopener">Instagram @estudiogl</a></div>
+    <div class="col"><span class="lbl">Studio</span>Buenos Aires<br>Since 1996</div>
+    <div class="legal"><span>© 2026 Gutman + Lehrer</span><span><span class="lang" role="group" aria-label="Language"><a href="../../servicios/" hreflang="es" lang="es" data-lang="es">ES</a><i aria-hidden="true">/</i><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a></span> · <a href="#">Privacy</a></span></div>
+  </div>
+  <div class="giant" aria-hidden="true"><span id="giant">GUTMAN + LEHRER</span></div>
+</footer>
+
+
+<script>
+{
+  const IMG='../../assets/img/';
+  // Las 7 etapas del documento del estudio, en versión corta. [imagen, pie de foto, título, texto]
+  const STEPS=[
+    ['servicios/proceso-01-consulta','A study before the renovation','Initial consultation','**Every project begins with a conversation.** The studio takes the time to get to know the people who will live in the home: how they live, what they wish for and how they imagine it. Listening and observing make it possible to lay the foundations of the project together.'],
+    ['servicios/proceso-02-moodboard','Moodboard for a wellness space','Design vision','Through moodboards, sketches and reference images, the studio defines the aesthetic, the atmosphere and the way each room works. **Proposals are presented in person**, with real samples of textures, materials and finishes, to build a shared vision.'],
+    ['servicios/proceso-03-planta-render','Plan and visualisation of the same space','Concept design','Ideas become concrete proposals: **2D and 3D drawings and visualisations**, alternative layouts and a first selection of furniture, materials and finishes. The scope of works is also defined, giving an overall view before the final decisions are made.'],
+    ['servicios/proceso-04-vista','Detail drawing of a bespoke piece of furniture','Design development','Once the concept is approved, the studio **works through every detail**: technical drawings, bespoke furniture, lighting, materials, finishes and furnishings. It coordinates every discipline so that each element works and serves the design as a whole.'],
+    ['servicios/proceso-05-compras','Choosing fabrics in a showroom','Procurement','The studio selects every piece, from bespoke furniture to textiles, objects and art. **It works directly with makers and suppliers**: placing the orders, following each delivery and checking its quality.'],
+    ['servicios/proceso-06-obra','Checking the installation of the joinery','Site management and construction','The studio manages the works and coordinates contractors, trades and suppliers. **The partners personally oversee every stage**, paying close attention to each construction detail, so that clients can hand over the complexity of the build and go through it with peace of mind.'],
+    ['servicios/proceso-07-entrega','The final objects, in place','Installation and handover','Furniture, lighting, curtains and everything that completes the project are installed. If the client wishes, the studio styles the entire home: textiles, bed linen, objects, art and even the flowers. **The home is handed over ready to live in from the very first day.**']
+  ];
+  const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+  const frame=document.getElementById('frame'),cap=document.getElementById('cap'),list=document.getElementById('steps');
+  frame.innerHTML=STEPS.map(([f,c],i)=>`<img src="${IMG}${f}.webp" alt="" ${i?'loading="lazy"':''} class="${i?'':'on'}">`).join('');
+  list.innerHTML=STEPS.map(([f,c,t,p],i)=>`<li class="step${i?'':' on'}" data-i="${i}"><span class="num">${String(i+1).padStart(2,'0')}</span><h3>${esc(t)}</h3><p>${esc(p).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')}</p><figure><div class="ph"><img src="${IMG}${f}.webp" alt="${esc(c)}" loading="lazy"></div><figcaption>${esc(c)}</figcaption></figure></li>`).join('');
+  cap.textContent=STEPS[0][1];
+  const imgs=[...frame.children],steps=[...list.children];
+  const setStep=i=>{imgs.forEach((im,j)=>im.classList.toggle('on',j===i));steps.forEach((s,j)=>s.classList.toggle('on',j===i));cap.textContent=STEPS[i][1]};
+  // Paso activo = el que tiene el texto más cerca del centro de la imagen fija
+  let cur=-1,ptick=0;
+  const pick=()=>{ptick=0;if(!frame||!frame.offsetParent)return;
+    const fr=frame.getBoundingClientRect(),cy=fr.top+fr.height/2;let best=0,bd=1e9;
+    steps.forEach((s,j)=>{const a=s.querySelector('.num').getBoundingClientRect().top,b=s.querySelector('p').getBoundingClientRect().bottom,d=Math.abs((a+b)/2-cy);if(d<bd){bd=d;best=j}});
+    if(best!==cur){cur=best;setStep(best)}};
+  const req=()=>{if(!ptick){ptick=1;requestAnimationFrame(pick)}};
+  addEventListener('scroll',req,{passive:true});addEventListener('resize',req);pick();
+
+  // Header, botón flotante de WhatsApp y entrada de bloques
+  const hd=document.getElementById('hd'),wa=document.getElementById('wa'),contact=document.getElementById('contacto');
+  let last=0,tick=false;
+  const fr=()=>{const y=scrollY,h=innerHeight;hd.classList.toggle('hide',y>200&&y>last);
+    const r=contact.getBoundingClientRect();wa.classList.toggle('on',y>h*.6&&!(r.top<h&&r.bottom>0));last=y;tick=false};
+  addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(fr)}},{passive:true});fr();
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+  // Piezas a medida: tira horizontal (arrastrar, trackpad o flechas)
+  const row=document.getElementById('row');
+  const step=()=>row.children[0].offsetWidth+parseFloat(getComputedStyle(row).columnGap||30);
+  row.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();row.scrollBy({left:step(),behavior:'smooth'})}if(e.key==='ArrowLeft'){e.preventDefault();row.scrollBy({left:-step(),behavior:'smooth'})}});
+  let dx=null,dl=0;
+  row.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dx=e.clientX;dl=row.scrollLeft;row.classList.add('drag')});
+  addEventListener('pointermove',e=>{if(dx!==null)row.scrollLeft=dl-(e.clientX-dx)});
+  addEventListener('pointerup',()=>{if(dx===null)return;dx=null;row.classList.remove('drag');const s=step();row.scrollTo({left:Math.round(row.scrollLeft/s)*s,behavior:'smooth'})});
+
+  // Etiqueta que sigue al mouse sobre las fotos con link
+  const lbl=document.getElementById('cur');let cx=0,cy=0,tx=0,ty=0,raf=0;
+  const loop=()=>{cx+=(tx-cx)*.22;cy+=(ty-cy)*.22;lbl.style.transform=`translate(${cx+16}px,${cy+18}px)`;raf=Math.abs(tx-cx)+Math.abs(ty-cy)>.3?requestAnimationFrame(loop):0};
+  document.querySelectorAll('[data-cur]').forEach(a=>{
+    a.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse')return;lbl.textContent=a.dataset.cur;cx=tx=e.clientX;cy=ty=e.clientY;lbl.style.transform=`translate(${cx+16}px,${cy+18}px)`;lbl.classList.add('on')});
+    a.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;tx=e.clientX;ty=e.clientY;lbl.classList.add('on');if(!raf)raf=requestAnimationFrame(loop)});
+    a.addEventListener('pointerleave',()=>lbl.classList.remove('on'));
+  });
+  addEventListener('scroll',()=>lbl.classList.remove('on'),{passive:true});
+
+  // Formulario de muestra
+  const form=document.getElementById('form');
+  form.addEventListener('submit',e=>{e.preventDefault();let ok=true;
+    form.querySelectorAll('[data-req]').forEach(l=>{const inp=l.querySelector('input');const bad=!inp.checkValidity()||(inp.type!=='checkbox'&&!inp.value.trim());l.classList.toggle('bad',bad);if(bad)ok=false});
+    document.getElementById('ok').style.display=ok?'block':'none'});
+
+  // Nombre gigante del footer y panel de pruebas
+  const gi=document.getElementById('giant');
+  const fit=()=>{gi.style.transform='none';gi.style.transform=`scale(${gi.parentElement.clientWidth/gi.offsetWidth})`};
+  new ResizeObserver(fit).observe(gi.parentElement);document.fonts&&document.fonts.ready.then(fit);
+}
+</script>
+<script src="../../assets/js/menu.js?v=20261217g"></script>
+</body>
+</html>
