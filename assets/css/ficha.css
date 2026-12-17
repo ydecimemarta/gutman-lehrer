@@ -286,3 +286,59 @@ figure.ph-f{margin:0}
 /* El video es de 1024 × 576: se muestra chico para que no pierda definición */
 .vid{width:min(560px,calc(100% - 2 * var(--pad)));margin-left:auto;margin-right:auto}
 .vid video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#e6e2db}
+
+/* ---------- Menú mobile (auditoría mobile, 17/12/2026) ---------- */
+/* Panel a pantalla completa que se abre con «MENÚ». Lo arma assets/js/menu.js a partir del header y del footer. */
+.mnav{position:fixed;inset:0;z-index:49;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);padding:calc(86px + env(safe-area-inset-top)) var(--pad) calc(28px + env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain;visibility:hidden;opacity:0;transition:opacity .45s ease,visibility 0s linear .45s}
+.mnav.on{visibility:visible;opacity:1;transition:opacity .45s ease}
+.mnav ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.mnav li{border-bottom:1px solid var(--line);overflow:hidden}
+.mnav li a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:20px 0 18px;text-decoration:none;font:var(--dw) clamp(30px,8.6vw,44px)/1 var(--display);text-transform:uppercase;letter-spacing:.06em;transform:translateY(105%);transition:transform .7s cubic-bezier(.77,0,.18,1)}
+.mnav li a small{font:500 11px/1 var(--sans);letter-spacing:.16em;color:var(--mute)}
+.mnav li a[aria-current=page]{color:var(--mute)}
+.mnav.on li a{transform:none}
+.mnav.on li:nth-child(2) a{transition-delay:.05s}.mnav.on li:nth-child(3) a{transition-delay:.1s}.mnav.on li:nth-child(4) a{transition-delay:.15s}
+.mnav .mfoot{margin-top:auto;padding-top:48px;display:grid;gap:6px;opacity:0;transition:opacity .6s ease .25s}
+.mnav.on .mfoot{opacity:1}
+.mnav .mfoot .lbl{display:block;margin-bottom:6px}
+.mnav .mfoot a{display:inline-block;padding:7px 0;font-size:15.5px;text-decoration:none;color:var(--soft)}
+.mnav .mlang{margin-top:22px;font:500 12px/1 var(--sans);letter-spacing:.16em;color:var(--mute)}
+html.menu-open{overflow:hidden}
+html.menu-open .hd{transform:none !important;background:transparent !important;color:var(--ink) !important}
+html.menu-open .wa-float{opacity:0 !important;pointer-events:none !important}
+.burger{min-height:44px;min-width:44px;text-align:right}
+@media (min-width:861px){.mnav{display:none}}
+@media (prefers-reduced-motion:reduce){.mnav li a{transform:none}}
+
+/* ---------- Ajustes mobile (auditoría 17/12/2026) ---------- */
+@media (max-width:860px){
+  .hd{padding-top:calc(14px + env(safe-area-inset-top));padding-bottom:14px}
+  /* El comparador antes/después no traba el scroll vertical */
+  .cmp input{touch-action:pan-y}
+}
+@media (max-width:700px){
+  /* Pares y tríos de fotos: en vez de quedar diminutos, se deslizan (solo verticales) o van uno debajo del otro */
+  .par.m-swipe{overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);scrollbar-width:none;overscroll-behavior-x:contain;gap:12px}
+  .par.m-swipe::-webkit-scrollbar{display:none}
+  .par.m-swipe > .ph{flex:none !important;width:74vw;scroll-snap-align:start}
+  .par.m-stack{flex-direction:column;gap:12px}
+  .par.m-stack > .ph{flex:none !important}
+  /* Otros proyectos: tira que se desliza, como «Luz y materia» */
+  .next .more{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);margin:0 calc(-1 * var(--pad));padding:0 var(--pad) 4px;scrollbar-width:none;overscroll-behavior-x:contain}
+  .next .more::-webkit-scrollbar{display:none}
+  .next .more > .card{flex:none;width:72vw;margin-top:0 !important;scroll-snap-align:start}
+  .card h3{font-size:19px}
+  /* Contacto: la foto se ve como foto y la caja se apoya sobre ella */
+  .contact .bgimg{position:relative;aspect-ratio:4/3}
+  .contact .box{margin:-56px var(--pad) 0;padding:28px 22px 32px}
+  /* Footer: links más fáciles de tocar */
+  .ft .col a{display:inline-block;padding:5px 0}
+  .ft .col{line-height:1.7}
+  .ft .legal{margin-top:40px}
+  /* Aire: menos espacio vacío entre bloques en pantallas chicas */
+  .blk,.cap.blk{margin-top:72px}
+  .quote{padding:120px var(--pad)}
+  .intro{padding-top:96px}
+  .meta{margin-top:80px}
+  .chap{margin-top:96px}
+}

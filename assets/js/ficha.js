@@ -32,6 +32,13 @@
   addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});
   addEventListener('resize',frame);frame();
 
+  // Mobile: pares y tríos de fotos. Si son todas verticales, se deslizan de costado; si hay alguna horizontal, van una debajo de la otra.
+  document.querySelectorAll('.par').forEach(p=>{
+    const ims=[...p.querySelectorAll(':scope > .ph img')];if(!ims.length)return;
+    const vert=ims.every(i=>+i.getAttribute('width')<=+i.getAttribute('height'));
+    p.classList.add(vert&&ims.length>1?'m-swipe':'m-stack');
+  });
+
   // Entrada de bloques al hacer scroll
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
   document.querySelectorAll('.rv').forEach(el=>io.observe(el));
