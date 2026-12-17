@@ -6,12 +6,20 @@
   const EN=document.documentElement.lang==='en';
   const L=EN?{menu:'Menu',open:'Open menu',close:'Close menu',btnOpen:'MENU',btnClose:'CLOSE',contact:'Contact'}
            :{menu:'Menú',open:'Abrir menú',close:'Cerrar menú',btnOpen:'MENÚ',btnClose:'CERRAR',contact:'Contacto'};
-  // Selector de idioma: la otra versión abre en la misma sección (las anclas tienen el mismo id en los dos idiomas)
+  // Selector de idioma: la píldora se desliza hacia el otro idioma y recién ahí cambia de página.
+  // La otra versión abre en la misma sección (las anclas tienen el mismo id en los dos idiomas).
   document.addEventListener('click',e=>{
     const a=e.target.closest('.lang a[data-lang]');
-    if(!a||a.hasAttribute('aria-current')||!location.hash)return;
-    e.preventDefault();location.href=a.href.split('#')[0]+location.hash;
+    if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;
+    e.preventDefault();
+    if(a.hasAttribute('aria-current'))return;
+    const url=a.href.split('#')[0]+location.hash;
+    document.querySelectorAll('.lang').forEach(l=>l.classList.add('to-'+a.dataset.lang));
+    const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+    setTimeout(()=>{location.href=url},still?0:280);
   });
+  // Al volver con «atrás», el switch vuelve a marcar el idioma de la página
+  addEventListener('pageshow',()=>document.querySelectorAll('.lang').forEach(l=>l.classList.remove('to-en','to-es')));
   const hd=document.querySelector('.hd'),btn=hd&&hd.querySelector('.burger');
   if(!btn)return;
   const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');

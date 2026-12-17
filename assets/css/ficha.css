@@ -37,13 +37,31 @@ a{color:inherit}
 .logo b{display:block;font:var(--dw) 24px/1 var(--display);letter-spacing:.14em;white-space:nowrap}
 .logo small{display:block;margin-top:6px;font:400 9.5px/1 var(--sans);letter-spacing:.42em}
 .hd .right{display:flex;justify-content:flex-end;gap:26px;align-items:center}
-/* Selector de idioma ES / EN (header, menú mobile y footer). El idioma actual va pleno; el otro, atenuado */
-.lang{display:inline-flex;align-items:center;gap:.55em;white-space:nowrap}
-.lang a{color:inherit;text-decoration:none;opacity:.5;transition:opacity .25s}
-.lang a:is(:hover,:focus-visible){opacity:1}
+/* Selector de idioma ES / EN: switch de vidrio (segmented control). Toma el color del texto de donde está
+   (claro sobre la foto y el footer, oscuro sobre fondo claro); una píldora interior marca el idioma actual y se desliza al cambiar */
+.lang{--seg:34px;position:relative;display:inline-grid;grid-auto-flow:column;grid-auto-columns:var(--seg);align-items:center;padding:3px;border-radius:999px;
+  background:color-mix(in srgb,currentColor 9%,transparent);border:1px solid color-mix(in srgb,currentColor 20%,transparent);
+  -webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);
+  box-shadow:inset 0 1px 0 color-mix(in srgb,currentColor 14%,transparent);vertical-align:middle;white-space:nowrap;isolation:isolate;
+  font:500 10.5px/1 var(--sans);letter-spacing:.14em}
+.lang::before{content:"";position:absolute;z-index:-1;top:3px;bottom:3px;left:3px;width:var(--seg);border-radius:999px;
+  background:color-mix(in srgb,currentColor 24%,transparent);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 1px 2px rgba(0,0,0,.12),0 3px 10px rgba(0,0,0,.08);
+  transition:transform .32s cubic-bezier(.3,.7,.2,1)}
+.lang:has(a[data-lang=en][aria-current])::before{transform:translateX(100%)}
+.lang.to-en::before{transform:translateX(100%) !important}
+.lang.to-es::before{transform:none !important}
+.lang a{display:block;padding:6px 0 6px .14em;text-align:center;color:inherit;text-decoration:none;opacity:.55;transition:opacity .25s}
+.lang a:is(:hover,:focus-visible){opacity:.9}
 .lang a[aria-current]{opacity:1;cursor:default}
-.lang i{font-style:normal;opacity:.4}
-.hd .right .lang a{padding:12px 0}
+.lang a:focus-visible{outline:1px solid currentColor;outline-offset:1px;border-radius:999px}
+.lang i{display:none}
+/* Sobre fondo claro (header sólido, menú mobile): píldora blanca, como los controles de Apple */
+.hd.solid .lang,.mnav .lang{background:rgba(26,24,22,.05);border-color:rgba(26,24,22,.08);box-shadow:inset 0 1px 2px rgba(26,24,22,.05)}
+.hd.solid .lang::before,.mnav .lang::before{background:rgba(255,255,255,.92);box-shadow:0 1px 2px rgba(26,24,22,.10),0 3px 10px rgba(26,24,22,.07)}
+.ft .legal .lang{font-size:10px}
+@media (prefers-reduced-motion:reduce){.lang::before{transition:none}}
+@media (max-width:700px){.ft .legal .lang{--seg:46px;font-size:11px}.ft .legal .lang a{padding:10px 0 10px .14em}}
 .burger{display:none;background:none;border:0;color:inherit;font:400 13px/1 var(--sans);letter-spacing:.15em;padding:12px 0;cursor:pointer}
 
 /* ---------- Portada ---------- */
@@ -309,9 +327,8 @@ figure.ph-f{margin:0}
 .mnav.on .mfoot{opacity:1}
 .mnav .mfoot .lbl{display:block;margin-bottom:6px}
 .mnav .mfoot a{display:inline-block;padding:7px 0;font-size:15.5px;text-decoration:none;color:var(--soft)}
-.mnav .mlang{justify-self:start;margin-top:16px;font:500 12px/1 var(--sans);letter-spacing:.16em;color:var(--mute)}
-.mnav .mfoot .mlang a{padding:12px 0;font-size:12px;color:inherit}
-.mnav .mfoot .mlang a[aria-current]{color:var(--ink)}
+.mnav .mlang{--seg:52px;justify-self:start;margin-top:22px;font-size:12px;color:var(--ink)}
+.mnav .mfoot .mlang a{padding:11px 0 11px .14em;font-size:12px;color:inherit}
 html.menu-open{overflow:hidden}
 html.menu-open .hd{transform:none !important;background:transparent !important;color:var(--ink) !important}
 html.menu-open .wa-float{opacity:0 !important;pointer-events:none !important}
