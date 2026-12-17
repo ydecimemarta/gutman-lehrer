@@ -1,0 +1,76 @@
+# GL11 · Living en Casa Villanueva
+# La intro va en primera persona («nos encargó») porque así la aprobaron las socias; el inglés la respeta.
+ES: Living en Casa Villanueva · Gutman + Lehrer
+EN: Living Room at Casa Villanueva · Gutman + Lehrer
+ES: Rediseño de family room y estar principal
+EN: Redesign of the family room and main living room
+ES: Diseño italiano para un living con muchos invitados
+EN: Italian design for a living room that welcomes many guests
+ES: La familia nos encargó un nuevo proyecto para <strong>el estar principal de la casa</strong>, pensado para recibir a numerosos invitados. El encargo incluyó también el rediseño del <strong>family room</strong> contiguo a la terraza, donde suelen hacer asados y compartir gran parte de sus fines de semana.
+EN: The family asked us for a new project for <strong>the main living room of the house</strong>, designed to welcome large numbers of guests. The brief also included redesigning the <strong>family room</strong> next to the terrace, where they often have barbecues and spend much of their weekends together.
+ES: Estar principal
+EN: Main living room
+ES: Un estar para recibir
+EN: A living room for entertaining
+ES: El estar principal está pensado para <strong>encuentros de hasta 20 personas</strong>, con dos áreas de sillones de diseño italiano, varias mesas de apoyo que combinan mármoles y maderas y una cuidada iluminación.
+EN: The main living room is designed for <strong>gatherings of up to 20 people</strong>, with two seating areas of Italian-designed sofas, several side tables combining marbles and woods, and carefully considered lighting.
+ES: Texturas cálidas
+EN: Warm textures
+ES: <strong>Una consola de mármol oscuro</strong> detrás del sillón, mesas auxiliares de madera y almohadones en tonos tierra completan los sillones claros.
+EN: <strong>A dark marble console</strong> behind the sofa, wooden side tables and earth-toned cushions complement the pale sofas.
+ES: Un estar para recibir y un family room para el fin de semana
+EN: A living room for entertaining and a family room for the weekend
+ES: Transición
+EN: Transition
+ES: Hacia el family room
+EN: Towards the family room
+ES: El paso que une el living con el family room <strong>anticipa el lenguaje del otro espacio</strong>: un varillado similar al de la pared del sillón, donde en este caso cada paño se enteló. En la otra pared, <strong>fotos en blanco y negro</strong> enmarcadas en madera oscura acompañan el recorrido.
+EN: The passage linking the living room to the family room <strong>anticipates the language of the space beyond</strong>: battens like those on the wall behind the sofa, here with each panel upholstered in fabric. On the opposite wall, <strong>black and white photographs</strong> framed in dark wood line the way.
+ES: Family room
+EN: Family room
+ES: El protagonista es el <strong>gran sillón con pouf apoyapiés</strong>, donde se sientan cómodamente <strong>seis personas</strong> a disfrutar de una película o un evento deportivo. Lo acompañan dos sets de mesitas auxiliares con base cromada y tapa laqueada de color.
+EN: The centrepiece is the <strong>large sofa with a footstool pouf</strong>, where <strong>six people</strong> can sit comfortably to enjoy a film or a sporting event. It is joined by two sets of side tables with chrome bases and coloured lacquered tops.
+ES: Por detrás del sillón, la pared se revistió con un <strong>varillado de madera oscura y paños de vidrio opacado</strong> que reflejan sutilmente el ambiente.
+EN: Behind the sofa, the wall was clad in <strong>dark wood battens and panels of frosted glass</strong> that subtly reflect the room.
+ES: Biblioteca
+EN: Bookcase
+ES: Frente al sillón
+EN: Facing the sofa
+ES: La biblioteca que enfrenta el sillón contiene, además de la TV, <strong>una cava detrás de puertas</strong> y varios recuerdos personales.
+EN: The bookcase facing the sofa holds not only the TV but also <strong>a wine cellar behind doors</strong> and a number of personal mementoes.
+ES: Esta obra es un <strong style="font-weight:500;color:var(--ink)">rediseño de espacios de estar</strong>: el estudio define el equipamiento, los revestimientos, la iluminación y los objetos para cada forma de reunirse.
+EN: This project is a <strong style="font-weight:500;color:var(--ink)">redesign of living spaces</strong>: the studio defines the furniture, finishes, lighting and objects for every way of getting together.
+
+# ---------- Luz y materia
+ES: Biblioteca iluminada
+EN: Lit bookcase
+ES: Hogar revestido en madera
+EN: Wood-clad fireplace
+ES: Consola de mármol y cuencos
+EN: Marble console and bowls
+ES: Luz de tarde en el estar
+EN: Afternoon light in the living room
+ES: Verde lima y gris
+EN: Lime green and grey
+
+# ---------- Fotos (texto alternativo)
+ES: Estar principal con sillón claro en L, butacas de cuero y madera, mesas de mármol y luz de tarde entre cortinas de voile
+EN: Main living room with a pale L-shaped sofa, leather and wood armchairs, marble tables and afternoon light through voile curtains
+ES: Estar principal con dos áreas de sillones claros, butacas de cuero y madera, cortinas de voile y luz de tarde sobre el piso de madera
+EN: Main living room with two areas of pale sofas, leather and wood armchairs, voile curtains and afternoon light on the wooden floor
+ES: Sillón claro en L con mesa ratona ovalada de mármol negro, mesa auxiliar roja y el hogar revestido en madera
+EN: Pale L-shaped sofa with an oval black marble coffee table, a red side table and the wood-clad fireplace
+ES: Consola de mármol oscuro con dos cuencos rojos detrás del sillón, junto a un panel de madera
+EN: Dark marble console with two red bowls behind the sofa, beside a wooden panel
+ES: Sillón claro con almohadones color tabaco, mesa auxiliar de varillas de madera y luz filtrada por cortinas de voile
+EN: Pale sofa with tobacco-coloured cushions, a slatted wooden side table and light filtered through voile curtains
+ES: Pasillo con paños entelados grises y varillado oscuro iluminado, fotografías en blanco y negro y el family room al fondo
+EN: Corridor with grey fabric panels and lit dark battens, black and white photographs and the family room beyond
+ES: Family room con gran sillón gris en L con pouf, almohadones verde lima, mesitas cromadas con tapa de color y una pared de paños verdes con varillado oscuro
+EN: Family room with a large grey L-shaped sofa and pouf, lime green cushions, chrome side tables with coloured tops and a wall of green panels with dark battens
+ES: Almohadones verde lima, grises y a rayas sobre el sillón gris, con una piel clara y una bandeja verde lima
+EN: Lime green, grey and striped cushions on the grey sofa, with a pale sheepskin and a lime green tray
+ES: Biblioteca gris iluminada con televisor, objetos y muebles bajos de madera oscura, frente al pouf con una bandeja verde lima
+EN: Lit grey bookcase with a television, objects and low dark wood cabinets, facing the pouf with a lime green tray
+ES: Mesitas encastrables con base cromada y tapa verde lima, con una taza roja, junto al pouf
+EN: Nesting side tables with chrome bases and lime green tops, with a red cup, beside the pouf

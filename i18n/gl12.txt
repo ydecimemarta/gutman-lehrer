@@ -1,0 +1,67 @@
+# GL12 · Cocina en Casa Villanueva
+ES: Cocina en Casa Villanueva · Gutman + Lehrer
+EN: Kitchen at Casa Villanueva · Gutman + Lehrer
+ES: Reforma integral de cocina, comedor y laundry, con redistribución de espacios
+EN: Full renovation of the kitchen, dining room and laundry, with a new layout
+ES: Máxima funcionalidad para una familia con mucha actividad
+EN: Maximum functionality for a very active family
+ES: Los propietarios pidieron una renovación completa. Se trata de una familia con <strong>tres hijos adolescentes varones, deportistas</strong>, con mucha actividad, que requiere la máxima funcionalidad en la cocina, el comedor diario y el laundry.
+EN: The owners asked for a complete renovation. They are a family with <strong>three teenage sons, all athletes</strong>, with a busy routine that demands maximum functionality from the kitchen, the breakfast room and the laundry.
+ES: Redistribución
+EN: A new layout
+ES: Un comedor diario más grande
+EN: A larger breakfast room
+ES: Había que <strong>ampliar la superficie del comedor diario</strong> para albergar a una familia numerosa, incorporando el área de cocina. Se realizó la demolición completa de todo el sector, la redistribución de los espacios y nueva mampostería.
+EN: The <strong>breakfast room needed to be enlarged</strong> to seat a large family, taking in part of the kitchen area. The whole area was completely stripped out, the spaces were redistributed and new walls were built.
+ES: Se colocaron revestimientos nuevos en pisos y paredes, y carpinterías de aluminio con DVH en las ventanas.
+EN: New floor and wall finishes were laid, and the windows were fitted with double-glazed aluminium frames.
+ES: Una cocina pensada para el ritmo de una familia de deportistas
+EN: A kitchen designed for the pace of a family of athletes
+ES: Materiales y luz
+EN: Materials and light
+ES: Madera, acero y blanco
+EN: Wood, steel and white
+ES: El amoblamiento de cocina se diseñó en <strong>melamina Teka y color visón</strong>, con electrodomésticos en acero inoxidable. La isla central con banquetas para el desayuno completa el área de apoyo, también con mesada de <strong>Silestone blanco puro</strong>, para contribuir a la higiene y la luminosidad.
+EN: The kitchen units were designed in <strong>teak and mink-coloured melamine</strong>, with stainless steel appliances. The central island, with stools for breakfast, completes the work area, also topped in <strong>pure white Silestone</strong> for hygiene and brightness.
+ES: Los cielorrasos se diseñaron en función de una óptima iluminación sobre las superficies de trabajo, con <strong>perímetro de leds y spots embutidos</strong>.
+EN: The ceilings were designed to give optimum lighting over the work surfaces, with <strong>perimeter LEDs and recessed spotlights</strong>.
+ES: Una biblioteca de doble frente
+EN: A double-sided bookcase
+ES: <strong>Una biblioteca de doble frente</strong> divide el comedor diario de la cocina y exhibe vajilla de diseño y recuerdos familiares. La mesa de comedor tiene tapa de madera laqueada y base de acero inoxidable, según un diseño italiano.
+EN: <strong>A double-sided bookcase</strong> separates the breakfast room from the kitchen and displays designer tableware and family mementoes. The dining table has a lacquered wooden top and a stainless steel base, to an Italian design.
+ES: Laundry
+EN: Laundry
+ES: Cada cosa en su casillero
+EN: Everything in its locker
+ES: En el laundry se proyectaron espacio de almacenamiento, área de planchado, área de lavado y un mueble especial con <strong>casilleros para clasificar la ropa lista</strong>. Se estudió además un sistema de <strong>inyección y extracción de aire</strong>, y aire acondicionado específico.
+EN: The laundry was planned with storage space, an ironing area, a washing area and a special unit with <strong>lockers for sorting the finished laundry</strong>. A dedicated <strong>air supply and extraction system</strong> and its own air conditioning were also designed.
+ES: Esta obra es una <strong style="font-weight:500;color:var(--ink)">reforma integral de cocina, comedor y laundry</strong>: el estudio redistribuye los espacios, diseña el amoblamiento a medida y resuelve materiales, iluminación y ventilación.
+EN: This project is a <strong style="font-weight:500;color:var(--ink)">full renovation of the kitchen, dining room and laundry</strong>: the studio redistributes the spaces, designs the bespoke units and resolves materials, lighting and ventilation.
+
+# ---------- Luz y materia
+ES: Estantes de acero iluminados
+EN: Lit steel shelves
+ES: Biblioteca de doble frente
+EN: Double-sided bookcase
+ES: Isla de Silestone blanco
+EN: White Silestone island
+ES: Campanas cromadas sobre la isla
+EN: Chrome hoods above the island
+ES: Canastos de mimbre en los casilleros del laundry
+EN: Wicker baskets in the laundry lockers
+
+# ---------- Fotos (texto alternativo)
+ES: Cocina con isla de mesada blanca bajo dos campanas cromadas, muebles color visón, cava de vinos y heladeras de acero
+EN: Kitchen with a white-topped island beneath two chrome hoods, mink-coloured units, a wine fridge and steel refrigerators
+ES: Cocina con muebles de madera color visón, isla con mesada blanca, campana de acero y ventanas hacia un patio con plantas
+EN: Kitchen with mink-coloured wooden units, an island with a white top, a steel hood and windows onto a planted patio
+ES: Isla con mesada de Silestone blanco y banqueta blanca bajo una campana de acero y un colgante cromado
+EN: Island with a white Silestone top and a white stool beneath a steel hood and a chrome pendant
+ES: Cocina en L con mesada blanca, bacha bajo la ventana, estantes de acero iluminados y hornos empotrados
+EN: L-shaped kitchen with a white worktop, a sink beneath the window, lit steel shelves and built-in ovens
+ES: Estantes de acero inoxidable iluminados con frascos de vidrio, utensilios y una tostadora sobre la mesada blanca
+EN: Lit stainless steel shelves with glass jars, utensils and a toaster on the white worktop
+ES: Biblioteca de madera con jarra amarilla y vajilla verde, junto a la cocina, frente a una mesa con sillas verdes y una fuente de limones
+EN: Wooden bookcase with a yellow jug and green tableware beside the kitchen, facing a table with green chairs and a bowl of lemons
+ES: Mueble del laundry con puertas de vidrio esmerilado con nombres, casilleros con la ropa del colegio y estantes para los botines
+EN: Laundry unit with named frosted-glass doors, lockers holding school uniforms and shelves for football boots

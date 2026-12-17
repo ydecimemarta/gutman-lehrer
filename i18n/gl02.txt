@@ -1,0 +1,99 @@
+# GL02 · Piso en Bajo Belgrano (2025)
+ES: Proyecto integral de interiores
+EN: Complete interiors project
+ES: Una vivienda cálida, elegante y funcional, para lo cotidiano y para los encuentros
+EN: A warm, elegant and practical home, for everyday life and for entertaining
+ES: Una segunda intervención en este departamento, esta vez para acompañar <strong>una nueva dinámica familiar</strong>. El proyecto incluyó, además, la incorporación del balcón como un nuevo espacio de estar, integrado al living y en continuidad con el área social de la casa.
+EN: A second intervention in this apartment, this time to accompany <strong>a new family dynamic</strong>. The project also brought the balcony in as a new sitting area, integrated with the living room and continuous with the social spaces of the home.
+ES: Un mismo lenguaje recorre todos los ambientes: <strong>materiales nobles, iluminación cálida y líneas puras</strong> que construyen una atmósfera contemporánea y acogedora.
+EN: A single language runs through every room: <strong>noble materials, warm lighting and clean lines</strong> that build a contemporary, welcoming atmosphere.
+ES: Entrada
+EN: Entrance
+ES: Madera y laca
+EN: Wood and lacquer
+ES: Un panel de madera natural y un frente laqueado acompañan la entrada y <strong>esconden el guardado</strong>, con luz rasante que marca el recorrido. La distribución y las visuales se trabajaron para <strong>ganar amplitud y abrir la casa hacia el exterior</strong>.
+EN: A natural wood panel and a lacquered front line the entrance and <strong>conceal the storage</strong>, with grazing light marking the way. The layout and sightlines were reworked to <strong>gain a sense of space and open the home to the outside</strong>.
+ES: Living
+EN: Living room
+ES: Profundidad y contraste
+EN: Depth and contrast
+ES: <strong>Los revestimientos oscuros</strong> se combinan con superficies claras y madera natural, y generan profundidad, contraste y equilibrio visual.
+EN: <strong>Dark wall finishes</strong> are paired with pale surfaces and natural wood, creating depth, contrast and visual balance.
+ES: Muebles a medida
+EN: Bespoke furniture
+ES: Luz en cada estante
+EN: Light on every shelf
+ES: <strong>Muebles a medida y guardado integrado</strong>, diseñados para cada sector. La iluminación, en distintos niveles y escenas, destaca objetos y texturas.
+EN: <strong>Bespoke furniture and built-in storage</strong>, designed for each area. Lighting on several levels and in different scenes picks out objects and textures.
+ES: Estar
+EN: Sitting room
+ES: Luz filtrada
+EN: Filtered light
+ES: <strong>Un rincón de lectura</strong> junto al ventanal. Las cortinas filtran el sol y la biblioteca iluminada acompaña desde el fondo.
+EN: <strong>A reading corner</strong> by the window. The curtains filter the sun, and the lit bookcase glows in the background.
+ES: Materiales nobles, iluminación cálida y líneas puras, en una casa donde cada detalle forma parte de una propuesta integral
+EN: Noble materials, warm lighting and clean lines, in a home where every detail is part of a single, complete vision
+ES: Escritorio
+EN: Study
+ES: Para trabajar
+EN: For working
+ES: <strong>Bibliotecas blancas a medida</strong>, con luz integrada, ordenan libros y objetos y dejan el plano de trabajo despejado.
+EN: <strong>Bespoke white bookcases</strong> with integrated lighting keep books and objects in order and leave the desk clear.
+ES: Dormitorio
+EN: Bedroom
+ES: Vista a los árboles
+EN: A view of the trees
+ES: <strong>Un frente de guardado blanco</strong> integra la televisión y un nicho de madera iluminado, frente al ventanal.
+EN: <strong>A white wall of storage</strong> houses the television and a lit wooden niche, opposite the window.
+ES: <strong>Revestimiento veteado</strong>, un vanitory de madera con mesada blanca y luz indirecta detrás del espejo.
+EN: <strong>Veined wall cladding</strong>, a wooden vanity with a white top and indirect light behind the mirror.
+ES: Diseño y forma de habitar
+EN: Design and a way of living
+ES: Una casa sofisticada, luminosa y confortable, donde <strong>cada detalle forma parte de una propuesta integral</strong> y donde diseño, funcionalidad y forma de habitar conviven en armonía.
+EN: A sophisticated, light-filled and comfortable home, where <strong>every detail is part of a single, complete vision</strong> and where design, function and a way of living sit in harmony.
+ES: Esta obra es un <strong style="font-weight:500;color:var(--ink)">diseño integral de interiores</strong>: interiores, iluminación, muebles a medida y equipamiento, resueltos con un mismo criterio en toda la casa.
+EN: This project is a <strong style="font-weight:500;color:var(--ink)">complete interior design</strong>: interiors, lighting, bespoke furniture and furnishings, resolved with the same approach throughout the home.
+
+# ---------- Luz y materia
+ES: Panel de madera con una obra enmarcada en luz
+EN: Wooden panel with an artwork framed in light
+ES: Muro texturado, piedra oscura y escultura
+EN: Textured wall, dark stone and sculpture
+ES: La misma pieza, vista desde el comedor
+EN: The same piece, seen from the dining room
+ES: Toilette en revestimiento oscuro
+EN: Powder room in dark cladding
+
+# ---------- Fotos (texto alternativo)
+ES: Living con muro de revestimiento oscuro, mesa baja de vidrio negro y sillones claros frente al ventanal
+EN: Living room with a dark-clad wall, a black glass coffee table and pale armchairs facing the window
+ES: Living de doble frente con sillones, alfombras y ventanales hacia los árboles
+EN: Dual-aspect living room with armchairs, rugs and large windows onto the trees
+ES: Pasillo de entrada entre un frente laqueado gris y un panel de madera
+EN: Entrance corridor between a grey lacquered front and a wooden panel
+ES: Living con sillón de cuero en ele, muro de revestimiento oscuro y ventanales hacia los árboles
+EN: Living room with an L-shaped leather sofa, a dark-clad wall and large windows onto the trees
+ES: Living con cielorraso curvo, sillones claros y biblioteca de madera junto a un muro texturado
+EN: Living room with a curved ceiling, pale armchairs and a wooden bookcase beside a textured wall
+ES: Living con sillón de cuero gris y, al fondo, el comedor con dos lámparas circulares
+EN: Living room with a grey leather sofa and, beyond, the dining room with two circular lamps
+ES: Sillón gris frente al ventanal, con sillones tejidos y vegetación
+EN: Grey sofa facing the window, with woven armchairs and greenery
+ES: Muro del hogar de frente: biblioteca de madera iluminada, panel claro con obra azul, piedra oscura y fuego a lo largo
+EN: The fireplace wall head-on: a lit wooden bookcase, a pale panel with a blue artwork, dark stone and a long linear fire
+ES: Biblioteca de madera con luz en cada estante
+EN: Wooden bookcase with light on every shelf
+ES: Muro texturado, piedra oscura y escultura sobre una mesa negra
+EN: Textured wall, dark stone and a sculpture on a black table
+ES: Rincón de lectura con sillón curvo junto a cortinas que filtran la luz
+EN: Reading corner with a curved armchair beside light-filtering curtains
+ES: Escritorio con mueble blanco a medida y sillón verde junto a la ventana
+EN: Study with bespoke white joinery and a green armchair by the window
+ES: Escritorio con mesa blanca, biblioteca iluminada y cortina que filtra la luz
+EN: Study with a white desk, a lit bookcase and a light-filtering curtain
+ES: Dormitorio con frente de guardado blanco, nicho de madera iluminado y ventanal
+EN: Bedroom with a white wall of storage, a lit wooden niche and a large window
+ES: Baño con revestimiento veteado, bañera con mampara y vanitory de madera
+EN: Bathroom with veined cladding, a bath with a glass screen and a wooden vanity
+ES: Living con ventanales de piso a techo hacia las copas de los árboles
+EN: Living room with floor-to-ceiling windows onto the treetops

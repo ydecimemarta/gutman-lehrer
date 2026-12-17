@@ -1,0 +1,103 @@
+# GL05 · Piso Incas
+ES: Piso Incas · Gutman + Lehrer
+EN: Incas Apartment · Gutman + Lehrer
+ES: Optimización y diseño de cocina
+EN: Kitchen optimisation and design
+ES: Cocina, comedor diario, lavadero y dos baños
+EN: Kitchen, breakfast room, laundry and two bathrooms
+ES: Belgrano R, Buenos Aires
+EN: Belgrano R, Buenos Aires
+ES: Una cocina pensada para hacer más con menos
+EN: A kitchen designed to do more with less
+ES: La intervención abarcó toda la propiedad, destacándose la cocina y los dos baños. En la cocina, el desafío era <strong>concentrar múltiples funciones en pocos metros cuadrados</strong>, sin resignar amplitud ni comodidad de uso.
+EN: The work covered the whole property, with the kitchen and the two bathrooms at its heart. In the kitchen, the challenge was to <strong>fit many functions into very few square metres</strong>, without giving up a sense of space or ease of use.
+ES: La pieza central
+EN: The central piece
+ES: El corazón del proyecto
+EN: The heart of the project
+ES: Para lograrlo, el estudio diseñó <strong>una pieza central que organiza el espacio</strong>. Incorpora guardado, sector de lavado, superficies de apoyo y comedor diario.
+EN: To achieve this, the studio designed <strong>a central piece that organises the space</strong>. It combines storage, a laundry area, work surfaces and a breakfast table.
+ES: Dos caras
+EN: Two sides
+ES: Una sola pieza
+EN: A single piece
+ES: De un lado, <strong>la mesa del comedor diario</strong>. Del otro, el lavadero, con mesada de apoyo y tendedero.
+EN: On one side, <strong>the breakfast table</strong>. On the other, the laundry, with a work surface and a drying rack.
+ES: Lavadero
+EN: Laundry
+ES: Todo a mano
+EN: Everything to hand
+ES: <strong>El tendedero de acero queda oculto</strong> en la pieza y se extiende solo cuando hace falta. El lavarropas y la pileta quedan detrás de puertas.
+EN: <strong>The steel drying rack stays concealed</strong> within the piece and pulls out only when needed. The washing machine and sink sit behind doors.
+ES: Planos espejados
+EN: Mirrored surfaces
+ES: Más luz, más espacio
+EN: More light, more space
+ES: La incorporación de <strong>planos espejados</strong> potencia la luz natural y multiplica visualmente las dimensiones del ambiente.
+EN: <strong>Mirrored surfaces</strong> amplify the natural light and visually multiply the size of the room.
+ES: Una pieza central que organiza todo el espacio y se convierte en el verdadero corazón del proyecto
+EN: A central piece that organises the whole space and becomes the true heart of the project
+ES: Guardado al máximo
+EN: Storage, maximised
+ES: Cada mueble se diseñó a medida para aprovechar al máximo la capacidad de guardado: <strong>alacenas hasta el techo</strong>, estantes abiertos y un nicho de madera y piedra iluminado para la coffee station.
+EN: Every unit was made to measure to get the most out of the storage: <strong>wall cupboards up to the ceiling</strong>, open shelves and a lit wood and stone niche for the coffee station.
+ES: Baños
+EN: Bathrooms
+ES: Líneas simples
+EN: Simple lines
+ES: La intervención se completó con <strong>la renovación de los dos baños</strong> de la planta, resueltos con líneas simples y materiales durables que acompañan el lenguaje contemporáneo del resto de la vivienda.
+EN: The work was completed with <strong>the renovation of both bathrooms</strong> on the floor, resolved with simple lines and durable materials in keeping with the contemporary language of the rest of the home.
+ES: Dos escalas
+EN: Two scales
+ES: Un baño amplio y uno compacto
+EN: One spacious bathroom, one compact
+ES: En el primero, <strong>una mesada larga con nicho de madera iluminado</strong> y ducha con mampara corrediza. En el segundo, más angosto, una pileta compacta, botiquín de madera y grifería negra.
+EN: In the first, <strong>a long vanity top with a lit wooden niche</strong> and a shower with a sliding screen. In the second, narrower one, a compact basin, a wooden mirror cabinet and black taps.
+ES: Esta obra es una <strong style="font-weight:500;color:var(--ink)">optimización y diseño de cocina y baños</strong>: el estudio reorganiza el espacio, diseña cada mueble a medida y resuelve guardado e iluminación para que todo funcione mejor.
+EN: This project is a <strong style="font-weight:500;color:var(--ink)">kitchen and bathroom optimisation and design</strong>: the studio reorganises the space, designs every piece of furniture to measure and resolves storage and lighting so that everything works better.
+
+# ---------- Luz y materia
+ES: Nicho de madera y piedra iluminado para la coffee station
+EN: Lit wood and stone niche for the coffee station
+ES: Planos espejados que multiplican la luz
+EN: Mirrored surfaces that multiply the light
+ES: Lámpara verde agua sobre la mesada de madera
+EN: Aqua-green lamp above the wooden worktop
+ES: Estantes abiertos y bowls blancos
+EN: Open shelves and white bowls
+ES: Tendedero de acero extensible
+EN: Pull-out steel drying rack
+ES: Nicho de madera iluminado en el baño
+EN: Lit wooden niche in the bathroom
+
+# ---------- Fotos (texto alternativo)
+ES: Cocina luminosa con cortinas de madera, mesada blanca y la pieza central de madera con espejo
+EN: Bright kitchen with wooden blinds, a white worktop and the central wooden piece with a mirror
+ES: Cocina abierta con mesa de madera adosada a una pieza central con espejo, lámpara verde agua y ventanas con cortinas de madera
+EN: Open kitchen with a wooden table attached to a mirrored central piece, an aqua-green lamp and windows with wooden blinds
+ES: Lámpara colgante verde agua sobre una mesada de madera, junto a un plano espejado y estantes flotantes
+EN: Aqua-green pendant lamp above a wooden worktop, beside a mirrored panel and floating shelves
+ES: Pieza central de madera: de un lado, tendedero y mesada de apoyo; del otro, la mesa del comedor diario
+EN: Central wooden piece: on one side, a drying rack and work surface; on the other, the breakfast table
+ES: Pieza de madera del lavadero con la mesada de apoyo y el tendedero oculto
+EN: Wooden laundry piece with the work surface and the drying rack concealed
+ES: La misma pieza con el tendedero de acero extendido, con toallas y una remera
+EN: The same piece with the steel drying rack pulled out, holding towels and a T-shirt
+ES: Lavarropas y pileta detrás de una puerta, bajo un tendedero con camisas colgadas
+EN: Washing machine and sink behind a door, beneath a rack of hanging shirts
+ES: Plano espejado que refleja la madera, las plantas y la luz que entra por las cortinas
+EN: Mirrored panel reflecting the wood, the plants and the light coming through the blinds
+ES: Mesa de madera del comedor diario bajo una lámpara verde agua, con alacenas blancas y un nicho de madera iluminado
+EN: Wooden breakfast table beneath an aqua-green lamp, with white wall cupboards and a lit wooden niche
+ES: Pieza de madera con plantas en primer plano, mesa del comedor diario, estantes abiertos y lámpara colgante
+EN: Wooden piece with plants in the foreground, the breakfast table, open shelves and a pendant lamp
+ES: Nicho de madera iluminado con cafetera, pava y molinillo sobre mesada de piedra blanca veteada
+EN: Lit wooden niche with a coffee maker, kettle and grinder on a white veined stone worktop
+ES: Lámpara verde agua sobre la mesa de madera, con estantes abiertos de bowls blancos
+EN: Aqua-green lamp above the wooden table, with open shelves of white bowls
+ES: Baño con mesada blanca sobre mueble de madera, nicho iluminado bajo el espejo y ducha con mampara de vidrio
+EN: Bathroom with a white top on a wooden vanity, a lit niche beneath the mirror and a shower with a glass screen
+ES: Mesada blanca con grifería de pared, nicho de madera iluminado y ducha detrás de una mampara corrediza
+EN: White vanity top with wall-mounted taps, a lit wooden niche and a shower behind a sliding screen
+ES: Baño angosto con botiquín de madera, grifería negra y ducha con mampara plegable
+EN: Narrow bathroom with a wooden mirror cabinet, black taps and a shower with a folding screen

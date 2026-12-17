@@ -1,0 +1,165 @@
+# Página Servicios (servicios/index.html). Los pasos del proceso están en el <script> (las ** marcan las negritas).
+ES: Servicios · Gutman + Lehrer
+EN: Services · Gutman + Lehrer
+
+# ---------- Apertura
+ES: Proyectar, construir y equipar una casa hasta dejarla lista para habitar
+EN: Designing, building and furnishing a home until it is ready to live in
+ES: El estudio se dedica a proyectos integrales de vivienda. Cada encargo combina las disciplinas que hacen falta, <strong>coordinadas por un mismo equipo y dirigidas por sus socias</strong>. El resultado es una casa coherente en todas sus escalas, de la distribución de los espacios al último objeto.
+EN: The studio is devoted to complete residential projects. Each commission brings together the disciplines it needs, <strong>coordinated by a single team and led by the partners</strong>. The result is a home that is coherent at every scale, from the layout of its spaces to the very last object.
+
+# ---------- Reforma integral
+ES: Transformar por completo una vivienda existente.
+EN: The complete transformation of an existing home.
+ES: El estudio proyecta la nueva distribución, define materiales, iluminación y terminaciones, y <strong>dirige la obra hasta el final</strong>. Coordina a los gremios y administra la ejecución, para que el cliente participe en las decisiones importantes <strong>sin ocuparse del día a día de la obra</strong>.
+EN: The studio designs the new layout, defines materials, lighting and finishes, and <strong>manages the works through to completion</strong>. It coordinates the trades and runs the build, so that clients take part in the important decisions <strong>without having to deal with the day-to-day of the site</strong>.
+ES: Relevamiento y proyecto
+EN: Survey and design
+ES: Documentación técnica
+EN: Technical drawings
+ES: Materiales y terminaciones
+EN: Materials and finishes
+ES: Dirección de obra
+EN: Site management
+ES: Gremios y proveedores
+EN: Trades and suppliers
+ES: Equipamiento y ambientación
+EN: Furnishing and styling
+ES: Ver proyecto: Dúplex en Palermo
+EN: View project: Duplex in Palermo
+
+# ---------- Interiorismo en obra nueva
+ES: Los interiores, pensados desde el comienzo de la obra.
+EN: Interiors, considered from the very start of the build.
+ES: Mientras una casa está en construcción es el momento de definir sus interiores. Hacerlo desde el inicio permite resolver a tiempo instalaciones, iluminación, carpinterías y equipamiento, y <strong>evita cambios tardíos</strong>. El estudio trabaja junto al equipo de proyecto y a la dirección de obra para que arquitectura e interiores respondan a una misma idea.
+EN: While a home is under construction is the moment to define its interiors. Doing so from the outset means services, lighting, joinery and furnishings are resolved in good time, and <strong>avoids late changes</strong>. The studio works alongside the design team and the site management so that architecture and interiors answer to a single idea.
+ES: Proyecto de interiores
+EN: Interior design
+ES: Diseño de iluminación
+EN: Lighting design
+ES: Carpinterías a medida
+EN: Bespoke joinery
+ES: Ver proyecto: Piso en Av. del Libertador
+EN: View project: Apartment on Av. del Libertador
+
+# ---------- Llave en mano
+ES: La vivienda, entregada completa.
+EN: The home, handed over complete.
+ES: El estudio resuelve todo lo necesario para que una casa esté <strong>lista para habitar desde el primer día</strong>. Además del mobiliario y la iluminación, se ocupa de cada elemento de la vida cotidiana y entrega la vivienda armada, ordenada y limpia.
+EN: The studio takes care of everything a home needs to be <strong>ready to live in from the very first day</strong>. Beyond furniture and lighting, it sees to every element of daily life and hands the home over fully set up, in order and clean.
+ES: Mobiliario e iluminación
+EN: Furniture and lighting
+ES: Cortinas y textiles
+EN: Curtains and textiles
+ES: Ropa blanca y de cama
+EN: Household and bed linen
+ES: Vajilla y objetos de uso diario
+EN: Tableware and everyday objects
+ES: Arte y objetos
+EN: Art and objects
+ES: Plantas y flores
+EN: Plants and flowers
+ES: Puesta a punto
+EN: Final preparation
+ES: Limpieza final
+EN: Final clean
+ES: Dormitorio armado, con ropa de cama, manta y almohadones
+EN: A fully dressed bedroom, with bed linen, a throw and cushions
+
+# ---------- Piezas a medida
+ES: Cuando un espacio lo pide, el estudio diseña muebles, carpinterías y guardados a medida, que se fabrican en talleres de confianza.
+EN: When a space calls for it, the studio designs bespoke furniture, joinery and storage, made by trusted workshops.
+ES: Piezas a medida: deslizar para ver más
+EN: Bespoke pieces: scroll sideways to see more
+ES: Biblioteca con luz integrada · Piso en Bajo Belgrano
+EN: Bookcase with integrated lighting · Apartment in Bajo Belgrano
+ES: Mesada y estantes · Piso Incas
+EN: Worktop and shelving · Incas Apartment
+ES: Escritorio y guardado · Piso Olleros
+EN: Desk and storage · Olleros Apartment
+ES: Biblioteca · Living en Casa Villanueva
+EN: Bookcase · Living Room at Casa Villanueva
+ES: Lavadero con tendedero oculto · Piso Incas
+EN: Laundry with a concealed drying rack · Incas Apartment
+ES: Biblioteca de madera con luz integrada
+EN: Wooden bookcase with integrated lighting
+ES: Mesada y estantes de madera en una cocina
+EN: Wooden worktop and shelving in a kitchen
+ES: Escritorio y estantes en un dormitorio
+EN: Desk and shelving in a bedroom
+ES: Biblioteca iluminada con objetos
+EN: Lit bookcase with objects
+ES: Pieza de madera del lavadero con el tendedero oculto
+EN: Wooden laundry unit with the drying rack concealed
+
+# ---------- El proceso (7 pasos: pie de foto, título y texto)
+ES: El proceso
+EN: The process
+ES: Un escritorio antes de la reforma
+EN: A study before the renovation
+ES: Consulta inicial
+EN: Initial consultation
+ES: **Todo proyecto comienza con una conversación.** El estudio se toma el tiempo de conocer a quienes van a habitar la casa: su forma de vivir, sus deseos y la idea que tienen de su hogar. Escuchar y observar permite definir juntos las bases del proyecto.
+EN: **Every project begins with a conversation.** The studio takes the time to get to know the people who will live in the home: how they live, what they wish for and how they imagine it. Listening and observing make it possible to lay the foundations of the project together.
+ES: Moodboard de un espacio de bienestar
+EN: Moodboard for a wellness space
+ES: Visión de diseño
+EN: Design vision
+ES: Con moodboards, bocetos e imágenes de referencia, el estudio define la estética, la atmósfera y el funcionamiento de cada ambiente. **Las propuestas se presentan en persona**, con muestras reales de texturas, materiales y terminaciones, para construir una visión compartida.
+EN: Through moodboards, sketches and reference images, the studio defines the aesthetic, the atmosphere and the way each room works. **Proposals are presented in person**, with real samples of textures, materials and finishes, to build a shared vision.
+ES: Planta y visualización del mismo espacio
+EN: Plan and visualisation of the same space
+ES: Anteproyecto
+EN: Concept design
+ES: Las ideas se vuelven propuestas concretas: **planos y visualizaciones en 2D y 3D**, alternativas de distribución y una primera selección de mobiliario, materiales y terminaciones. También se define el alcance de los trabajos, para tener una visión global antes de tomar las decisiones definitivas.
+EN: Ideas become concrete proposals: **2D and 3D drawings and visualisations**, alternative layouts and a first selection of furniture, materials and finishes. The scope of works is also defined, giving an overall view before the final decisions are made.
+ES: Vista de detalle de un mueble a medida
+EN: Detail drawing of a bespoke piece of furniture
+ES: Desarrollo del proyecto
+EN: Design development
+ES: Con el concepto aprobado, el estudio **trabaja cada detalle**: documentación técnica, mobiliario a medida, iluminación, materiales, terminaciones y equipamiento. Coordina todas las especialidades para que cada elemento funcione y responda a la propuesta del conjunto.
+EN: Once the concept is approved, the studio **works through every detail**: technical drawings, bespoke furniture, lighting, materials, finishes and furnishings. It coordinates every discipline so that each element works and serves the design as a whole.
+ES: Elegir telas en un showroom
+EN: Choosing fabrics in a showroom
+ES: Gestión de compras
+EN: Procurement
+ES: El estudio selecciona cada pieza, de los muebles a medida a los textiles, los objetos y el arte. **Trabaja directamente con fabricantes y proveedores**: hace los pedidos, sigue cada entrega y controla su calidad.
+EN: The studio selects every piece, from bespoke furniture to textiles, objects and art. **It works directly with makers and suppliers**: placing the orders, following each delivery and checking its quality.
+ES: Revisando la colocación de las carpinterías
+EN: Checking the installation of the joinery
+ES: Dirección y ejecución de obra
+EN: Site management and construction
+ES: El estudio dirige la obra y coordina a contratistas, gremios y proveedores. **Las socias supervisan personalmente cada etapa**, con especial atención a cada detalle constructivo, para que el cliente pueda delegar la complejidad de la obra y vivirla con tranquilidad.
+EN: The studio manages the works and coordinates contractors, trades and suppliers. **The partners personally oversee every stage**, paying close attention to each construction detail, so that clients can hand over the complexity of the build and go through it with peace of mind.
+ES: Los últimos objetos, en su lugar
+EN: The final objects, in place
+ES: Instalación y entrega final
+EN: Installation and handover
+ES: Se instalan el mobiliario, la iluminación, las cortinas y todo lo que completa el proyecto. Si el cliente lo pide, el estudio ambienta la casa entera: textiles, ropa de cama, objetos, arte y hasta las flores. **La vivienda se entrega lista para habitar desde el primer día.**
+EN: Furniture, lighting, curtains and everything that completes the project are installed. If the client wishes, the studio styles the entire home: textiles, bed linen, objects, art and even the flowers. **The home is handed over ready to live in from the very first day.**
+
+# ---------- Cierre
+ES: Las dos socias participan en cada etapa, de la primera conversación a la entrega
+EN: Both partners take part in every stage, from the first conversation to handover
+ES: El estudio reúne diseño, gestión y obra bajo una misma dirección y acompaña cada decisión, para que transformar una casa sea una experiencia que se disfrute tanto como el resultado.
+EN: The studio brings design, management and construction under a single direction and guides every decision, so that transforming a home is an experience to enjoy as much as the result.
+ES: Una red de especialistas
+EN: A network of specialists
+ES: En cada proyecto, el estudio trabaja con profesionales que lo acompañan de forma constante: paisajistas, iluminadores, ingenieros, asesores en acústica y aislación, ebanistas, talleres artesanales y artistas.
+EN: On every project, the studio works with a trusted circle of professionals: landscape designers, lighting designers, engineers, acoustic and insulation consultants, cabinetmakers, craft workshops and artists.
+ES: El estudio los coordina y responde por el resultado final.
+EN: The studio coordinates them and answers for the final result.
+ES: Otros encargos
+EN: Other commissions
+ES: El estudio también desarrolla:
+EN: The studio also undertakes:
+ES: Proyectos sin dirección de obra.
+EN: Design-only projects, without site management.
+ES: Equipamiento integral de viviendas nuevas.
+EN: Complete furnishing of new homes.
+ES: Propiedades destinadas a renta.
+EN: Properties intended for rental.
+ES: Obra nueva.
+EN: New builds.
+ES: Todo proyecto comienza con una conversación
+EN: Every project begins with a conversation

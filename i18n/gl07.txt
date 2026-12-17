@@ -1,0 +1,85 @@
+# GL07 · Casa en Altamira
+ES: Casa en Altamira · Gutman + Lehrer
+EN: House in Altamira · Gutman + Lehrer
+ES: Remodelación integral de cocina, comedor diario y área de servicio
+EN: Full remodel of the kitchen, breakfast room and service area
+ES: Barrio Altamira, Tigre
+EN: Barrio Altamira, Tigre
+ES: Arquitecta asociada
+EN: Associate architect
+ES: Ana Laura Biren
+EN: Ana Laura Biren
+ES: Una cocina ultrafuncional y moderna para una familia numerosa
+EN: A highly functional, modern kitchen for a large family
+ES: En esta casa de un barrio cerrado con vista a la laguna, el estudio <strong>refuncionalizó el sector de cocina y comedor diario</strong> para servir con más comodidad a una familia con cuatro hijos adolescentes y diversas necesidades alimentarias.
+EN: In this house in a gated community overlooking the lagoon, the studio <strong>reworked the kitchen and breakfast room</strong> to better serve a family with four teenage children and a range of dietary needs.
+ES: Un solo espacio
+EN: A single space
+ES: Sin muro, con luz
+EN: No wall, more light
+ES: La cocina era oscura y pequeña. <strong>Se demolió el muro</strong> que la separaba del comedor diario y ambos se integraron en <strong>un solo espacio amplio, continuo y luminoso</strong>. La mesa de madera arenada funciona como extensión de la larguísima isla, donde se cocina y se asa.
+EN: The kitchen was dark and small. <strong>The wall</strong> separating it from the breakfast room <strong>was taken down</strong>, and the two became <strong>a single spacious, continuous and light-filled space</strong>. The sandblasted wooden table works as an extension of the extra-long island, where the family cooks and grills.
+ES: Sobre la isla
+EN: Above the island
+ES: Todo al alcance
+EN: Everything within reach
+ES: Sobre la isla cuelga <strong>una estantería de hierro y madera</strong> que también aloja la campana extractora. Ahí se guardan, al alcance de la mano, las cacerolas, los woks y los demás elementos de uso continuo.
+EN: Above the island hangs <strong>an iron and wood shelving unit</strong> that also houses the extractor hood. Pots, woks and everything else in constant use are kept there, within easy reach.
+ES: Materiales
+EN: Materials
+ES: Mate y brillo
+EN: Matt and gloss
+ES: Muebles de madera con puertas de <strong>Rauvisio</strong> blanco mate, en contraste con las mesadas de <strong>Silestone Miami White</strong> brillante. Zócalos altos de madera maciza despegan los módulos del piso.
+EN: Wooden units with matt white <strong>Rauvisio</strong> doors, set against gloss <strong>Silestone Miami White</strong> worktops. Tall solid-wood plinths lift the units off the floor.
+ES: Un solo espacio amplio, continuo y luminoso para una familia de seis y una cocina de uso intenso
+EN: A single spacious, continuous and light-filled space for a family of six and a hard-working kitchen
+ES: Orden
+EN: Order
+ES: Una cocina de uso intenso
+EN: A hard-working kitchen
+ES: Detrás de una <strong>puerta tipo persiana de aluminio</strong> se ocultan los pequeños electrodomésticos de uso eventual, para una sensación de orden y pulcritud. Canastos verduleros, estantes para condimentos, cestos de reciclaje y un barral con utensilios suman practicidad. Del otro lado de la isla, un mueble de puertas altas <strong>resuelve con creces el guardado</strong>.
+EN: Behind <strong>an aluminium roller-shutter door</strong>, the occasional small appliances are hidden away for a sense of order and neatness. Vegetable baskets, spice shelves, recycling bins and a utensil rail add to its practicality. On the other side of the island, a unit of tall doors <strong>more than meets the storage needs</strong>.
+ES: Más despojado
+EN: More pared back
+ES: En el comedor diario, <strong>una biblioteca de todo el largo</strong> acompaña la mesa y aloja la vajilla de uso diario y pequeños electrodomésticos, como la cafetera y la tostadora.
+EN: In the breakfast room, <strong>a full-length shelving wall</strong> runs alongside the table and holds the everyday tableware and small appliances such as the coffee maker and toaster.
+ES: Líneas y colgantes
+EN: Lines and pendants
+ES: <strong>Dos artefactos lineales en aluminio negro</strong>, líneas de leds embutidas en los muebles y en la estantería sobre la isla, y dos colgantes negros con interior de madera sobre la mesa. Un <strong>porcellanato gris de gran formato</strong> unifica todo el sector.
+EN: <strong>Two linear fittings in black aluminium</strong>, LED strips recessed into the units and the shelving above the island, and two black pendants lined with wood above the table. <strong>Large-format grey porcelain tiles</strong> unify the whole area.
+ES: Esta obra es una <strong style="font-weight:500;color:var(--ink)">remodelación integral de cocina</strong>: el estudio redistribuye el espacio, diseña cada mueble a medida y resuelve materiales e iluminación para el uso diario de la familia.
+EN: This project is a <strong style="font-weight:500;color:var(--ink)">full kitchen remodel</strong>: the studio redistributes the space, designs every unit to measure and resolves materials and lighting for the family's daily use.
+
+# ---------- Luz y materia
+ES: Nicho de madera iluminado
+EN: Lit wooden niche
+ES: Colgante negro con interior de madera
+EN: Black pendant lined with wood
+ES: Hierro, madera y luz sobre la isla
+EN: Iron, wood and light above the island
+ES: Blanco brillante y acero
+EN: Gloss white and steel
+ES: Especiero junto a los hornos
+EN: Spice rack beside the ovens
+ES: La isla y la biblioteca de vajilla
+EN: The island and the tableware shelves
+
+# ---------- Fotos (texto alternativo)
+ES: Mesa de madera arenada bajo colgantes negros, con la isla de cocina, la estantería de hierro y una ventana al jardín
+EN: Sandblasted wooden table beneath black pendants, with the kitchen island, the iron shelving and a window onto the garden
+ES: Mesa de madera arenada con sillas blancas, que continúa en la isla de cocina bajo dos colgantes negros
+EN: Sandblasted wooden table with white chairs, continuing into the kitchen island beneath two black pendants
+ES: Isla blanca con anafe bajo una estantería de hierro y madera, biblioteca de vajilla y ventana al jardín
+EN: White island with a hob beneath an iron and wood shelving unit, tableware shelves and a window onto the garden
+ES: Estantería de hierro negro y madera con leds, que aloja la campana sobre el anafe de la isla
+EN: Black iron and wood shelving with LEDs, housing the hood above the island hob
+ES: Anafe con wok sobre mesada blanca brillante, con un nicho de madera iluminado al fondo
+EN: Hob with a wok on a gloss white worktop, with a lit wooden niche behind
+ES: Especiero extraíble junto a los hornos empotrados de acero
+EN: Pull-out spice rack beside the built-in steel ovens
+ES: Nicho de madera iluminado con frascos, canastos y cuencos de barro entre muebles blancos
+EN: Lit wooden niche with jars, baskets and clay bowls between white units
+ES: Biblioteca blanca y de madera con vajilla, tostadora y cafetera, junto a la mesa y un banco de madera
+EN: White and wood shelving with tableware, a toaster and a coffee maker, beside the table and a wooden bench
+ES: Colgante negro con interior de madera sobre la mesa, frente a la biblioteca de vajilla
+EN: Black pendant lined with wood above the table, facing the tableware shelves
