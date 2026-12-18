@@ -49,6 +49,20 @@
 .hx .sl.on{opacity:1;z-index:1}
 .hx .sl img{position:absolute;inset:0;height:100%;object-fit:cover;transform:scale(1.2);transition:transform 8s cubic-bezier(.15,.55,.25,1)} /* zoom out más marcado: se lee casi como un video */
 .hx .sl.on img{transform:scale(1)}
+/* Fotos 2 y 4: paneo lateral en lugar de zoom (la 2 va hacia la derecha, la 4 hacia la izquierda) */
+.hx .sl:nth-child(2) img,.hx .sl:nth-child(4) img{transition:transform 8s linear,object-position 8s linear}
+.hx .sl:nth-child(2) img{transform:scale(1.12) translateX(3.5%)}
+.hx .sl:nth-child(2).on img{transform:scale(1.12) translateX(-3.5%)}
+.hx .sl:nth-child(4) img{transform:scale(1.12) translateX(-3.5%)}
+.hx .sl:nth-child(4).on img{transform:scale(1.12) translateX(3.5%)}
+/* En celular la foto horizontal queda muy recortada a los costados: el paneo recorre esa parte oculta, como una cámara */
+@media (max-width:700px){
+  .hx .sl:nth-child(2) img,.hx .sl:nth-child(2).on img,.hx .sl:nth-child(4) img,.hx .sl:nth-child(4).on img{transform:scale(1.04)}
+  .hx .sl:nth-child(2) img{object-position:22% 50%}
+  .hx .sl:nth-child(2).on img{object-position:72% 50%}
+  .hx .sl:nth-child(4) img{object-position:78% 50%}
+  .hx .sl:nth-child(4).on img{object-position:28% 50%}
+}
 .hx .veil{position:absolute;inset:0;z-index:2;background:radial-gradient(ellipse 70% 52% at 50% 50%,rgba(0,0,0,.36),rgba(0,0,0,0) 74%),linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.34) 18%,rgba(0,0,0,.30) 50%,rgba(0,0,0,.36) 70%,rgba(0,0,0,.66) 100%);opacity:calc(1 + var(--dim,0)*.6)}
 .hx .in{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 var(--pad)}
 @keyframes prog{to{transform:scaleX(1)}}
@@ -257,6 +271,7 @@
 }
 @media (prefers-reduced-motion:reduce){
   .ln > span{transform:none}
+  .hx .sl img{transition:none !important}
   .fade-in{opacity:1;transform:none}
   .mani p.mt span{color:var(--ink)}
   .esc .frame img{clip-path:none}
