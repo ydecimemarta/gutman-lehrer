@@ -97,3 +97,6 @@ ES: Muebles y carpinterías diseñados para el lugar exacto que los necesita.
 EN: Furniture and joinery designed for the exact place that calls for them.
 ES: La casa entregada lista para habitar, hasta la vajilla, la ropa de cama y las flores.
 EN: The home handed over ready to live in, down to the tableware, the bed linen and the flowers.
+
+ES: Sillón de terciopelo verde con puf junto al hogar
+EN: Green velvet armchair and pouf beside the fireplace
