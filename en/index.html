@@ -130,7 +130,7 @@
 
 /* ---------- Proyectos: composición editorial, la foto manda ---------- */
 .pidx{margin-top:clamp(140px,16vw,230px)}
-.pidx > h2{margin:0 0 clamp(40px,5vw,72px);font:var(--dw) clamp(24px,2.4vw,34px)/1.1 var(--display);text-transform:uppercase;letter-spacing:.06em;text-align:left;text-wrap:balance}
+.pidx > h2{margin:0 0 clamp(40px,5vw,72px);padding:0 var(--pad);font:var(--dw) clamp(24px,2.4vw,34px)/1.1 var(--display);text-transform:uppercase;letter-spacing:.06em;text-align:left;text-wrap:balance}
 .pgrid{row-gap:clamp(70px,9vw,140px)}
 .pj{display:block;text-decoration:none}
 .pj .ph{position:relative;clip-path:inset(12% 0 0 0);transition:clip-path 1.5s cubic-bezier(.77,0,.18,1)}
@@ -180,13 +180,11 @@
 .soc .txt .vlink{margin-top:18px}
 
 /* ---------- Contacto partido ---------- */
-.ct{margin-top:clamp(150px,17vw,250px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);background:#E9E4DC}
-.ct .pic{grid-column:1 / span 6;position:relative;min-height:100%;overflow:hidden}
+.ct{margin-top:clamp(150px,17vw,250px);position:relative;display:flow-root}
+.ct .pic{position:absolute;inset:0;overflow:hidden}
 .ct .pic img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:60% 50%}
-.ct .bx{grid-column:8 / span 4;padding:clamp(80px,9vw,130px) 0}
+.ct .bx{position:relative;margin:clamp(90px,12vw,170px) auto;width:min(600px,calc(100% - 2 * var(--pad)));background:var(--bg);padding:clamp(30px,4vw,52px)}
 .ct h2{margin:0;font-size:var(--t2);line-height:1.1}
-.ct .sub{margin:18px 0 0;color:var(--soft);font-size:17px}
-.ct .sub{margin-bottom:34px}
 .sel{position:relative;display:block}
 .sel::after{content:"";position:absolute;right:4px;top:50%;width:7px;height:7px;margin-top:-6px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);transform:rotate(45deg);pointer-events:none}
 .sel select{appearance:none;-webkit-appearance:none;width:100%;font:400 16px/1.4 var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1px solid rgba(20,20,20,.35);border-radius:0;padding:8px 24px 8px 0;cursor:pointer;outline:0}
@@ -237,9 +235,8 @@
   .sv .go{position:static;border-color:var(--line);color:var(--ink)}
   .cards:hover .sv,.cards .sv:hover{flex-grow:0}
   .soc .txt,.soc .sfoto{grid-column:1 / -1}
-  .ct{display:block}
-  .ct .pic{aspect-ratio:4/3;min-height:0}
-  .ct .bx{padding:60px var(--pad) 80px}
+  .ct .bx{margin:150px auto 40px;padding:30px 24px 32px}
+  .ct .pic img{object-position:40% 50%}
 }
 @media (max-width:700px){
   .dirs .cols{grid-template-columns:1fr}
@@ -270,7 +267,6 @@
   .pgrid{row-gap:64px}
   .pidx,.svs,.soc,.ct{margin-top:110px}
   .esc{margin-top:90px}
-  .ct .pic{aspect-ratio:4/3}
   .dirs{padding-top:72px;padding-bottom:72px}
 }
 @media (prefers-reduced-motion:reduce){
@@ -287,6 +283,7 @@
 .soc figcaption{margin-top:16px}
 .soc figcaption strong{display:block;font:var(--dw) 20px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
 .soc figcaption span{display:block;margin-top:6px;font-size:14.5px;color:var(--soft)}
+.soc .sfoto .vlink{margin-top:14px}
 @media (max-width:860px){.soc .sfoto{grid-column:1 / -1;margin-top:50px;max-width:560px}}
 </style>
 </head>
@@ -323,7 +320,7 @@
 <section class="esc" id="esc" aria-labelledby="esc-t">
   <div class="pin">
     <div class="side">
-      <h2 id="esc-t" class="rv">Space, designed at every scale</h2>
+      <h2 id="esc-t" class="rv">Space designed at every scale</h2>
       <ol id="escl"></ol>
       <div class="dots" id="edots" aria-hidden="true"></div>
     </div>
@@ -346,16 +343,14 @@
   <div class="txt rv">
     <h2 class="hl" id="soc-t">A studio led by its partners</h2>
     <p>Giselle Gutman and Mariana Lehrer lead every project: they shape the design and oversee the works through to handover.</p>
-    <a class="vlink" href="studio/"><span class="t">See more</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></a>
   </div>
-  <figure class="sfoto rv"><div class="ph"><img src="../assets/img/estudio/socias.webp" width="1199" height="1312" alt="Giselle Gutman and Mariana Lehrer in the studio, beside a bookcase filled with material samples" loading="lazy"></div><figcaption><strong>Giselle Gutman and Mariana Lehrer</strong><span>Architects (UBA) · Founding partners</span></figcaption></figure>
+  <figure class="sfoto rv"><div class="ph"><img src="../assets/img/estudio/socias.webp" width="1199" height="1312" alt="Giselle Gutman and Mariana Lehrer in the studio, beside a bookcase filled with material samples" loading="lazy"></div><figcaption><strong>Giselle Gutman and Mariana Lehrer</strong><span>Architects (UBA) · Founding partners</span></figcaption><a class="vlink" href="studio/"><span class="t">Meet the studio</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></a></figure>
 </section>
 
 <section class="ct" id="contacto" aria-labelledby="ct-t">
   <div class="pic"><img src="../assets/img/proyectos/gl10/GL10-16.webp" alt="Green velvet armchair and pouf beside the fireplace" loading="lazy"></div>
   <div class="bx">
     <h2 class="hl rv" id="ct-t">The first step is a conversation</h2>
-    <p class="sub rv">The partners personally answer every enquiry.</p>
     <div class="actions ct-go rv">
         <a class="btn solid" href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener" aria-label="Message the studio on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa-i"/></svg>WhatsApp</a>
         <a class="btn line" href="mailto:estudio@gl-arquitectura.com.ar">Send an email</a>
