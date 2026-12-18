@@ -4,11 +4,12 @@
 // Los links salen del header (Inicio + nav + Contacto), así los caminos relativos de cada página se respetan solos.
 // También maneja:
 //  · el selector de idioma ES / EN: conserva la sección (#ancla) y, si se cambia desde el menú, el menú sigue abierto en la otra versión;
-//  · los links de mail: en computadora copian la dirección y muestran «Dirección copiada»; en celular abren la app de mail.
+//  · los links de mail: en computadora se ven como «dirección + ícono de copiar», la copian y muestran «Email copiado»;
+//    en celular muestran la dirección con un sobre y abren la app de mail.
 (()=>{
   const EN=document.documentElement.lang==='en';
-  const L=EN?{menu:'Menu',open:'Open menu',close:'Close menu',home:'Home',wa:'WhatsApp',mail:'Copy email',copied:'Email address copied',lang:'Language'}
-           :{menu:'Menú',open:'Abrir menú',close:'Cerrar menú',home:'Inicio',wa:'WhatsApp',mail:'Copiar mail',copied:'Dirección copiada',lang:'Idioma'};
+  const L=EN?{menu:'Menu',open:'Open menu',close:'Close menu',home:'Home',wa:'WhatsApp',copied:'Email copied',copyTo:'Copy email address',write:'Write an email',lang:'Language'}
+           :{menu:'Menú',open:'Abrir menú',close:'Cerrar menú',home:'Inicio',wa:'WhatsApp',copied:'Email copiado',copyTo:'Copiar la dirección de mail',write:'Escribir un mail',lang:'Idioma'};
   const root=document.documentElement;
   const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
   const KEEP='gl-menu-open';
@@ -28,6 +29,13 @@
       let ok=false;try{ok=document.execCommand('copy')}catch(_){ }t.remove();return ok}
   };
   const fine=matchMedia('(hover:hover) and (pointer:fine)');
+  const ENV='<svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>';
+  const CPY='<svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M15.5 8.5V6.5A2.5 2.5 0 0 0 13 4H6.5A2.5 2.5 0 0 0 4 6.5V13a2.5 2.5 0 0 0 2.5 2.5h2" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>';
+  // En computadora, cada link de mail pasa a ser «dirección + ícono de copiar» (en botones como «Escribir un mail» también)
+  const mailCopyUI=()=>{if(!fine.matches)return;
+    document.querySelectorAll('a[href^="mailto:"]:not(.mcopy)').forEach(a=>{
+      const addr=decodeURIComponent(a.getAttribute('href').slice(7).split('?')[0]);
+      a.classList.add('mcopy');a.innerHTML=`<span>${esc(addr)}</span>${CPY}`;a.setAttribute('aria-label',`${L.copyTo}: ${addr}`);a.title=L.copyTo})};
 
   document.addEventListener('click',async e=>{
     // Mail: en computadora se copia la dirección (en celular, el link abre la app de mail como siempre)
@@ -38,9 +46,6 @@
       if(await copy(addr))toast(L.copied);else location.href=m.href;
       return;
     }
-    // Botón «Copiar mail» del menú (copia también en celular)
-    const c=e.target.closest('[data-copy]');
-    if(c){e.preventDefault();if(await copy(c.dataset.copy))toast(L.copied);return}
     // Selector de idioma: la píldora se desliza y recién ahí cambia de página, en la misma sección
     const a=e.target.closest('.lang a[data-lang]');
     if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;
@@ -52,6 +57,7 @@
     const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
     setTimeout(()=>{location.href=url},still?0:320);
   });
+  mailCopyUI();
   // Al volver con «atrás», el switch vuelve a marcar el idioma de la página
   addEventListener('pageshow',()=>document.querySelectorAll('.lang').forEach(l=>l.classList.remove('to-en','to-es')));
 
@@ -77,12 +83,13 @@
     <div class="mfoot">
       <div class="mquick">
         ${waA?`<a class="mchip" href="${esc(waA.getAttribute('href'))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>${L.wa}</a>`:''}
-        ${mail?`<button class="mchip" type="button" data-copy="${esc(mail)}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>${L.mail}</button>`:''}
+        ${mail?`<a class="mchip mmail" href="mailto:${esc(mail)}" aria-label="${L.write}: ${esc(mail)}">${ENV}<span>${esc(mail)}</span></a>`:''}
       </div>
       ${lg?`<span class="lang mlang" role="group" aria-label="${esc(lg.getAttribute('aria-label')||L.lang)}">${lg.innerHTML}</span>`:''}
     </div>
   </div>`;
   document.body.append(panel);
+  mailCopyUI();
   const sheet=panel.querySelector('.msheet'),xb=panel.querySelector('.mx');
 
   btn.setAttribute('aria-controls','mnav');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label',L.open);
