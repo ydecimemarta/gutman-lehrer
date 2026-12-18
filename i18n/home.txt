@@ -87,3 +87,13 @@ ES: Pausar la portada
 EN: Pause the slideshow
 ES: Reanudar la portada
 EN: Resume the slideshow
+
+# Escalas: una línea por servicio (18/12/2026)
+ES: La distribución, la luz y los recorridos, pensados para la forma de vivir de cada casa.
+EN: Layout, light and circulation, shaped around the way each home is lived in.
+ES: Materiales, iluminación y terminaciones que le dan a cada ambiente su carácter.
+EN: Materials, lighting and finishes that give each room its character.
+ES: Muebles y carpinterías diseñados para el lugar exacto que los necesita.
+EN: Furniture and joinery designed for the exact place that calls for them.
+ES: La casa entregada lista para habitar, hasta la vajilla, la ropa blanca y las flores.
+EN: The home handed over ready to live in, down to the tableware, the linens and the flowers.
