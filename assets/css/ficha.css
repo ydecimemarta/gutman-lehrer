@@ -312,29 +312,64 @@ figure.ph-f{margin:0}
 .vid{width:min(560px,calc(100% - 2 * var(--pad)));margin-left:auto;margin-right:auto}
 .vid video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#e6e2db}
 
-/* ---------- Menú mobile (auditoría mobile, 17/12/2026) ---------- */
-/* Panel a pantalla completa que se abre con «MENÚ». Lo arma assets/js/menu.js a partir del header y del footer. */
-.mnav{position:fixed;inset:0;z-index:49;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);padding:calc(86px + env(safe-area-inset-top)) var(--pad) calc(28px + env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain;visibility:hidden;opacity:0;transition:opacity .45s ease,visibility 0s linear .45s}
-.mnav.on{visibility:visible;opacity:1;transition:opacity .45s ease}
-.mnav ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.mnav li{border-bottom:1px solid var(--line);overflow:hidden}
-.mnav li a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:20px 0 18px;text-decoration:none;font:var(--dw) clamp(30px,8.6vw,44px)/1 var(--display);text-transform:uppercase;letter-spacing:.06em;transform:translateY(105%);transition:transform .7s cubic-bezier(.77,0,.18,1)}
-.mnav li a small{font:500 11px/1 var(--sans);letter-spacing:.16em;color:var(--mute)}
+/* ---------- Menú mobile v2 (18/12/2026) ---------- */
+/* Hoja de vidrio que baja desde arriba sobre la página desenfocada: se lee como un pop-up y la página sigue a la vista detrás.
+   La arma assets/js/menu.js. Se cierra con la cruz, tocando fuera o con Escape. */
+.mnav{position:fixed;inset:0;z-index:60;padding:calc(8px + env(safe-area-inset-top)) 8px 8px;overflow-y:auto;overscroll-behavior:contain;
+  background:rgba(20,18,16,.30);-webkit-backdrop-filter:blur(10px) saturate(120%);backdrop-filter:blur(10px) saturate(120%);
+  visibility:hidden;opacity:0;transition:opacity .4s ease,visibility 0s linear .4s}
+.mnav.on{visibility:visible;opacity:1;transition:opacity .4s ease}
+.mnav .msheet{position:relative;color:var(--ink);border-radius:28px;padding:10px 22px 22px;
+  background:rgba(247,245,241,.80);-webkit-backdrop-filter:blur(30px) saturate(180%);backdrop-filter:blur(30px) saturate(180%);
+  border:1px solid rgba(255,255,255,.65);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 24px 60px rgba(0,0,0,.22),0 2px 8px rgba(0,0,0,.06);
+  transform:translateY(-14px) scale(.985);transform-origin:50% 0;transition:transform .55s cubic-bezier(.2,.9,.25,1)}
+.mnav.on .msheet{transform:none}
+.mnav .mtop{display:flex;align-items:center;justify-content:space-between;min-height:48px;margin-bottom:6px}
+.mnav .mlogo{font:500 13px/1 var(--display);letter-spacing:.22em;color:var(--ink)}
+.mnav .mx{width:40px;height:40px;margin-right:-8px;padding:0;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--ink);
+  background:rgba(26,24,22,.06);border:1px solid rgba(26,24,22,.06);box-shadow:inset 0 1px 0 rgba(255,255,255,.7);transition:background .2s}
+.mnav .mx:active{background:rgba(26,24,22,.12)}
+.mnav .mx:focus{outline:none}.mnav .mx:focus-visible{outline:1.5px solid rgba(26,24,22,.3);outline-offset:2px}
+.mnav .mx svg{width:15px;height:15px}
+.mnav ul{list-style:none;margin:0;padding:0}
+.mnav li{border-top:1px solid rgba(20,20,20,.09);overflow:hidden}
+.mnav li a{display:block;padding:17px 0 15px;text-decoration:none;color:var(--ink);font:var(--dw) clamp(28px,8vw,40px)/1 var(--display);text-transform:uppercase;letter-spacing:.06em;
+  transform:translateY(105%);transition:transform .65s cubic-bezier(.77,0,.18,1)}
 .mnav li a[aria-current=page]{color:var(--mute)}
 .mnav.on li a{transform:none}
-.mnav.on li:nth-child(2) a{transition-delay:.05s}.mnav.on li:nth-child(3) a{transition-delay:.1s}.mnav.on li:nth-child(4) a{transition-delay:.15s}
-.mnav .mfoot{margin-top:auto;padding-top:48px;display:grid;gap:6px;opacity:0;transition:opacity .6s ease .25s}
+.mnav.on li:nth-child(2) a{transition-delay:.04s}.mnav.on li:nth-child(3) a{transition-delay:.08s}.mnav.on li:nth-child(4) a{transition-delay:.12s}.mnav.on li:nth-child(5) a{transition-delay:.16s}
+.mnav .mfoot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:18px;border-top:1px solid rgba(20,20,20,.09);opacity:0;transition:opacity .5s ease .2s}
 .mnav.on .mfoot{opacity:1}
-.mnav .mfoot .lbl{display:block;margin-bottom:6px}
-.mnav .mfoot a{display:inline-block;padding:7px 0;font-size:15.5px;text-decoration:none;color:var(--soft)}
-.mnav .mlang{--seg:52px;justify-self:start;margin-top:22px;font-size:12px;color:var(--ink)}
-.mnav .mfoot .mlang a{padding:11px 0 11px .14em;font-size:12px;color:inherit}
+.mnav .mquick{display:flex;gap:8px;flex-wrap:wrap}
+.mnav .mchip{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 14px;border-radius:999px;cursor:pointer;text-decoration:none;color:var(--ink);
+  font:500 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;
+  background:rgba(255,255,255,.55);border:1px solid rgba(26,24,22,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(26,24,22,.06);transition:background .2s}
+.mnav .mchip:active{background:rgba(255,255,255,.95)}
+.mnav .mchip svg{width:15px;height:15px;flex:none}
+/* Switch de idioma dentro del menú: más grande, con píldora de vidrio que se estira al deslizarse */
+.mnav .mlang{--seg:46px;color:var(--ink);font-size:11.5px;padding:3px;
+  background:rgba(26,24,22,.06) !important;border:1px solid rgba(26,24,22,.06) !important;box-shadow:inset 0 1px 3px rgba(26,24,22,.08) !important}
+.mnav .mlang a{padding:10px 0 10px .14em;color:inherit}
+.mnav .mlang::before{background:linear-gradient(180deg,#fff,rgba(255,255,255,.86)) !important;
+  box-shadow:inset 0 1px 0 #fff,0 0 0 .5px rgba(26,24,22,.06),0 2px 6px rgba(26,24,22,.12),0 6px 16px rgba(26,24,22,.08) !important;
+  transition:transform .42s cubic-bezier(.34,1.45,.5,1),width .2s ease}
+.mnav .mlang.to-en::before,.mnav .mlang.to-es::before{animation:glstretch .42s ease}
+@keyframes glstretch{40%{scale:1.16 .9}}
+.mnav.instant,.mnav.instant *{transition:none !important;animation:none !important}
 html.menu-open{overflow:hidden}
-html.menu-open .hd{transform:none !important;background:transparent !important;color:var(--ink) !important}
 html.menu-open .wa-float{opacity:0 !important;pointer-events:none !important}
 .burger{min-height:44px;min-width:44px;text-align:right}
 @media (min-width:861px){.mnav{display:none}}
-@media (prefers-reduced-motion:reduce){.mnav li a{transform:none}}
+@media (prefers-reduced-motion:reduce){.mnav li a,.mnav .msheet{transform:none}}
+
+/* Aviso «Dirección copiada»: píldora de vidrio abajo al centro */
+.gl-toast{position:fixed;z-index:80;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:9px;padding:12px 18px 12px 14px;border-radius:999px;pointer-events:none;white-space:nowrap;
+  color:var(--ink);font:500 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;
+  background:rgba(247,245,241,.82);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);
+  border:1px solid rgba(255,255,255,.7);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 12px 32px rgba(0,0,0,.16),0 1px 3px rgba(0,0,0,.08);
+  opacity:0;transform:translate(-50%,12px) scale(.96);transition:opacity .3s ease,transform .45s cubic-bezier(.2,.9,.25,1)}
+.gl-toast.on{opacity:1;transform:translate(-50%,0)}
+.gl-toast svg{width:15px;height:15px}
 
 /* ---------- Ajustes mobile (auditoría 17/12/2026) ---------- */
 @media (max-width:860px){
