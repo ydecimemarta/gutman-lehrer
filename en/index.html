@@ -177,7 +177,7 @@
 .soc .txt .lbl{display:block;margin-bottom:22px}
 .soc h2{margin:0;font-size:clamp(30px,3.2vw,48px);line-height:1.08}
 .soc .txt p{margin:26px 0 0;font-size:18px;line-height:1.6;color:var(--soft);max-width:26em}
-.soc .txt .lk{margin-top:22px}
+.soc .txt .more{margin-top:30px}
 
 /* ---------- Contacto partido ---------- */
 .ct{margin-top:clamp(150px,17vw,250px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);background:#E9E4DC}
@@ -334,20 +334,19 @@
 <section class="pidx" aria-labelledby="pi-t">
   <h2 id="pi-t" class="rv">Projects</h2>
   <div class="g pgrid" id="pgrid"></div>
-  <p class="all rv"><a class="lk" href="projects/">View all projects</a></p>
+  <p class="all rv"><a class="more" href="projects/">View all projects<span class="ar" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></a></p>
 </section>
 
 <section class="svs" aria-labelledby="sv-t">
-  <div class="hdr rv"><h2 id="sv-t">Services</h2><a class="lk" href="services/">View services</a></div>
+  <div class="hdr rv"><h2 id="sv-t">Services</h2><a class="more" href="services/">View services<span class="ar" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></a></div>
   <div class="cards" id="cards"></div>
 </section>
 
 <section class="g soc" aria-labelledby="soc-t">
   <div class="txt rv">
-    <span class="lbl">The partners</span>
     <h2 class="hl" id="soc-t">A studio led by its partners</h2>
     <p>Giselle Gutman and Mariana Lehrer lead every project: they shape the design and oversee the works through to handover.</p>
-    <a class="lk" href="studio/">Meet the studio</a>
+    <a class="more" href="studio/">Meet the studio<span class="ar" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></a>
   </div>
   <figure class="sfoto rv"><div class="ph"><img src="../assets/img/estudio/socias.webp" width="1199" height="1312" alt="Giselle Gutman and Mariana Lehrer in the studio, beside a bookcase filled with material samples" loading="lazy"></div><figcaption><strong>Giselle Gutman and Mariana Lehrer</strong><span>Architects (UBA) · Founding partners</span></figcaption></figure>
 </section>
@@ -355,13 +354,12 @@
 <section class="ct" id="contacto" aria-labelledby="ct-t">
   <div class="pic"><img src="../assets/img/proyectos/gl10/GL10-11.webp" alt="Corner with a green armchair, bookcase and fireplace" loading="lazy"></div>
   <div class="bx">
-    <h2 class="hl rv" id="ct-t">It all begins with a conversation</h2>
-    <p class="sub rv">Full renovations, interiors for new builds and turnkey projects.</p>
+    <h2 class="hl rv" id="ct-t">The first step is a conversation</h2>
+    <p class="sub rv">The partners personally answer every enquiry.</p>
     <div class="actions ct-go rv">
-        <a class="btn solid" href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener" aria-label="Message the studio on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa-i"/></svg>Message on WhatsApp</a>
-        <a class="btn line" href="mailto:estudio@gl-arquitectura.com.ar">Send an email</a>
+        <a class="btn glass dark" href="https://wa.me/5491157008479?text=Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website." target="_blank" rel="noopener" aria-label="Message the studio on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa-i"/></svg>WhatsApp</a>
+        <a class="btn glass" href="mailto:estudio@gl-arquitectura.com.ar">Send an email</a>
       </div>
-      <p class="ct-note">The partners personally answer every enquiry.</p>
     <!-- Formulario oculto hasta conectarlo a un servicio de envío (15/12/2026). Para mostrarlo: sacar «hidden». -->
     <form id="form" class="rv" novalidate hidden>
       <label data-req><span class="fl lbl">Name *</span><input type="text" name="nombre" required autocomplete="name"><span class="err">Please enter your name.</span></label>
@@ -413,7 +411,7 @@
 
   // Tonos de la home: cambian solo el lema, el manifiesto, el título del contacto y la frase del footer
   const TONOS={
-    sereno:{lema:['From the first idea','to the last piece','of furniture'],man:'Thirty years transforming spaces for better living.',ct:'It all begins with a conversation',ft:'From the first idea to the last piece of furniture'},
+    sereno:{lema:['From the first idea','to the last piece','of furniture'],man:'Thirty years transforming spaces for better living.',ct:'The first step is a conversation',ft:'From the first idea to the last piece of furniture'},
     directo:{lema:['Architecture','and interior design,','from start to finish'],man:'Full renovations, interior design and turnkey projects, personally led by the studio\'s two partners.',ct:'Every project begins with a conversation',ft:'Architecture and interior design, from start to finish'}
   };
   // Texto inicial definitivo (correcciones de las socias, dic. 2026): versión «Tono directo», solo en la portada
@@ -431,7 +429,7 @@
     ['GL01-38','Architecture','1:100','Layout, light and circulation, shaped around the way each home is lived in.','50% 50%'],
     ['GL06-14','Interior design','1:50','Materials, lighting and finishes that give each room its character.','50% 50%'],
     ['GL02-05','Bespoke pieces','1:10','Furniture and joinery designed for the exact place that calls for them.','50% 50%'],
-    ['GL06-16','Turnkey','1:1','The home handed over ready to live in, down to the tableware, the linens and the flowers.','62% 50%']
+    ['GL06-16','Turnkey','1:1','The home handed over ready to live in, down to the tableware, the bed linen and the flowers.','62% 50%']
   ];
   // Proyectos: [foto, título, barrio, ficha, módulo (w ancha / v vertical), columnas, margen superior]
   const PROJ=[

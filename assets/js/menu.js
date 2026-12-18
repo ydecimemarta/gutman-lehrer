@@ -5,6 +5,7 @@
 // También maneja:
 //  · el selector de idioma ES / EN: conserva la sección (#ancla) y, si se cambia desde el menú, el menú sigue abierto en la otra versión;
 //  · los links de mail: en computadora se ven como «dirección + ícono de copiar», la copian y muestran «Email copiado»;
+//    los botones de vidrio del contacto conservan «Escribir un mail» y al copiar muestran la dirección en el aviso;
 //    en celular muestran la dirección con un sobre y abren la app de mail.
 (()=>{
   const EN=document.documentElement.lang==='en';
@@ -33,7 +34,7 @@
   const CPY='<svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M15.5 8.5V6.5A2.5 2.5 0 0 0 13 4H6.5A2.5 2.5 0 0 0 4 6.5V13a2.5 2.5 0 0 0 2.5 2.5h2" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>';
   // En computadora, cada link de mail pasa a ser «dirección + ícono de copiar» (en botones como «Escribir un mail» también)
   const mailCopyUI=()=>{if(!fine.matches)return;
-    document.querySelectorAll('a[href^="mailto:"]:not(.mcopy)').forEach(a=>{
+    document.querySelectorAll('a[href^="mailto:"]:not(.mcopy):not(.glass)').forEach(a=>{
       const addr=decodeURIComponent(a.getAttribute('href').slice(7).split('?')[0]);
       a.classList.add('mcopy');a.innerHTML=`<span>${esc(addr)}</span>${CPY}`;a.setAttribute('aria-label',`${L.copyTo}: ${addr}`);a.title=L.copyTo})};
 
@@ -43,7 +44,7 @@
     if(m&&fine.matches&&!e.metaKey&&!e.ctrlKey){
       e.preventDefault();
       const addr=decodeURIComponent(m.getAttribute('href').slice(7).split('?')[0]);
-      if(await copy(addr))toast(L.copied);else location.href=m.href;
+      if(await copy(addr))toast(m.classList.contains('glass')?`${L.copied}: ${addr}`:L.copied);else location.href=m.href;
       return;
     }
     // Selector de idioma: la píldora se desliza y recién ahí cambia de página, en la misma sección
