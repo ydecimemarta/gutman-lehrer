@@ -31,3 +31,14 @@ EN: A collaborator adjusting a pendant lamp
 # ---------- Descripción (18/12/2026)
 ES: Giselle Gutman y Mariana Lehrer dirigen el estudio desde 1996. Espacios a la medida de quienes los viven.
 EN: Giselle Gutman and Mariana Lehrer have led the studio since 1996. Spaces shaped around the people who live in them.
+
+ES: Giselle Gutman
+EN: Giselle Gutman
+ES: Mariana Lehrer
+EN: Mariana Lehrer
+ES: Arquitecta (UBA) · Socia fundadora
+EN: Architect (UBA) · Founding partner
+ES: Retrato de Giselle Gutman
+EN: Portrait of Giselle Gutman
+ES: Retrato de Mariana Lehrer
+EN: Portrait of Mariana Lehrer
