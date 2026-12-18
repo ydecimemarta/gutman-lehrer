@@ -62,7 +62,16 @@
 .equipo figcaption strong{display:block;font:var(--dw) 17px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
 .equipo figcaption span{display:block;margin-top:4px;font-size:13.5px;color:var(--soft)}
 @media (max-width:860px){.equipo{display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:var(--gap)}.equipo p{grid-column:1 / -1;margin-bottom:36px}}
-@media (max-width:700px){.g.equipo > figure{grid-column:auto !important}}
+@media (max-width:700px){
+  .g.equipo{align-items:start}
+  .g.equipo > figure{grid-column:auto !important}
+  .equipo figcaption strong{font-size:14px;letter-spacing:.04em}
+  .equipo figcaption span{font-size:12.5px}
+  .par .ph{aspect-ratio:4/5}
+  .par figure:last-child .ph{aspect-ratio:3/2}
+  .par img{height:100%;object-fit:cover}
+  .modo{margin-top:clamp(90px,22vw,120px)}
+}
 </style>
 </head>
 <body>
