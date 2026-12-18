@@ -77,8 +77,8 @@ ES: Las Cañitas · Buenos Aires
 EN: Las Cañitas · Buenos Aires
 
 # ---------- Descripción y textos nuevos (18/12/2026)
-ES: El espacio, diseñado en todas sus escalas
-EN: Space, designed at every scale
+ES: El espacio diseñado en todas sus escalas
+EN: Space designed at every scale
 ES: Gutman + Lehrer, estudio de arquitectura e interiorismo de Buenos Aires desde 1996. Reformas integrales, interiorismo en obra nueva y proyectos llave en mano.
 EN: Gutman + Lehrer, an architecture and interior design studio in Buenos Aires since 1996. Full renovations, interiors for new builds and turnkey projects.
 ES: Foto
