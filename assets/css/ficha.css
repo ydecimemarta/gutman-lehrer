@@ -420,13 +420,10 @@ a.mcopy:hover .mi{opacity:1;transform:scale(1.08)}
 
 /* ---------- Botones y links (18/12/2026) ----------
    · Botón (.btn solid / .btn line): solo para acciones que contactan o envían (WhatsApp, mail, Enviar consulta). Plano, sin sombra.
-   · Link de navegación (.vlink): texto en mayúsculas chicas + flecha fina. Para ir a otra página o sección («Ver todos los proyectos»…). */
+   · Link de navegación (.vlink): texto en mayúsculas chicas, subrayado fino, sin flecha. Para ir a otra página o sección («Ver todos los proyectos»…). */
 .ct-go{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .vlink{display:inline-flex;align-items:center;gap:10px;padding:12px 0;font:500 var(--t6,12px)/1 var(--sans);letter-spacing:.15em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
 .vlink .t{position:relative;padding-bottom:5px}
 .vlink .t::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform-origin:right;transition:transform .5s cubic-bezier(.77,0,.18,1)}
 .vlink:hover .t::after,.vlink:focus-visible .t::after{transform:scaleX(0)}
-.vlink .ar{display:inline-grid;place-items:center;margin-bottom:5px;transition:transform .45s cubic-bezier(.22,1,.36,1)}
-.vlink .ar svg{width:16px;height:10px;fill:none;stroke:currentColor;stroke-width:1.2}
-.vlink:hover .ar,.vlink:focus-visible .ar{transform:translateX(4px)}
 .allp.vlink{margin-top:44px}
