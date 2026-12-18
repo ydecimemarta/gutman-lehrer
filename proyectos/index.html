@@ -11,12 +11,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/ficha.css?v=20261218n">
+<link rel="stylesheet" href="../assets/css/ficha.css?v=20261218q">
 <style>
 .hd{background:var(--bg);color:var(--ink)}
 .hd nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
 .ptop{padding:calc(110px + 3vw) var(--pad) clamp(40px,4.5vw,72px);text-align:center}
-.ptop h1{margin:0;font:var(--dw) var(--t3)/1.1 var(--display);text-transform:uppercase;letter-spacing:.14em}
+.ptop h1{margin:0;font:var(--dw) var(--t3,clamp(24px,2.4vw,34px))/1.1 var(--display);text-transform:uppercase;letter-spacing:.14em}
 .pg{display:grid;row-gap:clamp(48px,5.5vw,88px);padding:0 var(--pad)}
 .prow{display:flex;gap:var(--gap);align-items:flex-start}
 .pc{display:block;text-decoration:none;color:inherit;position:relative;flex-basis:0}
@@ -33,7 +33,7 @@ a.pc:hover h2,a.pc:focus-visible h2{text-decoration-color:currentColor}
 .pc.soon .tag{position:absolute;top:14px;left:14px;background:var(--bg);color:var(--ink);padding:8px 10px}
 .svcs{margin:clamp(110px,12vw,170px) auto 0;padding:0 var(--pad);max-width:calc(1040px + 2 * var(--pad))}
 .svc-head{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:22px}
-.svc-head h2{margin:0;font:var(--dw) var(--t3)/1.1 var(--display);text-transform:uppercase;letter-spacing:.14em}
+.svc-head h2{margin:0;font:var(--dw) var(--t3,clamp(24px,2.4vw,34px))/1.1 var(--display);text-transform:uppercase;letter-spacing:.14em}
 .svc-head .btn{min-height:44px;padding:0 22px;font-size:12px}
 .svc-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 /* hover suave: la tarjeta se aclara, sube apenas y gana una sombra muy leve */
@@ -154,6 +154,6 @@ a.pc:hover h2,a.pc:focus-visible h2{text-decoration-color:currentColor}
   if(gi){const fit=()=>{gi.style.transform='none';gi.style.transform=`scale(${gi.parentElement.clientWidth/gi.offsetWidth})`};new ResizeObserver(fit).observe(gi.parentElement);document.fonts&&document.fonts.ready.then(fit)}
 }
 </script>
-<script src="../assets/js/menu.js?v=20261218n"></script>
+<script src="../assets/js/menu.js?v=20261218q"></script>
 </body>
 </html>
