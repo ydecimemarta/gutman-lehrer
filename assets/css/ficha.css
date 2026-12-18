@@ -61,10 +61,14 @@ a{color:inherit}
 /* Sobre fondo claro (header sólido, menú mobile): píldora blanca, como los controles de Apple */
 .hd.solid .lang,.mnav .lang{background:rgba(26,24,22,.05);border-color:rgba(26,24,22,.08);box-shadow:inset 0 1px 2px rgba(26,24,22,.05)}
 .hd.solid .lang::before,.mnav .lang::before{background:rgba(255,255,255,.92);box-shadow:0 1px 2px rgba(26,24,22,.10),0 3px 10px rgba(26,24,22,.07)}
-.ft .legal .lang{font-size:11.5px}
+.ft .legal .lang{display:inline;padding:0;background:none;border:0;border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;font:inherit;letter-spacing:inherit} /* en el footer, links simples (no el switch) */
+.ft .legal .lang::before{display:none}
+.ft .legal .lang a{display:inline;padding:0;opacity:.7}
+.ft .legal .lang a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.ft .legal .lang i{display:inline;margin:0 .45em;opacity:.6}
 @media (prefers-reduced-motion:reduce){.lang::before{transition:none}}
 @media (max-width:700px){
-  :root{--t1:clamp(28px,8.6vw,40px)}.ft .legal .lang{--seg:46px;font-size:11px}.ft .legal .lang a{padding:10px 0 10px .14em}}
+  :root{--t1:clamp(28px,8.6vw,40px);--t2:clamp(24px,6.4vw,28px)}.ft .legal .lang a{display:inline-block;padding:10px 2px}}
 .burger{display:none;background:none;border:0;color:inherit;font:400 13px/1 var(--sans);letter-spacing:.15em;padding:12px 0;cursor:pointer}
 
 /* ---------- Portada ---------- */
