@@ -90,7 +90,7 @@
 .hctl .pp svg{width:11px;height:11px;fill:currentColor}
 .hctl .pp .play,.hctl.stopped .pp .pause{display:none}
 .hctl.stopped .pp .play{display:block}
-.hx h1{margin:0;font:300 clamp(40px,5.6vw,92px)/1.06 var(--serif);text-transform:uppercase;letter-spacing:.015em}
+.hx h1{margin:0;font:300 var(--t1)/1.06 var(--serif);text-transform:uppercase;letter-spacing:.015em}
 /* Legibilidad sobre la foto: sombra muy difusa en el lema y en el header transparente (la capa oscura está en .veil) */
 .hx h1{text-shadow:0 2px 34px rgba(0,0,0,.28)}
 .hd:not(.solid){text-shadow:0 1px 14px rgba(0,0,0,.38)}
@@ -98,7 +98,7 @@
 /* ---------- Manifiesto ---------- */
 .mani{position:relative;padding:clamp(170px,20vw,300px) var(--pad) clamp(170px,20vw,290px);text-align:center}
 .mani .lbl{display:block;margin-bottom:34px}
-.mani p.mt{position:relative;z-index:2;margin:0 auto;max-width:min(1040px,74vw);font:300 clamp(40px,5.6vw,92px)/1.06 var(--serif);letter-spacing:.03em;text-transform:uppercase;text-wrap:balance}
+.mani p.mt{position:relative;z-index:2;margin:0 auto;max-width:min(1040px,74vw);font:300 var(--t1)/1.06 var(--serif);letter-spacing:.03em;text-transform:uppercase;text-wrap:balance}
 .mani p.mt span{color:rgba(20,20,20,.14);transition:color .5s ease}
 .mani p.mt span.on{color:var(--ink)}
 .flt{position:absolute;z-index:1;margin:0;overflow:hidden;background:#e6e2db;will-change:transform}
@@ -175,16 +175,16 @@
 .soc{margin-top:clamp(150px,17vw,250px);align-items:center}
 .soc .txt{grid-column:2 / span 4}
 .soc .txt .lbl{display:block;margin-bottom:22px}
-.soc h2{margin:0;font-size:clamp(30px,3.2vw,48px);line-height:1.08}
+.soc h2{margin:0;font-size:var(--t2);line-height:1.08}
 .soc .txt p{margin:26px 0 0;font-size:18px;line-height:1.6;color:var(--soft);max-width:26em}
-.soc .txt .vlink{margin-top:22px}
+.soc .txt .vlink{margin-top:18px}
 
 /* ---------- Contacto partido ---------- */
 .ct{margin-top:clamp(150px,17vw,250px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);background:#E9E4DC}
 .ct .pic{grid-column:1 / span 6;position:relative;min-height:100%;overflow:hidden}
 .ct .pic img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:60% 50%}
 .ct .bx{grid-column:8 / span 4;padding:clamp(80px,9vw,130px) 0}
-.ct h2{margin:0;font-size:clamp(30px,3vw,44px);line-height:1.1}
+.ct h2{margin:0;font-size:var(--t2);line-height:1.1}
 .ct .sub{margin:18px 0 0;color:var(--soft);font-size:17px}
 .ct .sub{margin-bottom:34px}
 .sel{position:relative;display:block}
@@ -246,12 +246,12 @@
   .dirs .cols > div + div{border-left:0;border-top:1px solid var(--line);margin-top:14px}
   .dirs .cols > div{padding:24px 0 8px}
   .mani{padding-top:140px;padding-bottom:200px}
-  .mani p.mt{max-width:none;font-size:clamp(28px,8.6vw,40px);line-height:1.06}
+  .mani p.mt{max-width:none}
   .flt.a{top:28px;left:var(--pad);width:70px}
   .flt.b{top:auto;bottom:40px;right:var(--pad);width:84px}
   .svs .hdr{flex-wrap:wrap}
   /* Auditoría mobile 17/12/2026 */
-  .hx h1{font-size:clamp(28px,8.6vw,40px);line-height:1.06;letter-spacing:.01em}
+  .hx h1{letter-spacing:.01em}
   .hx .in{padding:0 20px}
   html[lang=en] .hx h1{font-size:clamp(24px,7.3vw,44px)} /* el lema en inglés es más largo: así cada línea entra entera */
   .hctl{width:auto;right:var(--pad);bottom:calc(22px + env(safe-area-inset-bottom))}
@@ -334,11 +334,11 @@
 <section class="pidx" aria-labelledby="pi-t">
   <h2 id="pi-t" class="rv">Projects</h2>
   <div class="g pgrid" id="pgrid"></div>
-  <p class="all rv"><a class="vlink" href="projects/">View all projects<span class="ar" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></a></p>
+  <p class="all rv"><a class="vlink" href="projects/"><span class="t">View all projects</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></a></p>
 </section>
 
 <section class="svs" aria-labelledby="sv-t">
-  <div class="hdr rv"><h2 id="sv-t">Services</h2><a class="vlink" href="services/">View services<span class="ar" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></a></div>
+  <div class="hdr rv"><h2 id="sv-t">Services</h2><a class="vlink" href="services/"><span class="t">View all</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></a></div>
   <div class="cards" id="cards"></div>
 </section>
 
@@ -346,7 +346,7 @@
   <div class="txt rv">
     <h2 class="hl" id="soc-t">A studio led by its partners</h2>
     <p>Giselle Gutman and Mariana Lehrer lead every project: they shape the design and oversee the works through to handover.</p>
-    <a class="vlink" href="studio/">Meet the studio<span class="ar" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></a>
+    <a class="vlink" href="studio/"><span class="t">See more</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></a>
   </div>
   <figure class="sfoto rv"><div class="ph"><img src="../assets/img/estudio/socias.webp" width="1199" height="1312" alt="Giselle Gutman and Mariana Lehrer in the studio, beside a bookcase filled with material samples" loading="lazy"></div><figcaption><strong>Giselle Gutman and Mariana Lehrer</strong><span>Architects (UBA) · Founding partners</span></figcaption></figure>
 </section>
