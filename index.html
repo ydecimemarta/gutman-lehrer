@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/ficha.css?v=20261218n">
+<link rel="stylesheet" href="assets/css/ficha.css?v=20261218q">
 <style>
 /* VOICE: un estudio con treinta años de oficio; habla poco y con frases cortas, la fotografía manda.
    IDEA: una visita a la casa que se acerca de a poco: de la vivienda entera al último objeto («de la idea a la última pieza»).
@@ -89,7 +89,7 @@
 .hctl .pp svg{width:11px;height:11px;fill:currentColor}
 .hctl .pp .play,.hctl.stopped .pp .pause{display:none}
 .hctl.stopped .pp .play{display:block}
-.hx h1{margin:0;font:300 var(--t1)/1.06 var(--serif);text-transform:uppercase;letter-spacing:.015em}
+.hx h1{margin:0;font:300 var(--t1,clamp(40px,5.6vw,92px))/1.06 var(--serif);text-transform:uppercase;letter-spacing:.015em}
 /* Legibilidad sobre la foto: sombra muy difusa en el lema y en el header transparente (la capa oscura está en .veil) */
 .hx h1{text-shadow:0 2px 34px rgba(0,0,0,.28)}
 .hd:not(.solid){text-shadow:0 1px 14px rgba(0,0,0,.38)}
@@ -97,7 +97,7 @@
 /* ---------- Manifiesto ---------- */
 .mani{position:relative;padding:clamp(170px,20vw,300px) var(--pad) clamp(170px,20vw,290px);text-align:center}
 .mani .lbl{display:block;margin-bottom:34px}
-.mani p.mt{position:relative;z-index:2;margin:0 auto;max-width:min(1040px,74vw);font:300 var(--t1)/1.06 var(--serif);letter-spacing:.03em;text-transform:uppercase;text-wrap:balance}
+.mani p.mt{position:relative;z-index:2;margin:0 auto;max-width:min(1040px,74vw);font:300 var(--t1,clamp(40px,5.6vw,92px))/1.06 var(--serif);letter-spacing:.03em;text-transform:uppercase;text-wrap:balance}
 .mani p.mt span{color:rgba(20,20,20,.14);transition:color .5s ease}
 .mani p.mt span.on{color:var(--ink)}
 .flt{position:absolute;z-index:1;margin:0;overflow:hidden;background:#e6e2db;will-change:transform}
@@ -111,7 +111,7 @@
 .esc{position:relative;height:430vh;margin-top:clamp(140px,16vw,240px)}
 .esc .pin{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding:0 var(--pad);align-items:center}
 .esc .side{grid-column:2 / span 4}
-.esc h2{margin:0 0 clamp(30px,4.5vh,52px);font:var(--dw) clamp(24px,2.4vw,34px)/1.1 var(--display);text-transform:uppercase;letter-spacing:.06em;text-align:left;text-wrap:balance}
+.esc h2{margin:0 0 clamp(30px,4.5vh,52px);font:var(--dw) var(--t2,clamp(30px,3.2vw,48px))/1.1 var(--display);text-transform:uppercase;letter-spacing:.01em;text-align:left;text-wrap:balance}
 .esc ol{list-style:none;margin:0;padding:0}
 .esc li{display:grid;grid-template-columns:4.2em minmax(0,1fr);align-items:baseline;column-gap:18px;padding:18px 0;border-top:1px solid var(--line);opacity:.28;transition:opacity .3s}
 .esc li:last-child{border-bottom:1px solid var(--line)}
@@ -174,7 +174,7 @@
 .soc{margin-top:clamp(150px,17vw,250px);align-items:center}
 .soc .txt{grid-column:2 / span 4}
 .soc .txt .lbl{display:block;margin-bottom:22px}
-.soc h2{margin:0;font-size:var(--t2);line-height:1.08}
+.soc h2{margin:0;font-size:var(--t3,clamp(24px,2.4vw,34px));letter-spacing:.06em;line-height:1.08}
 .soc .txt p{margin:26px 0 0;font-size:18px;line-height:1.6;color:var(--soft);max-width:26em}
 .soc .txt .vlink{margin-top:18px}
 
@@ -183,7 +183,7 @@
 .ct .pic{position:absolute;inset:0;overflow:hidden}
 .ct .pic img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:60% 50%}
 .ct .bx{position:relative;margin:clamp(90px,12vw,170px) auto;width:min(600px,calc(100% - 2 * var(--pad)));background:var(--bg);padding:clamp(30px,4vw,52px)}
-.ct h2{margin:0;font-size:var(--t2);line-height:1.1}
+.ct h2{margin:0;font-size:var(--t2,clamp(30px,3.2vw,48px));line-height:1.1}
 .sel{position:relative;display:block}
 .sel::after{content:"";position:absolute;right:4px;top:50%;width:7px;height:7px;margin-top:-6px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);transform:rotate(45deg);pointer-events:none}
 .sel select{appearance:none;-webkit-appearance:none;width:100%;font:400 16px/1.4 var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1px solid rgba(20,20,20,.35);border-radius:0;padding:8px 24px 8px 0;cursor:pointer;outline:0}
@@ -280,7 +280,7 @@
 .soc .sfoto .ph{aspect-ratio:1199/1312}
 .soc .sfoto img{height:100%;object-fit:cover}
 .soc figcaption{margin-top:16px}
-.soc figcaption strong{display:block;font:var(--dw) 20px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
+.soc figcaption strong{display:block;font:600 clamp(22px,1.8vw,26px)/1.15 var(--serif);letter-spacing:0} /* nombre (rango de --t4), más chico que el título de la sección */
 .soc figcaption span{display:block;margin-top:6px;font-size:14.5px;color:var(--soft)}
 .soc .sfoto .vlink{margin-top:14px}
 @media (max-width:860px){.soc .sfoto{grid-column:1 / -1;margin-top:50px;max-width:560px}}
@@ -539,6 +539,6 @@
   new ResizeObserver(fit).observe(gi.parentElement);document.fonts&&document.fonts.ready.then(fit);
 }
 </script>
-<script src="assets/js/menu.js?v=20261218n"></script>
+<script src="assets/js/menu.js?v=20261218q"></script>
 </body>
 </html>
