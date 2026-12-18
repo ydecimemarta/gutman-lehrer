@@ -33,16 +33,15 @@
 .modo p.s strong{font-weight:500;color:var(--ink)}
 
 @media (max-width:860px){
-  .soc .txt,.soc .sduo{grid-column:1 / -1}
+  .soc .txt,.soc .sfoto{grid-column:1 / -1}
 }
-.soc .sduo{grid-column:7 / span 5;display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
-.soc .sduo figure{margin:0}
-.soc .sduo .ph{aspect-ratio:2/3}
-.soc .sduo img{height:100%;object-fit:cover}
+.soc .sfoto{grid-column:7 / span 5;margin:0}
+.soc .sfoto .ph{aspect-ratio:1199/1312}
+.soc .sfoto img{height:100%;object-fit:cover}
 .soc figcaption{margin-top:16px}
 .soc figcaption strong{display:block;font:var(--dw) 20px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
 .soc figcaption span{display:block;margin-top:6px;font-size:14.5px;color:var(--soft)}
-@media (max-width:860px){.soc .sduo{grid-column:1 / -1;margin-top:50px;max-width:560px}}
+@media (max-width:860px){.soc .sfoto{grid-column:1 / -1;margin-top:50px;max-width:560px}}
 /* Par de fotos a la misma altura */
 .par{display:flex;gap:var(--gap);padding:0 var(--pad);margin-top:clamp(70px,8vw,120px)}
 .par figure{margin:0}
@@ -83,10 +82,7 @@
     <h2 id="soc-t">Buenos Aires, desde 1996</h2>
     <p>Giselle Gutman y Mariana Lehrer fundaron el estudio después de trabajar en Europa, con una misma manera de entender la arquitectura. Desde entonces desarrollaron más de cien proyectos de vivienda.</p>
   </div>
-  <div class="sduo">
-    <figure class="rv"><div class="ph"><img src="../assets/img/estudio/socia-giselle-gutman.webp" width="800" height="1200" alt="Retrato de Giselle Gutman" loading="lazy"></div><figcaption><strong>Giselle Gutman</strong><span>Arquitecta (UBA) · Socia fundadora</span></figcaption></figure>
-    <figure class="rv"><div class="ph"><img src="../assets/img/estudio/socia-mariana-lehrer.webp" width="800" height="1200" alt="Retrato de Mariana Lehrer" loading="lazy"></div><figcaption><strong>Mariana Lehrer</strong><span>Arquitecta (UBA) · Socia fundadora</span></figcaption></figure>
-  </div>
+  <figure class="sfoto rv"><div class="ph"><img src="../assets/img/estudio/socias.webp" width="1199" height="1312" alt="Giselle Gutman y Mariana Lehrer en el estudio, junto a una biblioteca con muestras de materiales" loading="lazy"></div><figcaption><strong>Giselle Gutman y Mariana Lehrer</strong><span>Arquitectas (UBA) · Socias fundadoras</span></figcaption></figure>
 </section>
 
 <section class="modo">
