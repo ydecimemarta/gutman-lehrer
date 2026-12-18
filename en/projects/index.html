@@ -17,7 +17,7 @@
 .hd{background:var(--bg);color:var(--ink)}
 .hd nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
 .ptop{padding:calc(110px + 3vw) var(--pad) clamp(40px,4.5vw,72px);text-align:center}
-.ptop h1{margin:0;font:var(--dw) clamp(30px,3.4vw,50px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
+.ptop h1{margin:0;font:var(--dw) var(--t3)/1.1 var(--display);text-transform:uppercase;letter-spacing:.14em}
 .pg{display:grid;row-gap:clamp(48px,5.5vw,88px);padding:0 var(--pad)}
 .prow{display:flex;gap:var(--gap);align-items:flex-start}
 .pc{display:block;text-decoration:none;color:inherit;position:relative;flex-basis:0}
@@ -34,7 +34,7 @@ a.pc:hover h2,a.pc:focus-visible h2{text-decoration-color:currentColor}
 .pc.soon .tag{position:absolute;top:14px;left:14px;background:var(--bg);color:var(--ink);padding:8px 10px}
 .svcs{margin:clamp(110px,12vw,170px) auto 0;padding:0 var(--pad);max-width:calc(1040px + 2 * var(--pad))}
 .svc-head{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:22px}
-.svc-head h2{margin:0;font:var(--dw) clamp(20px,1.8vw,26px)/1 var(--display);text-transform:uppercase;letter-spacing:.14em}
+.svc-head h2{margin:0;font:var(--dw) var(--t3)/1.1 var(--display);text-transform:uppercase;letter-spacing:.14em}
 .svc-head .btn{min-height:44px;padding:0 22px;font-size:12px}
 .svc-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 /* hover suave: la tarjeta se aclara, sube apenas y gana una sombra muy leve */
@@ -84,7 +84,7 @@ a.pc:hover h2,a.pc:focus-visible h2{text-decoration-color:currentColor}
 <section class="svcs" aria-labelledby="svc-t">
   <div class="svc-head">
     <h2 class="rv" id="svc-t">Services</h2>
-    <a class="btn line rv" href="../services/">View services</a>
+    <a class="vlink rv" href="../services/"><span class="t">View all</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></a>
   </div>
   <div class="svc-row">
     <a class="svc rv" href="../services/#reforma-integral"><h3>Full renovation</h3><p>The complete transformation of an existing home, from design to site management.</p></a>

@@ -308,3 +308,9 @@ ES: · <a href="../../privacidad/">Privacidad</a>
 EN: · <a href="../../privacy/">Privacy</a>
 ES: · <a href="./">Privacidad</a>
 EN: · <a href="./">Privacy</a>
+
+# Links de navegación cortos (18/12/2026)
+ES: Ver todos
+EN: View all
+ES: Ver más
+EN: See more
