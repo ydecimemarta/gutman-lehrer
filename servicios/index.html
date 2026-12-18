@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/ficha.css?v=20261218s">
+<link rel="stylesheet" href="../assets/css/ficha.css?v=20261218t">
 <style>
 /* VOICE: el mismo estudio sobrio de las fichas; acá explica cómo trabaja, sin vender.
    IDEA: el cuaderno de obra: de la conversación a la casa terminada, una etapa por página.
@@ -20,11 +20,6 @@
    LAYOUT: grilla de 12; servicios en foto + texto alternados; proceso en dos columnas con imagen fija a la izquierda. */
 .hd{background:var(--bg);color:var(--ink)}
 .hd nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
-.ptop{padding:calc(150px + 5vw) var(--pad) 0;text-align:center}
-.ptop h1{margin:0;font:500 11.5px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.16em;color:var(--mute)}
-.lead{padding:clamp(28px,3vw,40px) var(--pad) clamp(50px,6vw,100px);text-align:center}
-.lead h2{margin:0 auto;max-width:720px;font:300 var(--t2,clamp(30px,3.2vw,48px))/1.14 var(--serif);letter-spacing:.035em;text-transform:uppercase;text-wrap:balance}
-.lead p{margin:clamp(44px,4.5vw,64px) auto 0;max-width:560px;font-size:18px;line-height:1.6;color:var(--soft)}
 
 /* Servicios: foto + texto alternados */
 .svc{scroll-margin-top:90px}
@@ -98,11 +93,10 @@
   <div class="right"><span class="lang" role="group" aria-label="Idioma"><a href="./" hreflang="es" lang="es" data-lang="es" aria-current="true">ES</a><i aria-hidden="true">/</i><a href="../en/services/" hreflang="en" lang="en" data-lang="en">EN</a></span><a class="u" href="#contacto">Contacto</a><button class="burger" aria-label="Abrir menú">MENÚ</button></div>
 </header>
 <main>
-<section class="ptop"><h1 class="rv">Servicios</h1></section>
-
-<section class="lead">
-  <h2 class="rv">Proyectar, construir y equipar una casa hasta dejarla lista para habitar</h2>
-  <p class="rv">El estudio se dedica a proyectos integrales de vivienda. Cada encargo combina las disciplinas que hacen falta, <strong>coordinadas por un mismo equipo y dirigidas por sus socias</strong>. El resultado es una casa coherente en todas sus escalas, de la distribución de los espacios al último objeto.</p>
+<section class="ptop">
+  <h1 class="rv">Servicios</h1>
+  <p class="psub rv">Proyectar, construir y equipar una casa hasta dejarla lista para habitar</p>
+  <p class="pbaj rv">El estudio se dedica a proyectos integrales de vivienda. Cada encargo combina las disciplinas que hacen falta, <strong>coordinadas por un mismo equipo y dirigidas por sus socias</strong>. El resultado es una casa coherente en todas sus escalas, de la distribución de los espacios al último objeto.</p>
 </section>
 
 <section class="g svc blk" id="reforma-integral">
@@ -290,6 +284,6 @@
   new ResizeObserver(fit).observe(gi.parentElement);document.fonts&&document.fonts.ready.then(fit);
 }
 </script>
-<script src="../assets/js/menu.js?v=20261218s"></script>
+<script src="../assets/js/menu.js?v=20261218t"></script>
 </body>
 </html>

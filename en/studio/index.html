@@ -12,18 +12,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/ficha.css?v=20261218s">
+<link rel="stylesheet" href="../../assets/css/ficha.css?v=20261218t">
 <style>
 /* VOICE: el estudio habla poco: una frase del estudio, quiénes son y cómo trabajan. Nada más.
    IDEA: una carta de presentación; mucho aire, una sola foto grande, las dos socias.
    COLOUR and TYPE: los de ficha.css. Display en mayúsculas para lo destacado; sans para leer. */
 .hd{background:var(--bg);color:var(--ink)}
 .hd nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
-.ptop{padding:calc(150px + 5vw) var(--pad) 0;text-align:center}
-.ptop h1{margin:0;font:500 11.5px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.16em;color:var(--mute)}
-.lead{padding:clamp(28px,3vw,40px) var(--pad) clamp(70px,8vw,120px);text-align:center}
-.lead p{margin:clamp(44px,4.5vw,64px) auto 0;max-width:560px;font-size:18px;line-height:1.6;color:var(--soft)}
-.lead h2{margin:0 auto;max-width:780px;font:var(--dw) var(--t2,clamp(30px,3.2vw,48px))/1.14 var(--display);letter-spacing:.035em;text-transform:uppercase;text-wrap:balance}
 
 /* Foto plena con parallax suave */
 .plena{display:block;width:100%;margin:0;position:relative;height:clamp(420px,72vh,820px);overflow:hidden;background:#e6e2db}
@@ -88,11 +83,10 @@
   <div class="right"><span class="lang" role="group" aria-label="Language"><a href="../../estudio/" hreflang="es" lang="es" data-lang="es">ES</a><i aria-hidden="true">/</i><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a></span><a class="u" href="#contacto">Contact</a><button class="burger" aria-label="Open menu">MENU</button></div>
 </header>
 <main>
-<section class="ptop"><h1 class="rv">Studio</h1></section>
-
-<section class="lead">
-  <h2 class="rv">Spaces made to measure for the people who live in them</h2>
-  <p class="rv">Gutman + Lehrer is an architecture and interior design studio based in Buenos Aires. Since 1996 it has designed and led full renovations, interiors for new builds and turnkey homes, from the first idea to the last piece of furniture.</p>
+<section class="ptop">
+  <h1 class="rv">Studio</h1>
+  <p class="psub rv">Spaces made to measure for the people who live in them</p>
+  <p class="pbaj rv">Gutman + Lehrer is an architecture and interior design studio based in Buenos Aires. Since 1996 it has designed and led full renovations, interiors for new builds and turnkey homes, from the first idea to the last piece of furniture.</p>
 </section>
 
 <figure class="plena"><img id="plx" src="../../assets/img/proyectos/gl02/GL02-15.webp" alt="Sitting room with swivel armchairs, low tables and an artwork on the chimney wall" width="1920" height="1280"></figure>
@@ -168,6 +162,6 @@
   new ResizeObserver(fit).observe(gi.parentElement);document.fonts&&document.fonts.ready.then(fit);
 }
 </script>
-<script src="../../assets/js/menu.js?v=20261218s"></script>
+<script src="../../assets/js/menu.js?v=20261218t"></script>
 </body>
 </html>
