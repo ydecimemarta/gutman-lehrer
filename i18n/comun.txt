@@ -290,3 +290,21 @@ ES: Belgrano R
 EN: Belgrano R
 ES: Retiro
 EN: Retiro
+
+# ---------- Privacidad y línea de respuesta del contacto (18/12/2026)
+ES: Las socias responden personalmente cada consulta.
+EN: The partners personally answer every enquiry.
+ES: Acepto que el estudio use estos datos para responder la consulta, según la <a href="privacidad/">política de privacidad</a>.
+EN: I agree that the studio may use these details to reply to my enquiry, in line with the <a href="privacy/">privacy policy</a>.
+ES: · <a href="privacidad/">Privacidad</a>
+EN: · <a href="privacy/">Privacy</a>
+ES: Acepto que el estudio use estos datos para responder la consulta, según la <a href="../privacidad/">política de privacidad</a>.
+EN: I agree that the studio may use these details to reply to my enquiry, in line with the <a href="../privacy/">privacy policy</a>.
+ES: · <a href="../privacidad/">Privacidad</a>
+EN: · <a href="../privacy/">Privacy</a>
+ES: Acepto que el estudio use estos datos para responder la consulta, según la <a href="../../privacidad/">política de privacidad</a>.
+EN: I agree that the studio may use these details to reply to my enquiry, in line with the <a href="../../privacy/">privacy policy</a>.
+ES: · <a href="../../privacidad/">Privacidad</a>
+EN: · <a href="../../privacy/">Privacy</a>
+ES: · <a href="./">Privacidad</a>
+EN: · <a href="./">Privacy</a>

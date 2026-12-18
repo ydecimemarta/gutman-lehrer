@@ -368,3 +368,6 @@ html.menu-open .wa-float{opacity:0 !important;pointer-events:none !important}
   .meta{margin-top:80px}
   .chap{margin-top:96px}
 }
+
+/* Línea de respuesta debajo de los botones de contacto (18/12/2026) */
+.ct-note{margin:18px 0 0;font:400 13.5px/1.5 var(--sans);color:var(--mute)}

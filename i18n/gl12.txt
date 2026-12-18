@@ -65,3 +65,7 @@ ES: Biblioteca de madera con jarra amarilla y vajilla verde, junto a la cocina, 
 EN: Wooden bookcase with a yellow jug and green tableware beside the kitchen, facing a table with green chairs and a bowl of lemons
 ES: Mueble del laundry con puertas de vidrio esmerilado con nombres, casilleros con la ropa del colegio y estantes para los botines
 EN: Laundry unit with named frosted-glass doors, lockers holding school uniforms and shelves for football boots
+
+# ---------- Descripción (18/12/2026)
+ES: Una cocina al ritmo de tres deportistas. Reforma integral de cocina · Belgrano. Gutman + Lehrer, arquitectura e interiorismo.
+EN: A kitchen that keeps pace with three athletes. Full kitchen renovation · Belgrano. Gutman + Lehrer, architecture and interior design.

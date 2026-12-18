@@ -1,0 +1,46 @@
+# Página Privacidad (18/12/2026). Inglés británico.
+
+ES: Privacidad · Gutman + Lehrer
+EN: Privacy · Gutman + Lehrer
+ES: Privacidad
+EN: Privacy
+ES: Política de privacidad
+EN: Privacy policy
+ES: Última actualización: diciembre de 2026
+EN: Last updated: December 2026
+ES: Responsable
+EN: Data controller
+ES: Los datos que llegan a través de esta web los trata Gutman + Lehrer, estudio de arquitectura e interiorismo de Buenos Aires, Argentina. Para cualquier consulta sobre privacidad, el contacto es <a href="mailto:estudio@gl-arquitectura.com.ar">estudio@gl-arquitectura.com.ar</a>.
+EN: Personal data received through this website is handled by Gutman + Lehrer, an architecture and interior design studio in Buenos Aires, Argentina. For any privacy question, please write to <a href="mailto:estudio@gl-arquitectura.com.ar">estudio@gl-arquitectura.com.ar</a>.
+ES: Qué datos se recogen
+EN: What data is collected
+ES: Solo los que cada persona decide enviar al escribir al estudio por mail, por WhatsApp o desde el formulario de contacto: nombre, email, teléfono, ubicación de la propiedad, tipo de proyecto y el contenido del mensaje. La web no pide datos sensibles.
+EN: Only what each person chooses to send when writing to the studio by email, on WhatsApp or through the contact form: name, email, phone number, location of the property, type of project and the content of the message. The website does not ask for sensitive data.
+ES: Para qué se usan
+EN: How it is used
+ES: Para responder la consulta y, si se inicia un proyecto, para mantener el contacto mientras dure. Los datos no se usan para enviar publicidad y no se venden, alquilan ni ceden a terceros.
+EN: To reply to the enquiry and, if a project begins, to stay in touch for as long as it lasts. The data is not used for advertising and is never sold, rented or passed on to third parties.
+ES: Servicios de terceros
+EN: Third-party services
+ES: La web está alojada en GitHub Pages y usa tipografías de Google Fonts. Al visitarla, esos servicios pueden registrar datos técnicos, como la dirección IP o el tipo de navegador. Las conversaciones por WhatsApp se rigen, además, por la política de privacidad de WhatsApp.
+EN: The website is hosted on GitHub Pages and uses typefaces from Google Fonts. When it is visited, these services may record technical data such as the IP address or the type of browser. Conversations on WhatsApp are also subject to WhatsApp’s privacy policy.
+ES: Cookies
+EN: Cookies
+ES: La web no usa cookies publicitarias ni de seguimiento. Durante la visita, el navegador guarda solo una marca técnica para no repetir la animación de entrada, que se borra al cerrarlo.
+EN: The website uses no advertising or tracking cookies. During a visit, the browser only stores a technical marker so that the opening animation is not repeated; it is deleted when the browser is closed.
+ES: Conservación
+EN: Retention
+ES: Los datos se conservan mientras hagan falta para atender la consulta o el proyecto. Después se eliminan, salvo que una obligación legal exija guardarlos.
+EN: Data is kept for as long as it is needed to handle the enquiry or the project. It is then deleted, unless a legal obligation requires it to be kept.
+ES: Derechos
+EN: Your rights
+ES: Cualquier persona puede pedir el acceso, la rectificación, la actualización o la supresión de sus datos escribiendo a <a href="mailto:estudio@gl-arquitectura.com.ar">estudio@gl-arquitectura.com.ar</a>, según la Ley 25.326 de Protección de Datos Personales. El derecho de acceso se puede ejercer en forma gratuita a intervalos no inferiores a seis meses, salvo que se acredite un interés legítimo.
+EN: Anyone may request access to, correction, updating or deletion of their data by writing to <a href="mailto:estudio@gl-arquitectura.com.ar">estudio@gl-arquitectura.com.ar</a>, under Argentina’s Personal Data Protection Law 25,326. The right of access may be exercised free of charge at intervals of no less than six months, unless a legitimate interest is shown.
+ES: La Agencia de Acceso a la Información Pública, órgano de control de la Ley 25.326, atiende las denuncias y los reclamos por incumplimiento de las normas sobre protección de datos personales.
+EN: The Agencia de Acceso a la Información Pública, the supervisory authority under Law 25,326, handles complaints regarding breaches of personal data protection rules.
+ES: Cambios
+EN: Changes
+ES: Si esta política cambia, la nueva versión se publica en esta página, con su fecha.
+EN: If this policy changes, the new version will be published on this page with its date.
+ES: Cómo trata Gutman + Lehrer los datos que llegan a través de su web.
+EN: How Gutman + Lehrer handles the personal data it receives through its website.

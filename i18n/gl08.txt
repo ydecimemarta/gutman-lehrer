@@ -77,3 +77,7 @@ ES: Dormitorio blanco con espejo dorado, biblioteca empotrada y escritorio de ma
 EN: White bedroom with a gilt mirror, built-in bookcase and a wooden desk beneath wall units
 ES: Escritorio de madera con silla de alambre blanca, bajo muebles altos abiertos con plantas, libros y cerámicas
 EN: Wooden desk with a white wire chair, beneath open wall units with plants, books and ceramics
+
+# ---------- Descripción (18/12/2026)
+ES: Un departamento hecho de luz. Remodelación integral y arquitectura interior · Retiro. Gutman + Lehrer, arquitectura e interiorismo.
+EN: An apartment made of light. Full remodel and interior architecture · Retiro. Gutman + Lehrer, architecture and interior design.

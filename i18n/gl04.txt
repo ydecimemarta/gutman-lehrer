@@ -75,3 +75,7 @@ ES: Ducha con mampara de vidrio, revestimiento negro veteado, banco interior y l
 EN: Shower with a glass screen, veined black cladding, a built-in bench and linear lighting; on the left, the grey stone basin
 ES: Bacha de piedra gris, espejo curvo iluminado, colgantes de madera y vitrina de guardado con frente de vidrio
 EN: Grey stone basin, an illuminated curved mirror, wooden pendants and a glass-fronted storage cabinet
+
+# ---------- Descripción (18/12/2026)
+ES: Una suite con todo en su lugar. Suite funcional contemporánea · Belgrano. Gutman + Lehrer, arquitectura e interiorismo.
+EN: A suite with everything in its place. Functional contemporary suite · Belgrano. Gutman + Lehrer, architecture and interior design.

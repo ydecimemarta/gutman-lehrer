@@ -33,6 +33,9 @@ Qué más hace:
   - Selector ES / EN en el header, el menú mobile y el footer de las dos versiones (también en las páginas en castellano),
     y <link rel="alternate" hreflang> en el <head>.
   - El mensaje inicial de WhatsApp va en inglés en la versión en inglés.
+  - Favicon y etiquetas para compartir (Open Graph) en el <head> de cada página, con su <title>, su
+    <meta name="description"> y la imagen de assets/img/og/ (ver OG_IMG).
+  - sitemap.xml con todas las páginas de PAGINAS.
 """
 import html, json, os, posixpath, re, sys
 from html.parser import HTMLParser
@@ -58,11 +61,17 @@ PAGINAS = {
     'proyectos/gl10-loft-urbano-walmer/index.html': 'en/projects/gl10-urban-loft-walmer/index.html',
     'proyectos/gl11-living-en-casa-villanueva/index.html': 'en/projects/gl11-living-room-at-casa-villanueva/index.html',
     'proyectos/gl12-cocina-en-casa-villanueva/index.html': 'en/projects/gl12-kitchen-at-casa-villanueva/index.html',
+    'privacidad/index.html': 'en/privacy/index.html',
 }
 # Diccionario de cada página (además de comun.txt, que vale para todas)
 DICC = {
     'index.html': 'home', 'proyectos/index.html': 'proyectos', 'servicios/index.html': 'servicios', 'estudio/index.html': 'estudio',
+    'privacidad/index.html': 'privacidad',
 }
+# Imagen para compartir (vista previa en WhatsApp, redes, etc.): assets/img/og/<nombre>.jpg, 1200 × 630.
+# Las fichas usan la de su código (gl01…gl12); el resto, la indicada acá.
+OG_IMG = {'index.html': 'gl06', 'proyectos/index.html': 'gl01', 'servicios/index.html': 'gl09',
+          'estudio/index.html': 'gl02', 'privacidad/index.html': 'gl06'}
 for _p in PAGINAS:
     m = re.match(r'proyectos/(gl\d\d)-', _p)
     if m: DICC[_p] = m.group(1)
@@ -320,6 +329,34 @@ def alternates(es_page):
             '<!-- /i18n:alt -->')
 
 
+def url_pagina(p):
+    return DOMINIO + posixpath.dirname(p) + ('/' if posixpath.dirname(p) else '')
+
+
+def meta_social(src, es_page, actual):
+    """Favicon y etiquetas Open Graph / Twitter, armadas con el <title> y la <meta name="description"> de la página."""
+    aqui = es_page if actual == 'es' else PAGINAS[es_page]
+    d = posixpath.dirname(aqui)
+    up = '../' * (len(d.split('/')) if d else 0)
+    m = re.search(r'<title>(.*?)</title>', src, re.S)
+    titulo = m.group(1).strip() if m else 'Gutman + Lehrer'
+    m = re.search(r'<meta name="description" content="([^"]*)"', src)
+    desc = m.group(1) if m else ''
+    g = re.match(r'proyectos/(gl\d\d)-', es_page)
+    img = DOMINIO + 'assets/img/og/' + (g.group(1) if g else OG_IMG.get(es_page, 'gl06')) + '.jpg'
+    loc, alt = ('es_AR', 'en_GB') if actual == 'es' else ('en_GB', 'es_AR')
+    return ('<!-- i18n:meta -->'
+            f'<link rel="icon" href="{up}favicon.ico" sizes="any"><link rel="icon" href="{up}favicon.svg" type="image/svg+xml">'
+            f'<link rel="apple-touch-icon" href="{up}apple-touch-icon.png">'
+            '<meta property="og:type" content="website"><meta property="og:site_name" content="Gutman + Lehrer">'
+            f'<meta property="og:title" content="{titulo}"><meta property="og:description" content="{desc}">'
+            f'<meta property="og:url" content="{url_pagina(aqui)}"><meta property="og:image" content="{img}">'
+            '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+            f'<meta property="og:locale" content="{loc}"><meta property="og:locale:alternate" content="{alt}">'
+            '<meta name="twitter:card" content="summary_large_image">'
+            '<!-- /i18n:meta -->')
+
+
 def poner_selector(src, es_page, actual):
     lab = 'Idioma' if actual == 'es' else 'Language'
     sel = selector(es_page, actual)
@@ -332,8 +369,23 @@ def poner_selector(src, es_page, actual):
                  src, flags=re.S)
     # <head>
     src = re.sub(r'<!-- i18n:alt -->.*?<!-- /i18n:alt -->\n?', '', src, flags=re.S)
-    src = src.replace('</title>\n', '</title>\n' + alternates(es_page) + '\n', 1)
+    src = re.sub(r'<!-- i18n:meta -->.*?<!-- /i18n:meta -->\n?', '', src, flags=re.S)
+    src = src.replace('</title>\n', '</title>\n' + alternates(es_page) + '\n' + meta_social(src, es_page, actual) + '\n', 1)
     return src
+
+
+def sitemap():
+    """sitemap.xml con las páginas en los dos idiomas y sus alternativas (hreflang)."""
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for es_page, en_page in PAGINAS.items():
+        alts = (f'<xhtml:link rel="alternate" hreflang="es" href="{url_pagina(es_page)}"/>'
+                f'<xhtml:link rel="alternate" hreflang="en" href="{url_pagina(en_page)}"/>'
+                f'<xhtml:link rel="alternate" hreflang="x-default" href="{url_pagina(es_page)}"/>')
+        for p in (es_page, en_page):
+            out.append(f'  <url><loc>{url_pagina(p)}</loc>{alts}</url>')
+    out.append('</urlset>')
+    return '\n'.join(out) + '\n'
 
 
 # ---------------------------------------------------------------- Traducción de una página
@@ -478,6 +530,11 @@ def main():
             if not check:
                 os.makedirs(os.path.dirname(en_path), exist_ok=True)
                 open(en_path, 'w', encoding='utf-8').write(out)
+
+    sm_path, sm = os.path.join(ROOT, 'sitemap.xml'), sitemap()
+    if (open(sm_path, encoding='utf-8').read() if os.path.exists(sm_path) else None) != sm:
+        cambios.append('sitemap.xml')
+        if not check: open(sm_path, 'w', encoding='utf-8').write(sm)
 
     fpath = os.path.join(dirs, '_faltan.txt')
     n = sum(len(v) for v in faltan.items.values())

@@ -239,3 +239,7 @@ ES: Quincho con biblioteca de madera, pantalla en la pared, estantería metálic
 EN: Entertaining room with a wooden bookcase, wall-mounted screen, metal shelving and an exercise bike
 ES: Terraza al atardecer con sillones, plantas y el escritorio vidriado iluminado
 EN: Terrace at dusk with armchairs, plants and the glazed study lit up
+
+# ---------- Descripción (18/12/2026)
+ES: Un dúplex abierto a la terraza. Reforma integral · Palermo. Gutman + Lehrer, arquitectura e interiorismo.
+EN: A duplex that opens onto the terrace. Full renovation · Palermo. Gutman + Lehrer, architecture and interior design.
