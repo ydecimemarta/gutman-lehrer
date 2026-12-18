@@ -129,7 +129,7 @@
 
 /* ---------- Proyectos: composición editorial, la foto manda ---------- */
 .pidx{margin-top:clamp(140px,16vw,230px)}
-.pidx > h2{margin:0 0 clamp(40px,5vw,72px);padding:0 var(--pad);font:var(--dw) var(--t2,clamp(30px,3.2vw,48px))/1.1 var(--display);text-transform:uppercase;letter-spacing:.01em;text-align:left;text-wrap:balance}
+.pidx > h2{margin:0 0 clamp(40px,5vw,72px);padding:0 var(--pad) 0 calc(var(--pad) + (100% - 2 * var(--pad) - 11 * var(--gap)) / 12 + var(--gap)); /* mismo margen que «El espacio diseñado…» (columna 2) */font:var(--dw) var(--t2,clamp(30px,3.2vw,48px))/1.1 var(--display);text-transform:uppercase;letter-spacing:.01em;text-align:left;text-wrap:balance}
 .pgrid{row-gap:clamp(70px,9vw,140px)}
 .pj{display:block;text-decoration:none}
 .pj .ph{position:relative;clip-path:inset(12% 0 0 0);transition:clip-path 1.5s cubic-bezier(.77,0,.18,1)}
@@ -204,6 +204,7 @@
 
 /* ---------- Mobile ---------- */
 @media (max-width:860px){
+  .pidx > h2{padding-left:var(--pad)}
   .flt.c{display:none}
   .esc{height:auto;margin-top:120px}
   .esc .pin{position:static;height:auto;display:block}
