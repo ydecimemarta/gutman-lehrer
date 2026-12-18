@@ -55,7 +55,7 @@ PAGINAS = {
     'proyectos/gl07-casa-en-altamira/index.html': 'en/projects/gl07-house-in-altamira/index.html',
     'proyectos/gl08-piso-basavilbaso/index.html': 'en/projects/gl08-basavilbaso-apartment/index.html',
     'proyectos/gl09-piso-en-bajo-belgrano-2016/index.html': 'en/projects/gl09-apartment-in-bajo-belgrano-2016/index.html',
-    'proyectos/gl10-loft-urbano-casa-foa/index.html': 'en/projects/gl10-urban-loft-casa-foa/index.html',
+    'proyectos/gl10-loft-urbano-walmer/index.html': 'en/projects/gl10-urban-loft-walmer/index.html',
     'proyectos/gl11-living-en-casa-villanueva/index.html': 'en/projects/gl11-living-room-at-casa-villanueva/index.html',
     'proyectos/gl12-cocina-en-casa-villanueva/index.html': 'en/projects/gl12-kitchen-at-casa-villanueva/index.html',
 }
