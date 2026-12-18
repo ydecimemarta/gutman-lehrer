@@ -44,8 +44,8 @@ ES: · <a href="#">Privacidad</a>
 EN: · <a href="#">Privacy</a>
 
 # ---------- Contacto
-ES: Todo empieza con una conversación
-EN: It all begins with a conversation
+ES: El primer paso es una conversación
+EN: The first step is a conversation
 ES: Reformas integrales, interiorismo en obra nueva y proyectos llave en mano.
 EN: Full renovations, interiors for new builds and turnkey projects.
 ES: Escribir por WhatsApp
