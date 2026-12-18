@@ -49,14 +49,29 @@
 .hx .sl.on img{transform:scale(1)}
 .hx .veil{position:absolute;inset:0;z-index:2;background:radial-gradient(ellipse 62% 48% at 50% 50%,rgba(0,0,0,.30),rgba(0,0,0,0) 72%),linear-gradient(180deg,rgba(0,0,0,.48) 0%,rgba(0,0,0,.2) 24%,rgba(0,0,0,.22) 66%,rgba(0,0,0,.55) 100%);opacity:calc(1 + var(--dim,0)*.6)}
 .hx .in{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 var(--pad)}
-.hx .now{position:absolute;z-index:3;left:var(--pad);bottom:28px;display:flex;align-items:center;gap:16px;color:var(--bg);text-decoration:none}
-.hx .now .bar{position:relative;display:block;width:44px;height:1px;background:rgba(244,242,238,.35);overflow:hidden;transition:width .6s cubic-bezier(.77,0,.18,1)}
-.hx .now .bar b{position:absolute;inset:0;background:var(--bg);transform-origin:left;transform:scaleX(0)}
-.hx .now .bar b.run{animation:prog var(--dur,6.5s) linear forwards}
 @keyframes prog{to{transform:scaleX(1)}}
-.hx .now span{font:500 12.5px/1.2 var(--sans);letter-spacing:.15em;text-transform:uppercase;transition:opacity .6s ease,transform .6s ease}
-.hx .now span.out{opacity:0;transform:translateY(6px)}
-.hx .now:hover .bar{width:64px}
+/* Controles de la portada (17–18/12/2026): segmentos tipo «historias», contador, título del proyecto y pausa */
+.hctl{position:absolute;z-index:4;left:var(--pad);bottom:30px;width:min(480px,calc(100% - 2 * var(--pad)));color:var(--bg)}
+.hctl .segs{display:flex;gap:6px}
+.hctl .seg{flex:1;height:22px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center;color:inherit}
+.hctl .seg i{position:relative;display:block;width:100%;height:2px;background:rgba(244,242,238,.32);overflow:hidden;transition:background .3s ease}
+.hctl .seg:hover i,.hctl .seg:focus-visible i{background:rgba(244,242,238,.6)}
+.hctl .seg b{position:absolute;inset:0;background:var(--bg);transform-origin:left;transform:scaleX(0)}
+.hctl .seg.done b{transform:scaleX(1)}
+.hctl .seg.cur b{animation:prog var(--dur,6.5s) linear forwards}
+.hctl.wait .seg.cur b{animation:none}
+.hctl.paused .seg.cur b,.hctl.hover .seg.cur b{animation-play-state:paused}
+.hctl.held .seg.cur b{animation:none;transform:scaleX(1)}
+.hctl .hrow{display:flex;align-items:center;gap:16px;margin-top:6px}
+.hctl .cnt{flex:none;font:500 11.5px/1 var(--sans);letter-spacing:.14em;font-variant-numeric:tabular-nums;opacity:.85}
+.hctl .tt{flex:1;min-width:0;font:500 12.5px/1.35 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:inherit;text-decoration:none;transition:opacity .6s ease,transform .6s ease}
+.hctl .tt:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.hctl .tt.out{opacity:0;transform:translateY(6px)}
+.hctl .pp{flex:none;width:40px;height:40px;margin:-10px -12px -10px 0;padding:0;border:0;background:none;color:inherit;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.hctl .pp:hover{opacity:1}
+.hctl .pp svg{width:11px;height:11px;fill:currentColor}
+.hctl .pp .play,.hctl.stopped .pp .pause{display:none}
+.hctl.stopped .pp .play{display:block}
 .hx h1{margin:0;font:var(--dw) clamp(44px,7.2vw,124px)/.98 var(--display);text-transform:uppercase;letter-spacing:.015em}
 
 /* ---------- Manifiesto ---------- */
@@ -199,8 +214,10 @@
   .hx h1{font-size:clamp(28px,8.6vw,44px);line-height:1.04;letter-spacing:.01em}
   .hx .in{padding:0 20px}
   html[lang=en] .hx h1{font-size:clamp(24px,7.3vw,44px)} /* el lema en inglés es más largo: así cada línea entra entera */
-  .hx .now{right:var(--pad);bottom:calc(24px + env(safe-area-inset-bottom))}
-  .hx .now span{font-size:11.5px;letter-spacing:.13em}
+  .hctl{width:auto;right:var(--pad);bottom:calc(22px + env(safe-area-inset-bottom))}
+  .hctl .seg{height:30px}
+  .hctl .hrow{margin-top:2px}
+  .hctl .tt{font-size:11.5px;letter-spacing:.13em}
   .flt{transform:none !important}
   .mani{padding-top:40px}
   .flt.a{top:24px}
@@ -249,7 +266,10 @@
   <div class="in">
     <h1 id="lema"></h1>
   </div>
-  <a class="now fade-in" id="now" href="#" style="transition-delay:1.6s"><i class="bar"><b id="bar"></b></i><span id="nowt"></span></a>
+  <div class="hctl fade-in wait" id="now" style="transition-delay:1.6s">
+    <div class="segs" id="segs"></div>
+    <div class="hrow"><span class="cnt" id="cnt" aria-hidden="true"></span><a class="tt" id="nowt" href="#"></a><button class="pp" id="pp" type="button"><svg class="pause" viewBox="0 0 11 11" aria-hidden="true"><rect x="1" y="0" width="3" height="11"/><rect x="7" y="0" width="3" height="11"/></svg><svg class="play" viewBox="0 0 11 11" aria-hidden="true"><path d="M1.5 0 11 5.5 1.5 11z"/></svg></button></div>
+  </div>
 </section>
 
 <section class="mani" id="mani" aria-label="El estudio">
@@ -387,7 +407,7 @@
     ['Llave en mano','La vivienda entregada completa y lista para habitar.','llave-en-mano','GL03-01','35% 50%']
   ];
   // Textos sueltos del script (la versión en inglés los traduce con tools/i18n.py)
-  const T={ver:'Ver proyecto',conocer:'Conocer'}, SV='servicios/';
+  const T={ver:'Ver proyecto',conocer:'Conocer',foto:'Foto',pausa:'Pausar la portada',seguir:'Reanudar la portada'}, SV='servicios/';
   const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 
   // --- Render ---
@@ -419,13 +439,35 @@
     setTimeout(()=>curtain.classList.add('up'),1700);setTimeout(startHero,2050);setTimeout(()=>curtain.remove(),3100)}
 
   // --- Portada: fotos que se funden y proyecto que rota ---
-  const sls=[...slides.children],now=document.getElementById('now'),nowt=document.getElementById('nowt'),bar=document.getElementById('bar');
-  const DUR=6500;let si=0;
-  const label=i=>{const [,n,t,sl]=SLIDES[i];now.href=`${P}${sl}/`;now.setAttribute('aria-label',`${T.ver}: ${t} (${n})`);nowt.textContent=t};
-  const kick=()=>{bar.classList.remove('run');void bar.offsetWidth;bar.style.setProperty('--dur',DUR+'ms');bar.classList.add('run')};
-  const show=i=>{sls[si].classList.remove('on');si=i;sls[si].classList.add('on');nowt.classList.add('out');setTimeout(()=>{label(si);nowt.classList.remove('out')},600);kick()};
-  label(0);
-  function runSlides(){if(reduce)return;kick();setInterval(()=>{if(!document.hidden)show((si+1)%sls.length)},DUR)}
+  const sls=[...slides.children],now=document.getElementById('now'),nowt=document.getElementById('nowt'),cnt=document.getElementById('cnt'),pp=document.getElementById('pp'),segW=document.getElementById('segs');
+  const DUR=6500,N=sls.length,pad=n=>String(n).padStart(2,'0');let si=0,stopped=reduce;
+  segW.innerHTML=SLIDES.map(([,,t],i)=>`<button class="seg${i?'':' cur'}" type="button" aria-label="${T.foto} ${i+1} / ${N}: ${t}"><i><b></b></i></button>`).join('');
+  const segs=[...segW.children];
+  const label=i=>{const [,n,t,sl]=SLIDES[i];nowt.href=`${P}${sl}/`;nowt.setAttribute('aria-label',`${T.ver}: ${t} (${n})`);nowt.textContent=t;cnt.textContent=`${pad(i+1)} / ${pad(N)}`};
+  const setPP=()=>{now.classList.toggle('stopped',stopped);now.classList.toggle('held',stopped&&!now.classList.contains('paused'));pp.setAttribute('aria-label',stopped?T.seguir:T.pausa)};
+  const paint=()=>segs.forEach((g,j)=>{g.classList.toggle('done',j<si);g.classList.remove('cur');if(j===si){void g.offsetWidth;g.classList.add('cur')}g.setAttribute('aria-current',j===si?'true':'false')});
+  const show=(i,manual)=>{i=(i+N)%N;if(manual){stopped=true;now.classList.remove('paused')}
+    if(i!==si){sls[si].classList.remove('on');si=i;sls[si].classList.add('on');nowt.classList.add('out');cnt.textContent=`${pad(si+1)} / ${pad(N)}`;setTimeout(()=>{label(si);nowt.classList.remove('out')},600)}
+    paint();setPP()};
+  label(0);paint();setPP();now.style.setProperty('--dur',DUR+'ms');
+  // Cuando se llena el segmento actual, pasa a la foto siguiente (si nadie la frenó)
+  segW.addEventListener('animationend',e=>{if(!stopped&&e.target.closest('.seg')===segs[si])show(si+1)});
+  segs.forEach((g,j)=>g.addEventListener('click',()=>show(j,true)));
+  // Pausa / reanudar
+  pp.addEventListener('click',()=>{if(stopped){stopped=false;if(now.classList.contains('held')){now.classList.remove('held');paint()}now.classList.remove('paused')}else{stopped=true;now.classList.add('paused')}setPP()});
+  // Mouse o teclado sobre los controles: se detiene mientras están ahí
+  now.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches)now.classList.add('hover')});
+  now.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))now.classList.add('hover')});
+  now.addEventListener('mouseleave',()=>now.classList.remove('hover'));
+  now.addEventListener('focusout',e=>{if(!now.contains(e.relatedTarget))now.classList.remove('hover')});
+  // Pantallas táctiles: deslizar o tocar los costados de la foto
+  {let x0=null,y0=0;
+    hero.addEventListener('touchstart',e=>{if(e.target.closest('.hctl,a,button'))return;x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+    hero.addEventListener('touchend',e=>{if(x0===null)return;const t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;
+      if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.2)show(si+(dx<0?1:-1),true);
+      else if(Math.abs(dx)<10&&Math.abs(dy)<10){const w=hero.clientWidth;if(x0>w*.7)show(si+1,true);else if(x0<w*.3)show(si-1,true)}
+      x0=null},{passive:true})}
+  function runSlides(){now.classList.remove('wait')}
 
   // --- Scroll: header, velo, manifiesto, fotos flotantes, escalas, WhatsApp ---
   const hd=document.getElementById('hd'),veil=document.getElementById('veil'),wa=document.getElementById('wa'),contact=document.getElementById('contacto');
