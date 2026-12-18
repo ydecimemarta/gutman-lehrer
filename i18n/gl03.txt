@@ -103,3 +103,7 @@ ES: Aplique negro sobre la cabecera, mesa auxiliar negra y luz rasante junto a l
 EN: Black wall light above the headboard, a black side table and grazing light beside the curtain
 ES: Dormitorio con cama doble, aplique negro, vitrina iluminada y escritorio a lo largo del muro
 EN: Bedroom with a double bed, a black wall light, a lit display case and a desk along the wall
+
+# ---------- Descripción (18/12/2026)
+ES: Dos suites para hijos que crecen. Remodelación y arquitectura interior · Belgrano. Gutman + Lehrer, arquitectura e interiorismo.
+EN: Two suites for growing children. Remodelling and interior architecture · Belgrano. Gutman + Lehrer, architecture and interior design.

@@ -83,3 +83,7 @@ ES: Biblioteca blanca y de madera con vajilla, tostadora y cafetera, junto a la 
 EN: White and wood shelving with tableware, a toaster and a coffee maker, beside the table and a wooden bench
 ES: Colgante negro con interior de madera sobre la mesa, frente a la biblioteca de vajilla
 EN: Black pendant lined with wood above the table, facing the tableware shelves
+
+# ---------- Descripción (18/12/2026)
+ES: Una cocina para una familia de seis. Remodelación integral de cocina · Barrio Altamira. Gutman + Lehrer, arquitectura e interiorismo.
+EN: A kitchen for a family of six. Full kitchen remodel · Barrio Altamira. Gutman + Lehrer, architecture and interior design.

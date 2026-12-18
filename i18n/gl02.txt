@@ -97,3 +97,7 @@ ES: Baño con revestimiento veteado, bañera con mampara y vanitory de madera
 EN: Bathroom with veined cladding, a bath with a glass screen and a wooden vanity
 ES: Living con ventanales de piso a techo hacia las copas de los árboles
 EN: Living room with floor-to-ceiling windows onto the treetops
+
+# ---------- Descripción (18/12/2026)
+ES: Un departamento cálido y elegante. Proyecto integral de interiores · Bajo Belgrano. Gutman + Lehrer, arquitectura e interiorismo.
+EN: A warm, elegant apartment. Complete interiors project · Bajo Belgrano. Gutman + Lehrer, architecture and interior design.

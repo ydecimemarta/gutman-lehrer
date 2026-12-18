@@ -143,3 +143,7 @@ ES: Comedor con mesa de madera sobre base de vidrio, sillas de policarbonato ám
 EN: Dining area with a wooden table on a glass base, amber polycarbonate chairs and two globe pendants
 ES: Sillón de terciopelo verde con puf junto al hogar, frente a un gran cuadro de Josemiel Platz sobre el panel de madera
 EN: Green velvet armchair and pouf by the fireplace, facing a large painting by Josemiel Platz on the wooden panel
+
+# ---------- Descripción (18/12/2026)
+ES: Un loft urbano para un millennial. Muestra Espacio Walmer 2018 · Retiro. Gutman + Lehrer, arquitectura e interiorismo.
+EN: An urban loft for a millennial. Espacio Walmer 2018 exhibition · Retiro. Gutman + Lehrer, architecture and interior design.

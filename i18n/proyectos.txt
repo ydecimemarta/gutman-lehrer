@@ -27,3 +27,7 @@ ES: Balcón cerrado con dos sillones grises frente a un ventanal
 EN: Enclosed balcony with two grey armchairs facing a large window
 ES: Living con sillón en L, butacas de madera y luz de tarde entre cortinas
 EN: Living room with an L-shaped sofa, wooden armchairs and afternoon light through the curtains
+
+# ---------- Descripción (18/12/2026)
+ES: Proyectos de Gutman + Lehrer: reformas integrales, interiores y piezas a medida en Buenos Aires.
+EN: Projects by Gutman + Lehrer: full renovations, interiors and bespoke pieces in Buenos Aires.

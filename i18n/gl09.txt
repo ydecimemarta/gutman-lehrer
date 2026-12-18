@@ -99,3 +99,7 @@ ES: Escritorio blanco frente a un ventanal con vista a los árboles del parque, 
 EN: White desk facing a large window overlooking the trees of the park, beside a bespoke bookcase
 ES: Ambiente blanco con cocina integrada y un espejo antiguo de marco dorado entre dos balcones
 EN: White room with an integrated kitchen and an antique gilt-framed mirror between two balconies
+
+# ---------- Descripción (18/12/2026)
+ES: Un departamento que ganó luz y espacio. Reforma completa con ampliación · Bajo Belgrano. Gutman + Lehrer, arquitectura e interiorismo.
+EN: An apartment that gained light and space. Complete renovation and extension · Bajo Belgrano. Gutman + Lehrer, architecture and interior design.

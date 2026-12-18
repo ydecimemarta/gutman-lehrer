@@ -101,3 +101,7 @@ ES: Mesada blanca con grifería de pared, nicho de madera iluminado y ducha detr
 EN: White vanity top with wall-mounted taps, a lit wooden niche and a shower behind a sliding screen
 ES: Baño angosto con botiquín de madera, grifería negra y ducha con mampara plegable
 EN: Narrow bathroom with a wooden mirror cabinet, black taps and a shower with a folding screen
+
+# ---------- Descripción (18/12/2026)
+ES: Una cocina que hace más con menos. Optimización y diseño de cocina · Belgrano R. Gutman + Lehrer, arquitectura e interiorismo.
+EN: A kitchen that does more with less. Kitchen optimisation and design · Belgrano R. Gutman + Lehrer, architecture and interior design.

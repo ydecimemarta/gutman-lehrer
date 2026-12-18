@@ -27,3 +27,7 @@ ES: La mano de un ebanista sobre una tabla de madera oscura, en el taller
 EN: A cabinetmaker's hand on a board of dark wood, in the workshop
 ES: Un colaborador ajusta una lámpara colgante
 EN: A collaborator adjusting a pendant lamp
+
+# ---------- Descripción (18/12/2026)
+ES: Giselle Gutman y Mariana Lehrer dirigen el estudio desde 1996. Espacios a la medida de quienes los viven.
+EN: Giselle Gutman and Mariana Lehrer have led the studio since 1996. Spaces shaped around the people who live in them.

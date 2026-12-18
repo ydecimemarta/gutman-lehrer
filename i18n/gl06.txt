@@ -123,3 +123,7 @@ ES: Escritorio antiguo de madera con lámpara de metal, libros y silla tapizada
 EN: Antique wooden desk with a metal lamp, books and an upholstered chair
 ES: Dormitorio luminoso con ventanal, sillón azul translúcido, cama y alfombra a rayas
 EN: Bright bedroom with a large window, a translucent blue chair, a bed and a striped rug
+
+# ---------- Descripción (18/12/2026)
+ES: Un dúplex con vista al bosque. Equipamiento y diseño interior · Belgrano. Gutman + Lehrer, arquitectura e interiorismo.
+EN: A duplex overlooking the trees. Furnishing and interior design · Belgrano. Gutman + Lehrer, architecture and interior design.

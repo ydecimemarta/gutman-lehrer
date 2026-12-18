@@ -74,3 +74,7 @@ ES: Biblioteca gris iluminada con televisor, objetos y muebles bajos de madera o
 EN: Lit grey bookcase with a television, objects and low dark wood cabinets, facing the pouf with a lime green tray
 ES: Mesitas encastrables con base cromada y tapa verde lima, con una taza roja, junto al pouf
 EN: Nesting side tables with chrome bases and lime green tops, with a red cup, beside the pouf
+
+# ---------- Descripción (18/12/2026)
+ES: Un living para recibir a muchos. Rediseño de living y family room · Belgrano. Gutman + Lehrer, arquitectura e interiorismo.
+EN: A living room for entertaining. Redesign of the living and family rooms · Belgrano. Gutman + Lehrer, architecture and interior design.

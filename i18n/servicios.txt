@@ -163,3 +163,11 @@ ES: Obra nueva.
 EN: New builds.
 ES: Todo proyecto comienza con una conversación
 EN: Every project begins with a conversation
+
+# ---------- Descripción y textos nuevos (18/12/2026)
+ES: Reforma integral, interiorismo en obra nueva y llave en mano: el estudio proyecta, construye y equipa cada espacio hasta dejarlo listo para habitar.
+EN: Full renovation, interiors for new builds and turnkey: the studio designs, builds and furnishes each space until it is ready to live in.
+ES: Ver proyecto: Piso en Bajo Belgrano
+EN: View project: Apartment in Bajo Belgrano
+ES: Estar con dos sillones grises bajo la luz rayada de las cortinas, abierto a un balcón cerrado con vista a los árboles
+EN: Sitting area with two grey armchairs in the striped light of the blinds, opening onto an enclosed balcony overlooking the trees

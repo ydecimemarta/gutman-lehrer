@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /exploraciones/
+
+Sitemap: https://gutmanlehrer.com/sitemap.xml
