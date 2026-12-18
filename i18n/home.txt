@@ -25,8 +25,8 @@ EN: Every project begins with a conversation
 # ---------- Manifiesto
 ES: El estudio
 EN: The studio
-ES: Treinta años transformando espacios para vivir mejor. Cuando un espacio cambia, cambia también la vida que transcurre en él.
-EN: Thirty years transforming spaces for better living. When a space changes, so does the life that unfolds within it.
+ES: Treinta años transformando espacios para vivir mejor.
+EN: Thirty years transforming spaces for better living.
 
 # ---------- Una casa, en todas sus escalas
 ES: Una casa, en todas sus escalas

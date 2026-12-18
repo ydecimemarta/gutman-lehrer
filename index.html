@@ -94,21 +94,19 @@
 .esc{position:relative;height:430vh;margin-top:clamp(140px,16vw,240px)}
 .esc .pin{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding:0 var(--pad);align-items:center}
 .esc .side{grid-column:2 / span 4}
-.esc .bj{margin:0 0 clamp(30px,4.5vh,52px);font-size:17px;line-height:1.55;color:var(--soft);max-width:24em}
-.esc h2{margin:0 0 18px;font:var(--dw) clamp(30px,3.2vw,48px)/1.06 var(--display);text-transform:uppercase;letter-spacing:.02em;text-wrap:balance}
+.esc h2{margin:0 0 clamp(30px,4.5vh,52px);font:var(--dw) clamp(30px,3.2vw,48px)/1.06 var(--display);text-transform:uppercase;letter-spacing:.02em;text-wrap:balance}
 .esc ol{list-style:none;margin:0;padding:0}
-.esc li{padding:16px 0;border-top:1px solid var(--line);opacity:.3;transition:opacity .3s}
+.esc li{display:grid;grid-template-columns:4.2em minmax(0,1fr);align-items:baseline;column-gap:18px;padding:18px 0;border-top:1px solid var(--line);opacity:.28;transition:opacity .3s}
+.esc li:last-child{border-bottom:1px solid var(--line)}
+.esc .ra{font:400 14px/1 var(--sans);letter-spacing:.06em;font-variant-numeric:tabular-nums;color:var(--mute)}
 .esc li.on{opacity:1}
-.esc li .lbl{color:var(--mute)}
-.esc li h3{margin:8px 0 4px;font:600 clamp(28px,2.5vw,38px)/1.05 var(--serif);letter-spacing:0}
-.esc li p{margin:0;font-size:15.5px;line-height:1.5;color:var(--soft);max-height:0;overflow:hidden;transition:max-height .4s ease}
-.esc li.on p{max-height:4.6em}
+.esc li h3{margin:0;font:600 clamp(28px,2.5vw,38px)/1.05 var(--serif);letter-spacing:0}
 .esc .frame{grid-column:7 / span 6;position:relative;height:min(84vh,900px);overflow:hidden;background:#e6e2db}
 .esc .frame img{position:absolute;inset:0;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);transform:scale(1.08);transition:clip-path .7s cubic-bezier(.65,0,.25,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
 .esc .frame img.on,.esc .frame img.past{clip-path:inset(0 0 0 0);transform:scale(1)}
 .esc .frame img.on{z-index:2}
-.esc .frame figcaption{position:absolute;z-index:3;left:18px;bottom:16px;font:500 11.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--bg)}
-.esc .mimg{display:none}
+.esc .frame figcaption{position:absolute;z-index:3;left:18px;bottom:16px;font:400 13px/1 var(--sans);letter-spacing:.08em;font-variant-numeric:tabular-nums;color:var(--bg)}
+.esc .mimg,.esc .dots{display:none}
 
 /* ---------- Proyectos: composición editorial, la foto manda ---------- */
 .pidx{margin-top:clamp(140px,16vw,230px)}
@@ -143,12 +141,15 @@
 .sv .k{display:block;font:500 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:.8}
 .sv h3{margin:14px 0 0;font:var(--dw) clamp(26px,2.4vw,38px)/1.05 var(--display);text-transform:uppercase;letter-spacing:.03em;text-wrap:balance}
 .sv p{margin:0;max-width:26em;font:400 16px/1.5 var(--sans);max-height:0;opacity:0;overflow:hidden;transition:max-height .45s cubic-bezier(.22,1,.36,1),opacity .35s,margin .45s}
-.sv .lk{margin-top:6px;opacity:0;transition:opacity .35s}
+.sv .go{position:absolute;right:0;bottom:2px;width:46px;height:46px;border:1px solid rgba(244,242,238,.55);border-radius:50%;display:grid;place-items:center;color:var(--bg);transition:background .35s,color .35s,border-color .35s}
+.sv .go svg{width:20px;height:12px;fill:none;stroke:currentColor;stroke-width:1.3;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.sv .tx{padding-right:62px}
 .cards:hover .sv{flex-grow:.8}
 .cards .sv:hover,.cards .sv:focus-visible{flex-grow:1.7}
 .sv:hover img,.sv:focus-visible img{transform:scale(1)}
 .sv:hover p,.sv:focus-visible p{max-height:6em;opacity:1;margin-top:14px}
-.sv:hover .lk,.sv:focus-visible .lk{opacity:1}
+.sv:hover .go,.sv:focus-visible .go{background:var(--bg);border-color:var(--bg);color:var(--ink)}
+.sv:hover .go svg,.sv:focus-visible .go svg{transform:translateX(3px)}
 
 /* ---------- Las socias ---------- */
 .soc{margin-top:clamp(150px,17vw,250px);align-items:center}
@@ -190,14 +191,29 @@
   .esc{height:auto;margin-top:120px}
   .esc .pin{position:static;height:auto;display:block}
   .esc .frame{display:none}
-  .esc li{opacity:1}
-  .esc li p{max-height:none}
-  .esc .mimg{display:block;margin-top:16px;aspect-ratio:4/5;overflow:hidden}
+  /* Escalas en mobile: tarjetas que se deslizan de costado, para no mezclarse con las fotos de Proyectos */
+  .esc .side{grid-column:auto}
+  .esc ol{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--pad) * -1);padding:0 var(--pad) 6px;scroll-padding:0 var(--pad);scrollbar-width:none}
+  .esc ol::-webkit-scrollbar{display:none}
+  .esc li{flex:0 0 min(74vw,340px);display:block;opacity:1;padding:0 0 18px;border:0;background:#EAE6DF;scroll-snap-align:start}
+  .esc li:last-child{border:0}
+  .esc .mimg{display:block;aspect-ratio:1/1;overflow:hidden;margin-bottom:16px}
   .esc .mimg img{height:100%;object-fit:cover}
-  .svs .cards{flex-direction:column;height:auto;min-height:0}
-  .sv{flex:none;aspect-ratio:4/5}
-  .sv p{max-height:none;opacity:1;margin-top:12px}
-  .sv .lk{opacity:1}
+  .esc .ra{display:block;padding:0 16px;margin-bottom:8px}
+  .esc li h3{padding:0 16px;font-size:24px}
+  .esc .dots{display:flex;gap:6px;margin-top:16px}
+  .esc .dots i{width:18px;height:2px;background:var(--line);transition:background .3s}
+  .esc .dots i.on{background:var(--ink)}
+  /* Servicios en mobile: lista con miniatura, sin fotos grandes */
+  .svs .cards{flex-direction:column;gap:0;height:auto;min-height:0;border-top:1px solid var(--line)}
+  .sv{flex:none;display:grid;grid-template-columns:92px minmax(0,1fr) 40px;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);color:var(--ink);overflow:visible}
+  .sv::before{display:none}
+  .sv img{position:static;width:92px;height:92px;transform:none}
+  .sv .tx{position:static;display:contents}
+  .sv h3{margin:0 0 6px;font-size:21px}
+  .sv p{max-height:none;opacity:1;margin:0;font-size:14.5px;line-height:1.45;color:var(--soft)}
+  .sv .txt{min-width:0}
+  .sv .go{position:static;border-color:var(--line);color:var(--ink)}
   .cards:hover .sv,.cards .sv:hover{flex-grow:0}
   .soc .txt,.soc .sfoto{grid-column:1 / -1}
   .ct{display:block}
@@ -233,8 +249,6 @@
   .pgrid{row-gap:64px}
   .pidx,.svs,.soc,.ct{margin-top:110px}
   .esc{margin-top:90px}
-  .esc .mimg{aspect-ratio:4/3}
-  .sv{aspect-ratio:4/5;max-height:76svh}
   .ct .pic{aspect-ratio:4/3}
   .dirs{padding-top:72px;padding-bottom:72px}
 }
@@ -281,15 +295,15 @@
   <figure class="flt b" data-s="-.12"><img src="assets/img/proyectos/gl09/GL09-11.webp" alt="" loading="lazy"></figure>
   <figure class="flt c" data-s=".26"><img src="assets/img/proyectos/gl03/GL03-12.webp" alt="" loading="lazy"></figure>
   <span class="lbl rv">Buenos Aires, desde 1996</span>
-  <p class="mt" id="mt">Treinta años transformando espacios para vivir mejor. Cuando un espacio cambia, cambia también la vida que transcurre en él.</p>
+  <p class="mt" id="mt">Treinta años transformando espacios para vivir mejor.</p>
 </section>
 
 <section class="esc" id="esc" aria-labelledby="esc-t">
   <div class="pin">
     <div class="side">
       <h2 id="esc-t" class="rv">Un espacio, en todas sus escalas</h2>
-      <p class="bj rv">El estudio resuelve cada una con el mismo cuidado, de la obra a la última pieza.</p>
       <ol id="escl"></ol>
+      <div class="dots" id="edots" aria-hidden="true"></div>
     </div>
     <figure class="frame" id="frame" aria-hidden="true"></figure>
   </div>
@@ -377,7 +391,7 @@
 
   // Tonos de la home: cambian solo el lema, el manifiesto, el título del contacto y la frase del footer
   const TONOS={
-    sereno:{lema:['De la primera idea','a la última pieza','de mobiliario'],man:'Treinta años transformando espacios para vivir mejor. Cuando un espacio cambia, cambia también la vida que transcurre en él.',ct:'Todo empieza con una conversación',ft:'De la primera idea a la última pieza de mobiliario'},
+    sereno:{lema:['De la primera idea','a la última pieza','de mobiliario'],man:'Treinta años transformando espacios para vivir mejor.',ct:'Todo empieza con una conversación',ft:'De la primera idea a la última pieza de mobiliario'},
     directo:{lema:['Arquitectura','e interiorismo,','de principio a fin'],man:'Reformas integrales, interiorismo y proyectos llave en mano, dirigidos personalmente por sus dos socias.',ct:'Cada proyecto empieza con una conversación',ft:'Arquitectura e interiorismo, de principio a fin'}
   };
   // Texto inicial definitivo (correcciones de las socias, dic. 2026): versión «Tono directo», solo en la portada
@@ -390,12 +404,12 @@
     ['GL09-01','Piso en Bajo Belgrano','Un departamento que ganó luz y espacio','gl09-piso-en-bajo-belgrano-2016'],
     ['GL12-02','Cocina en Casa Villanueva','Una cocina al ritmo de tres deportistas','gl12-cocina-en-casa-villanueva']
   ];
-  // Escalas: [foto, escala, título, línea, posición de la foto]
+  // Escalas: [foto, servicio, escala de dibujo, posición de la foto]. De la escala de la casa (1:100) al objeto (1:1)
   const ESC=[
-    ['GL01-38','Arquitectura','La casa','La distribución, la luz y la obra, resueltas como un todo.','50% 50%'],
-    ['GL06-14','Interiorismo','El ambiente','Materiales, iluminación y terminaciones pensados para cada forma de vivir.','50% 50%'],
-    ['GL02-05','Piezas a medida','El mueble','Cuando un espacio lo pide, el estudio diseña muebles y equipamiento propios.','50% 50%'],
-    ['GL06-16','Llave en mano','La casa habitada','La vivienda entregada completa: hasta la vajilla, la ropa blanca y las flores.','62% 50%']
+    ['GL01-38','Arquitectura','1:100','50% 50%'],
+    ['GL06-14','Interiorismo','1:50','50% 50%'],
+    ['GL02-05','Piezas a medida','1:10','50% 50%'],
+    ['GL06-16','Llave en mano','1:1','62% 50%']
   ];
   // Proyectos: [foto, título, barrio, ficha, módulo (w ancha / v vertical), columnas, margen superior]
   const PROJ=[
@@ -412,7 +426,7 @@
     ['Llave en mano','La vivienda entregada completa y lista para habitar.','llave-en-mano','GL03-01','35% 50%']
   ];
   // Textos sueltos del script (la versión en inglés los traduce con tools/i18n.py)
-  const T={ver:'Ver proyecto',conocer:'Conocer',foto:'Foto',pausa:'Pausar la portada',seguir:'Reanudar la portada'}, SV='servicios/';
+  const T={ver:'Ver proyecto',foto:'Foto',pausa:'Pausar la portada',seguir:'Reanudar la portada'}, SV='servicios/';
   const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 
   // --- Render ---
@@ -421,11 +435,15 @@
   const lema=document.getElementById('lema');
   const setLema=()=>{const L=LEMA;lema.setAttribute('aria-label',L.join(' '));lema.innerHTML=L.map((l,i)=>`<span class="ln" aria-hidden="true"><span style="transition-delay:${(.15+i*.16).toFixed(2)}s">${esc(l)}</span></span>`).join('')};
   setLema();
-  document.getElementById('escl').innerHTML=ESC.map(([f,s,t,l,op],i)=>`<li class="${i?'':'on'}"><span class="lbl">${esc(t)}</span><h3>${esc(s)}</h3><p>${esc(l)}</p><div class="mimg"><img src="${im(f)}" alt="" loading="lazy" style="object-position:${op}"></div></li>`).join('');
+  document.getElementById('escl').innerHTML=ESC.map(([f,s,r,op],i)=>`<li class="${i?'':'on'}"><div class="mimg"><img src="${im(f)}" alt="" loading="lazy" style="object-position:${op}"></div><span class="ra">${esc(r)}</span><h3>${esc(s)}</h3></li>`).join('');
+  // Mobile: marcas de las tarjetas de escalas
+  const escl=document.getElementById('escl'),edots=document.getElementById('edots');
+  edots.innerHTML=ESC.map((x,i)=>`<i class="${i?'':'on'}"></i>`).join('');
+  escl.addEventListener('scroll',()=>{const c=escl.children[0];if(!c)return;const i=Math.round(escl.scrollLeft/(c.offsetWidth+12));[...edots.children].forEach((d,j)=>d.classList.toggle('on',j===Math.min(i,ESC.length-1)))},{passive:true});
   const frame=document.getElementById('frame');
-  frame.innerHTML=ESC.map(([f,s,t,l,op],i)=>`<img src="${im(f)}" alt="" loading="lazy" class="${i?'':'on'}" style="object-position:${op}">`).join('')+'<figcaption id="fcap"></figcaption>';
+  frame.innerHTML=ESC.map(([f,s,r,op],i)=>`<img src="${im(f)}" alt="" loading="lazy" class="${i?'':'on'}" style="object-position:${op}">`).join('')+'<figcaption id="fcap"></figcaption>';
   document.getElementById('pgrid').innerHTML=PROJ.map(([f,n,b,sl,k,c,mt])=>`<a class="pj ${k} rv" href="${P}${sl}/" style="grid-column:${c};margin-top:${mt}"><div class="ph"><img src="${im(f)}" alt="${esc(n)}" loading="lazy"></div><div class="cp"><span class="nm">${esc(n)}</span><span class="bo"><span class="roll"><b>${esc(b)}</b><b aria-hidden="true">${esc(T.ver)}</b></span></span></div></a>`).join('');
-  document.getElementById('cards').innerHTML=SERV.map(([t,p,a,f,op])=>`<a class="sv rv" href="${SV}#${a}"><img src="${im(f)}" alt="" loading="lazy" style="object-position:${op}"><span class="tx"><h3>${esc(t)}</h3><p>${esc(p)}</p><span class="lk">${esc(T.conocer)}</span></span></a>`).join('');
+  document.getElementById('cards').innerHTML=SERV.map(([t,p,a,f,op])=>`<a class="sv rv" href="${SV}#${a}"><img src="${im(f)}" alt="" loading="lazy" style="object-position:${op}"><span class="tx"><span class="txt"><h3>${esc(t)}</h3><p>${esc(p)}</p></span><span class="go" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5"/></svg></span></span></a>`).join('');
   const mt=document.getElementById('mt');let words=[];
   const setTono=k=>{const T=TONOS[k];
     mt.innerHTML=T.man.split(' ').map(w=>`<span>${esc(w)}</span>`).join(' ');words=[...mt.children];
