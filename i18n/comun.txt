@@ -314,3 +314,7 @@ ES: Ver todos
 EN: View all
 ES: Ver más
 EN: See more
+
+# Encabezado de la página Proyectos (18/12/2026)
+ES: Casas y departamentos transformados de principio a fin
+EN: Houses and apartments transformed from start to finish

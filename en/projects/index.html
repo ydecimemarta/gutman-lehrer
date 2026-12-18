@@ -12,12 +12,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/ficha.css?v=20261218s">
+<link rel="stylesheet" href="../../assets/css/ficha.css?v=20261218t">
 <style>
 .hd{background:var(--bg);color:var(--ink)}
 .hd nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
-.ptop{padding:calc(110px + 3vw) var(--pad) clamp(40px,4.5vw,72px);text-align:center}
-.ptop h1{margin:0;font:var(--dw) var(--t3,clamp(24px,2.4vw,34px))/1.1 var(--display);text-transform:uppercase;letter-spacing:.14em}
 .pg{display:grid;row-gap:clamp(48px,5.5vw,88px);padding:0 var(--pad)}
 .prow{display:flex;gap:var(--gap);align-items:flex-start}
 .pc{display:block;text-decoration:none;color:inherit;position:relative;flex-basis:0}
@@ -54,7 +52,10 @@ a.pc:hover h2,a.pc:focus-visible h2{text-decoration-color:currentColor}
   <div class="right"><span class="lang" role="group" aria-label="Language"><a href="../../proyectos/" hreflang="es" lang="es" data-lang="es">ES</a><i aria-hidden="true">/</i><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a></span><a class="u" href="#contacto">Contact</a><button class="burger" aria-label="Open menu">MENU</button></div>
 </header>
 <main>
-<section class="ptop"><h1 class="rv">Projects</h1></section>
+<section class="ptop">
+  <h1 class="rv">Projects</h1>
+  <p class="psub rv">Houses and apartments transformed from start to finish</p>
+</section>
 <section class="pg" aria-label="The studio's projects">
   <div class="prow">
     <a class="pc w4 rv" href="gl01-duplex-in-palermo/"><div class="ph"><img src="../../assets/img/proyectos/gl01/GL01-01.webp" alt="Glazed study opening onto a planted terrace" loading="lazy"></div><div class="cap"><h2>A duplex that opens onto the terrace</h2><p>Full renovation · Palermo</p></div></a>
@@ -155,6 +156,6 @@ a.pc:hover h2,a.pc:focus-visible h2{text-decoration-color:currentColor}
   if(gi){const fit=()=>{gi.style.transform='none';gi.style.transform=`scale(${gi.parentElement.clientWidth/gi.offsetWidth})`};new ResizeObserver(fit).observe(gi.parentElement);document.fonts&&document.fonts.ready.then(fit)}
 }
 </script>
-<script src="../../assets/js/menu.js?v=20261218s"></script>
+<script src="../../assets/js/menu.js?v=20261218t"></script>
 </body>
 </html>
