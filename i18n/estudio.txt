@@ -13,16 +13,16 @@ ES: Las dos socias dirigen cada proyecto, del primer boceto a la entrega
 EN: Both partners lead every project, from the first sketch to handover
 ES: Las acompañan un <strong>equipo propio</strong> y una red estable de especialistas: paisajistas, iluminadores, ingenieros, ebanistas, talleres artesanales y artistas.
 EN: They are supported by <strong>their own team</strong> and a steady network of specialists: landscape designers, lighting designers, engineers, cabinetmakers, craft workshops and artists.
-ES: Marina
-EN: Marina
+ES: Marina Marchesi
+EN: Marina Marchesi
 ES: Equipo de proyecto
 EN: Design team
 ES: Una de las socias dibuja sobre un plano, con muestras de madera, piedra y tela sobre el escritorio
 EN: One of the partners drawing on a plan, with samples of wood, stone and fabric on the desk
 ES: Dormitorio con vista a los árboles; una de las socias está por cruzar la puerta del vestidor
 EN: Bedroom overlooking the trees; one of the partners is about to step through the dressing-room door
-ES: Marina, del equipo de proyecto del estudio, sentada en una silla canasto
-EN: Marina, from the studio's design team, sitting in a wicker basket chair
+ES: Marina Marchesi, del equipo de proyecto del estudio, sentada en una silla canasto
+EN: Marina Marchesi, from the studio's design team, sitting in a wicker basket chair
 ES: La mano de un ebanista sobre una tabla de madera oscura, en el taller
 EN: A cabinetmaker's hand on a board of dark wood, in the workshop
 ES: Un colaborador ajusta una lámpara colgante
@@ -31,3 +31,14 @@ EN: A collaborator adjusting a pendant lamp
 # ---------- Descripción (18/12/2026)
 ES: Giselle Gutman y Mariana Lehrer dirigen el estudio desde 1996. Espacios a la medida de quienes los viven.
 EN: Giselle Gutman and Mariana Lehrer have led the studio since 1996. Spaces shaped around the people who live in them.
+
+ES: Giselle Gutman
+EN: Giselle Gutman
+ES: Mariana Lehrer
+EN: Mariana Lehrer
+ES: Arquitecta (UBA) · Socia fundadora
+EN: Architect (UBA) · Founding partner
+ES: Retrato de Giselle Gutman
+EN: Portrait of Giselle Gutman
+ES: Retrato de Mariana Lehrer
+EN: Portrait of Mariana Lehrer
