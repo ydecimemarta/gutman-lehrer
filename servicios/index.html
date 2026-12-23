@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/ficha.css?v=20261218t">
+<link rel="stylesheet" href="../assets/css/ficha.css?v=20261218u">
 <style>
 /* VOICE: el mismo estudio sobrio de las fichas; acá explica cómo trabaja, sin vender.
    IDEA: el cuaderno de obra: de la conversación a la casa terminada, una etapa por página.
@@ -24,8 +24,8 @@
 .svc{scroll-margin-top:90px}
 .svc .ph{aspect-ratio:4/5}
 .svc .ph img{height:100%;object-fit:cover}
-.svc .txt h3{margin:0 0 10px}
-.svc .txt .bajada{margin:0 0 22px;font:500 19px/1.35 var(--serif);color:var(--ink)}
+.svc .txt h3{margin:0 0 22px;font:var(--dw) var(--t2,clamp(30px,3.2vw,48px))/1.08 var(--display);text-transform:uppercase;letter-spacing:.04em;text-wrap:balance}
+.svc .txt .opt{display:block;margin:0 0 16px}
 .inc{margin:28px 0 0;padding:0;list-style:none;columns:2;column-gap:28px;font-size:15px;line-height:1.5;color:var(--soft)}
 .inc li{break-inside:avoid;padding:6px 0;border-top:1px solid var(--line)}
 .svc a.ph{display:block;cursor:pointer}
@@ -35,6 +35,10 @@
 .cur{position:fixed;left:0;top:0;z-index:60;pointer-events:none;padding:8px 13px 7px;background:rgba(244,242,238,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:var(--ink);font:500 10.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;opacity:0;transition:opacity .25s ease}
 .cur.on{opacity:1}
 @media (hover:none),(pointer:coarse){.cur{display:none}}
+
+/* Etiquetas */
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{padding:7px 11px 6px;border:1px solid var(--line);border-radius:2px;font:500 var(--t6,12px)/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
 
 /* Piezas a medida */
 .piezas{margin-top:clamp(120px,15vw,200px)}
@@ -54,7 +58,8 @@
 .step p strong{font-weight:600;color:var(--ink)}
 .step.on{opacity:1}
 .num{font:var(--dw) var(--t3,clamp(24px,2.4vw,34px))/.9 var(--display);color:var(--mute);letter-spacing:.02em}
-.step h3{margin:14px 0 16px;font:600 var(--t4,clamp(22px,2.4vw,38px))/1.08 var(--serif)}
+.step h3{margin:14px 0 16px;font:var(--dw) var(--t3,clamp(24px,2.4vw,34px))/1.12 var(--display);text-transform:uppercase;letter-spacing:.06em;text-wrap:balance}
+.step .tags{margin:0 0 20px}
 .step p{margin:0;color:var(--soft);max-width:30em}
 .step figure{display:none}
 .junto{margin:clamp(110px,12vw,200px) auto 0;max-width:760px;text-align:center;padding:0 var(--pad)}
@@ -69,16 +74,31 @@
 .mas p + p{margin-top:18px}
 
 @media (max-width:860px){
+  /* Proceso en mobile: línea de tiempo. Número a la izquierda; título, etiquetas, foto y texto a la derecha */
+  .proc{padding:76px 0 104px}
+  .proc-h{margin-bottom:44px}
   .proc .g{display:block}
   .stage{display:none}
-  .step{min-height:0;opacity:1;padding:0 0 64px}
-  .steps{padding-bottom:0}
-  .step figure{display:block;margin:22px 0 0;max-width:440px}
-  .step figure .ph{aspect-ratio:4/5}
+  .steps{padding:0}
+  .step{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:14px;min-height:0;opacity:1;padding:0 0 52px;position:relative}
+  .step::before{content:"";position:absolute;left:14px;top:34px;bottom:10px;width:1px;background:rgba(20,20,20,.2)}
+  .step:last-child{padding-bottom:0}.step:last-child::before{display:none}
+  .step > *{grid-column:2}
+  .num{grid-column:1;grid-row:1;font-size:22px;line-height:1.25;padding-top:1px;text-align:center}
+  .step h3{grid-row:1;margin:0 0 14px;font-size:22px;line-height:1.2}
+  .step .tags{margin:0 0 18px;gap:6px}
+  .step .tags li{padding:6px 9px 5px;font-size:11px;letter-spacing:.1em}
+  .step figure{display:block;order:3;margin:0 0 18px}
+  .step p{order:4;font-size:16px;line-height:1.6}
+  .step figure .ph{aspect-ratio:3/2;background:#ddd7ce}
   .step figure img{height:100%;object-fit:cover}
-  .step figcaption{margin-top:10px;font-size:14px;color:var(--soft)}
+  .step figcaption{display:none}
+  .step figure .ph.doc{background:#E9E4DC}.step figure .ph.doc img{object-fit:contain}
 }
-@media (max-width:700px){.inc{columns:1}.svc .ph{order:-1}
+@media (max-width:700px){.svc .ph{order:-1}
+  /* Servicios en mobile: lo que incluye, como etiquetas en lugar de la lista con líneas */
+  .inc{display:flex;flex-wrap:wrap;gap:6px;columns:auto;margin-top:24px}
+  .inc li{padding:6px 9px 5px;border:1px solid var(--line);border-radius:2px;font:500 11px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
   .mas{row-gap:0}.mas h2 + div{margin-top:20px !important}.mas div + h2{margin-top:72px !important}}
 .mas .bul{margin:.6em 0 0;padding:0 0 0 1.1em;list-style:disc;color:var(--soft)}
 .mas .bul li{margin:.3em 0;padding-left:.2em}
@@ -101,7 +121,6 @@
   <a class="ph rv" data-cur="Ver proyecto" href="../proyectos/duplex-en-palermo/" aria-label="Ver proyecto: Dúplex en Palermo" style="grid-column:1 / span 6"><img src="../assets/img/proyectos/gl01/GL01-01.webp" alt="Escritorio vidriado abierto a una terraza con plantas" loading="lazy"></a>
   <div class="txt rv" style="grid-column:8 / span 4">
     <h3 class="it">Reforma integral</h3>
-    <p class="bajada">Transformar por completo una vivienda existente.</p>
     <p>El estudio proyecta la nueva distribución, define materiales, iluminación y terminaciones, y <strong>dirige la obra hasta el final</strong>. Coordina a los gremios y administra la ejecución, para que el cliente participe en las decisiones importantes <strong>sin ocuparse del día a día de la obra</strong>.</p>
     <ul class="inc"><li>Relevamiento y proyecto</li><li>Documentación técnica</li><li>Materiales y terminaciones</li><li>Dirección de obra</li><li>Gremios y proveedores</li><li>Equipamiento y ambientación</li></ul>
   </div>
@@ -110,7 +129,6 @@
 <section class="g svc blk" id="obra-nueva">
   <div class="txt rv" style="grid-column:2 / span 4">
     <h3 class="it">Interiorismo en obra nueva</h3>
-    <p class="bajada">Los interiores, pensados desde el comienzo de la obra.</p>
     <p>Mientras una casa está en construcción es el momento de definir sus interiores. Hacerlo desde el inicio permite resolver a tiempo instalaciones, iluminación, carpinterías y equipamiento, y <strong>evita cambios tardíos</strong>. El estudio trabaja junto al equipo de proyecto y a la dirección de obra para que arquitectura e interiores respondan a una misma idea.</p>
     <ul class="inc"><li>Proyecto de interiores</li><li>Diseño de iluminación</li><li>Carpinterías a medida</li><li>Materiales y terminaciones</li><li>Equipamiento y ambientación</li></ul>
   </div>
@@ -120,9 +138,9 @@
 <section class="g svc blk" id="llave-en-mano">
   <a class="ph rv" data-cur="Ver proyecto" href="../proyectos/piso-en-av-del-libertador/" aria-label="Ver proyecto: Piso en Av. del Libertador" style="grid-column:1 / span 6"><img src="../assets/img/proyectos/gl06/GL06-16.webp" alt="Dormitorio armado, con ropa de cama, manta y almohadones" loading="lazy" style="object-position:62% 50%"></a>
   <div class="txt rv" style="grid-column:8 / span 4">
+    <span class="lbl opt">Servicio opcional</span>
     <h3 class="it">Llave en mano</h3>
-    <p class="bajada">La vivienda, entregada completa.</p>
-    <p>El estudio resuelve todo lo necesario para que una casa esté <strong>lista para habitar desde el primer día</strong>. Además del mobiliario y la iluminación, se ocupa de cada elemento de la vida cotidiana y entrega la vivienda armada, ordenada y limpia.</p>
+    <p>Es un servicio aparte, que <strong>se suma a una reforma o a una obra nueva si el cliente lo desea</strong>. El estudio resuelve todo lo necesario para que la casa esté lista para habitar desde el primer día. Además del mobiliario y la iluminación, se ocupa de cada elemento de la vida cotidiana y entrega la vivienda armada, ordenada y limpia.</p>
     <ul class="inc"><li>Mobiliario e iluminación</li><li>Cortinas y textiles</li><li>Ropa blanca y de cama</li><li>Vajilla y objetos de uso diario</li><li>Arte y objetos</li><li>Plantas y flores</li><li>Puesta a punto</li><li>Limpieza final</li></ul>
   </div>
 </section>
@@ -151,8 +169,8 @@
     <ol class="steps" id="steps"></ol>
   </div>
   <div class="junto">
-    <p class="hl rv">Las dos socias participan en cada etapa, de la primera conversación a la entrega</p>
-    <p class="s rv">El estudio reúne diseño, gestión y obra bajo una misma dirección y acompaña cada decisión, para que transformar una casa sea una experiencia que se disfrute tanto como el resultado.</p>
+    <p class="hl rv">Cada decisión, acompañada de principio a fin</p>
+    <p class="s rv">Las dos socias participan en cada etapa, de la primera conversación a la entrega. Diseño, gestión y obra quedan bajo una misma dirección, para que el cliente pueda <strong>delegar con tranquilidad</strong> y disfrutar el proceso tanto como el resultado.</p>
   </div>
 </section>
 
@@ -216,20 +234,20 @@
 <script>
 {
   const IMG='../assets/img/';
-  // Las 7 etapas del documento del estudio, en versión corta. [imagen, pie de foto, título, texto]
+  // Las 7 etapas del documento del estudio, en versión corta. [imagen, pie de foto, título, texto, etiquetas]
   const STEPS=[
-    ['servicios/proceso-01-consulta','Un escritorio antes de la reforma','Consulta inicial','**Todo proyecto comienza con una conversación.** El estudio se toma el tiempo de conocer a quienes van a habitar la casa: su forma de vivir, sus deseos y la idea que tienen de su hogar. Escuchar y observar permite definir juntos las bases del proyecto.'],
-    ['servicios/proceso-02-moodboard','Moodboard de un espacio de bienestar','Visión de diseño','Con moodboards, bocetos e imágenes de referencia, el estudio define la estética, la atmósfera y el funcionamiento de cada ambiente. **Las propuestas se presentan en persona**, con muestras reales de texturas, materiales y terminaciones, para construir una visión compartida.'],
-    ['servicios/proceso-03-planta-render','Planta y visualización del mismo espacio','Anteproyecto','Las ideas se vuelven propuestas concretas: **planos y visualizaciones en 2D y 3D**, alternativas de distribución y una primera selección de mobiliario, materiales y terminaciones. También se define el alcance de los trabajos, para tener una visión global antes de tomar las decisiones definitivas.'],
-    ['servicios/proceso-04-vista','Vista de detalle de un mueble a medida','Desarrollo del proyecto','Con el concepto aprobado, el estudio **trabaja cada detalle**: documentación técnica, mobiliario a medida, iluminación, materiales, terminaciones y equipamiento. Coordina todas las especialidades para que cada elemento funcione y responda a la propuesta del conjunto.'],
-    ['servicios/proceso-05-compras','Elegir telas en un showroom','Gestión de compras','El estudio selecciona cada pieza, de los muebles a medida a los textiles, los objetos y el arte. **Trabaja directamente con fabricantes y proveedores**: hace los pedidos, sigue cada entrega y controla su calidad.'],
-    ['servicios/proceso-06-obra','Revisando la colocación de las carpinterías','Dirección y ejecución de obra','El estudio dirige la obra y coordina a contratistas, gremios y proveedores. **Las socias supervisan personalmente cada etapa**, con especial atención a cada detalle constructivo, para que el cliente pueda delegar la complejidad de la obra y vivirla con tranquilidad.'],
-    ['servicios/proceso-07-entrega','Los últimos objetos, en su lugar','Instalación y entrega final','Se instalan el mobiliario, la iluminación, las cortinas y todo lo que completa el proyecto. Si el cliente lo pide, el estudio ambienta la casa entera: textiles, ropa de cama, objetos, arte y hasta las flores. **La vivienda se entrega lista para habitar desde el primer día.**']
+    ['servicios/proceso-01-consulta','Un escritorio antes de la reforma','Consulta inicial','**Todo proyecto comienza con una conversación.** El estudio se toma el tiempo de conocer a quienes van a habitar la casa: su forma de vivir, sus deseos y la idea que tienen de su hogar. Escuchar y observar permite definir juntos las bases del proyecto.',['Escucha','Forma de vivir','Bases del proyecto']],
+    ['servicios/proceso-02-moodboard','Moodboard de un espacio de bienestar','Visión de diseño','Con moodboards, bocetos e imágenes de referencia, el estudio define la estética, la atmósfera y el funcionamiento de cada ambiente. **Las propuestas se presentan en persona**, con muestras reales de texturas, materiales y terminaciones, para construir una visión compartida.',['Moodboards','Referencias','Muestras de materiales']],
+    ['servicios/proceso-03-planta-render','Planta y visualización del mismo espacio','Anteproyecto','Las ideas se vuelven propuestas concretas: **planos y visualizaciones en 2D y 3D**, alternativas de distribución y una primera selección de mobiliario, materiales y terminaciones. También se define el alcance de los trabajos, para tener una visión global antes de tomar las decisiones definitivas.',['Planos 2D y 3D','Distribución','Alcance de la obra']],
+    ['servicios/proceso-04-vista','Vista de detalle de un mueble a medida','Desarrollo del proyecto','Con el concepto aprobado, el estudio **trabaja cada detalle**: documentación técnica, mobiliario a medida, iluminación, materiales, terminaciones y equipamiento. Coordina todas las especialidades para que cada elemento funcione y responda a la propuesta del conjunto.',['Documentación técnica','Mobiliario a medida','Iluminación']],
+    ['servicios/proceso-05-compras','Elegir telas en un showroom','Gestión de compras','El estudio selecciona cada pieza, de los muebles a medida a los textiles, los objetos y el arte. **Trabaja directamente con fabricantes y proveedores**: hace los pedidos, sigue cada entrega y controla su calidad.',['Selección','Fabricantes y proveedores','Control de calidad']],
+    ['servicios/proceso-06-obra','Revisando la colocación de las carpinterías','Dirección y ejecución de obra','El estudio dirige la obra y coordina a contratistas, gremios y proveedores. **Las socias supervisan personalmente cada etapa**, con especial atención a cada detalle constructivo, para que el cliente pueda delegar la complejidad de la obra y vivirla con tranquilidad.',['Gremios','Supervisión','Detalles constructivos']],
+    ['servicios/proceso-07-entrega','Los últimos objetos, en su lugar','Instalación y entrega final','Se instalan el mobiliario, la iluminación, las cortinas y todo lo que completa el proyecto. Si el cliente lo pide, el estudio ambienta la casa entera: textiles, ropa de cama, objetos, arte y hasta las flores. **La vivienda se entrega lista para habitar desde el primer día.**',['Montaje','Ambientación','Lista para habitar']]
   ];
   const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
   const frame=document.getElementById('frame'),cap=document.getElementById('cap'),list=document.getElementById('steps');
   frame.innerHTML=STEPS.map(([f,c],i)=>`<img src="${IMG}${f}.webp" alt="" ${i?'loading="lazy"':''} class="${i?'':'on'}">`).join('');
-  list.innerHTML=STEPS.map(([f,c,t,p],i)=>`<li class="step${i?'':' on'}" data-i="${i}"><span class="num">${String(i+1).padStart(2,'0')}</span><h3>${esc(t)}</h3><p>${esc(p).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')}</p><figure><div class="ph"><img src="${IMG}${f}.webp" alt="${esc(c)}" loading="lazy"></div><figcaption>${esc(c)}</figcaption></figure></li>`).join('');
+  list.innerHTML=STEPS.map(([f,c,t,p,k],i)=>`<li class="step${i?'':' on'}" data-i="${i}"><span class="num">${String(i+1).padStart(2,'0')}</span><h3>${esc(t)}</h3><ul class="tags">${k.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p>${esc(p).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')}</p><figure><div class="ph${/planta|vista/.test(f)?' doc':''}"><img src="${IMG}${f}.webp" alt="${esc(c)}" loading="lazy"></div><figcaption>${esc(c)}</figcaption></figure></li>`).join('');
   cap.textContent=STEPS[0][1];
   const imgs=[...frame.children],steps=[...list.children];
   const setStep=i=>{imgs.forEach((im,j)=>im.classList.toggle('on',j===i));steps.forEach((s,j)=>s.classList.toggle('on',j===i));cap.textContent=STEPS[i][1]};

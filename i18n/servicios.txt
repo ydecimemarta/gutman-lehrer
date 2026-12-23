@@ -171,3 +171,51 @@ ES: Ver proyecto: Piso en Bajo Belgrano
 EN: View project: Apartment in Bajo Belgrano
 ES: Estar con dos sillones grises bajo la luz rayada de las cortinas, abierto a un balcón cerrado con vista a los árboles
 EN: Sitting area with two grey armchairs in the striped light of the blinds, opening onto an enclosed balcony overlooking the trees
+
+# 18/12/2026: llave en mano opcional, cierre del proceso y etiquetas de cada etapa
+ES: Servicio opcional
+EN: Optional service
+ES: Es un servicio aparte, que <strong>se suma a una reforma o a una obra nueva si el cliente lo desea</strong>. El estudio resuelve todo lo necesario para que la casa esté lista para habitar desde el primer día. Además del mobiliario y la iluminación, se ocupa de cada elemento de la vida cotidiana y entrega la vivienda armada, ordenada y limpia.
+EN: A separate service, <strong>added to a renovation or a new build if the client wishes</strong>. The studio takes care of everything needed for the home to be ready to live in from day one. Beyond furniture and lighting, it handles every element of daily life and hands over the home fully set up, tidy and clean.
+ES: Cada decisión, acompañada de principio a fin
+EN: Every decision, guided from start to finish
+ES: Las dos socias participan en cada etapa, de la primera conversación a la entrega. Diseño, gestión y obra quedan bajo una misma dirección, para que el cliente pueda <strong>delegar con tranquilidad</strong> y disfrutar el proceso tanto como el resultado.
+EN: Both partners take part in every stage, from the first conversation to handover. Design, management and construction stay under one direction, so the client can <strong>delegate with peace of mind</strong> and enjoy the process as much as the result.
+ES: Escucha
+EN: Listening
+ES: Forma de vivir
+EN: Way of living
+ES: Bases del proyecto
+EN: Project brief
+ES: Moodboards
+EN: Moodboards
+ES: Referencias
+EN: References
+ES: Muestras de materiales
+EN: Material samples
+ES: Planos 2D y 3D
+EN: 2D and 3D drawings
+ES: Distribución
+EN: Layout
+ES: Alcance de la obra
+EN: Scope of work
+ES: Mobiliario a medida
+EN: Bespoke furniture
+ES: Selección
+EN: Selection
+ES: Fabricantes y proveedores
+EN: Makers and suppliers
+ES: Control de calidad
+EN: Quality control
+ES: Gremios
+EN: Trades
+ES: Supervisión
+EN: Supervision
+ES: Detalles constructivos
+EN: Construction details
+ES: Montaje
+EN: Installation
+ES: Ambientación
+EN: Styling
+ES: Lista para habitar
+EN: Ready to live in

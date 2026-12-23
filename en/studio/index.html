@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/ficha.css?v=20261218t">
+<link rel="stylesheet" href="../../assets/css/ficha.css?v=20261218u">
 <style>
 /* VOICE: el estudio habla poco: una frase del estudio, quiénes son y cómo trabajan. Nada más.
    IDEA: una carta de presentación; mucho aire, una sola foto grande, las dos socias.
@@ -19,18 +19,8 @@
 .hd{background:var(--bg);color:var(--ink)}
 .hd nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
 
-/* Foto plena con parallax suave */
-.plena{display:block;width:100%;margin:0;position:relative;height:clamp(420px,72vh,820px);overflow:hidden;background:#e6e2db}
-.plena img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;will-change:transform}
-
-/* Filosofía */
-.filo{margin:clamp(110px,13vw,190px) auto 0;max-width:640px;padding:0 var(--pad);text-align:center}
-.filo p{margin:0;font-size:18px;line-height:1.65;color:var(--soft)}
-.filo p + p{margin-top:1.1em}
-.filo strong{font-weight:500;color:var(--ink)}
-
 /* Las socias */
-.soc{margin-top:clamp(140px,16vw,230px);align-items:center}
+.soc{margin-top:0;align-items:center}
 .soc .txt{grid-column:2 / span 4}
 .soc .txt .lbl{display:block;margin-bottom:22px}
 .soc h2{margin:0;font:var(--dw) var(--t2,clamp(30px,3.2vw,48px))/1.08 var(--display);text-transform:uppercase}
@@ -40,12 +30,11 @@
 .modo{margin:clamp(140px,16vw,230px) auto 0;max-width:760px;padding:0 var(--pad);text-align:center}
 .modo .hl{margin:0;font-size:var(--t2,clamp(30px,3.2vw,48px));line-height:1.2}
 .modo p.s{margin:30px auto 0;max-width:540px;font-size:18px;line-height:1.6;color:var(--soft)}
+.modo p.s strong{font-weight:500;color:var(--ink)}
 
 @media (max-width:860px){
   .soc .txt,.soc .sfoto{grid-column:1 / -1}
 }
-@media (max-width:560px){.plena{height:clamp(320px,58vh,500px)}}
-@media (prefers-reduced-motion:reduce){.plena img{transform:none!important}}
 .soc .sfoto{grid-column:7 / span 5;margin:0}
 .soc .sfoto .ph{aspect-ratio:1199/1312}
 .soc .sfoto img{height:100%;object-fit:cover}
@@ -72,7 +61,16 @@
 .equipo figcaption strong{display:block;font:var(--dw) 17px/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em}
 .equipo figcaption span{display:block;margin-top:4px;font-size:13.5px;color:var(--soft)}
 @media (max-width:860px){.equipo{display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:var(--gap)}.equipo p{grid-column:1 / -1;margin-bottom:36px}}
-@media (max-width:700px){.g.equipo > figure{grid-column:auto !important}}
+@media (max-width:700px){
+  .g.equipo{align-items:start}
+  .g.equipo > figure{grid-column:auto !important}
+  .equipo figcaption strong{font-size:14px;letter-spacing:.04em}
+  .equipo figcaption span{font-size:12.5px}
+  .par .ph{aspect-ratio:4/5}
+  .par figure:last-child .ph{aspect-ratio:3/2}
+  .par img{height:100%;object-fit:cover}
+  .modo{margin-top:clamp(90px,22vw,120px)}
+}
 </style>
 </head>
 <body>
@@ -83,14 +81,8 @@
 </header>
 <main>
 <section class="ptop">
-  <h1 class="rv">Studio</h1>
+  <h1 class="rv">Spaces made to measure for the people who live in them</h1>
   <p class="pbaj rv">Gutman + Lehrer is an architecture and interior design studio based in Buenos Aires. Since 1996 it has designed and led full renovations, interiors for new builds and turnkey homes, from the first idea to the last piece of furniture.</p>
-</section>
-
-<figure class="plena"><img id="plx" src="../../assets/img/proyectos/gl02/GL02-15.webp" alt="Sitting room with swivel armchairs, low tables and an artwork on the chimney wall" width="1920" height="1280"></figure>
-
-<section class="filo">
-  <p class="rv"><strong>Every space is conceived around the people who will live in it.</strong> There is no imposed style: each project starts from the wishes, the needs and the real possibilities of each client.</p>
 </section>
 
 <section class="g soc" aria-labelledby="soc-t">
@@ -104,6 +96,7 @@
 
 <section class="modo">
   <p class="hl rv">Both partners lead every project, from the first sketch to handover</p>
+  <p class="s rv"><strong>Every space is conceived around the people who will live in it.</strong> There is no imposed style: each project starts from the wishes, the needs and the real possibilities of each client.</p>
 </section>
 
 <div class="par">
@@ -113,13 +106,13 @@
 
 <section class="g equipo">
   <p class="rv">They are supported by <strong>their own team</strong> and a steady network of specialists: landscape designers, lighting designers, engineers, cabinetmakers, craft workshops and artists.</p>
-  <figure class="rv a"><div class="ph"><img src="../../assets/img/estudio/estudio-equipo.webp" width="1086" height="1448" alt="Marina, from the studio's design team, sitting in a wicker basket chair" loading="lazy"></div><figcaption><strong>Marina</strong><span>Design team</span></figcaption></figure>
+  <figure class="rv a"><div class="ph"><img src="../../assets/img/estudio/estudio-equipo.webp" width="1086" height="1448" alt="Marina Marchesi, from the studio's design team, sitting in a wicker basket chair" loading="lazy"></div><figcaption><strong>Marina Marchesi</strong><span>Design team</span></figcaption></figure>
   <figure class="rv b"><div class="ph"><img src="../../assets/img/estudio/estudio-taller.webp" width="1086" height="1448" alt="A cabinetmaker's hand on a board of dark wood, in the workshop" loading="lazy"></div></figure>
   <figure class="rv c"><div class="ph"><img src="../../assets/img/estudio/estudio-iluminacion.webp" width="1086" height="1448" alt="A collaborator adjusting a pendant lamp" loading="lazy"></div></figure>
 </section>
 
 <section class="contact" id="contacto">
-  <div class="bgimg"><img src="../../assets/img/proyectos/gl08/GL08-00.webp" width="1900" height="1267" alt=""></div>
+  <div class="bgimg"><img src="../../assets/img/estudio/estudio-estanteria.webp" width="1672" height="941" alt=""></div>
   <div class="box rv">
     <h2 class="hl">The first step is a conversation</h2>
     <div class="actions ct-go">
@@ -145,12 +138,11 @@
 
 <script>
 {
-  const hd=document.getElementById('hd'),wa=document.getElementById('wa'),contact=document.getElementById('contacto'),plx=document.getElementById('plx');
+  const hd=document.getElementById('hd'),wa=document.getElementById('wa'),contact=document.getElementById('contacto');
   const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let last=0,tick=false;
   const fr=()=>{const y=scrollY,h=innerHeight;hd.classList.toggle('hide',y>200&&y>last);
     const r=contact.getBoundingClientRect();wa.classList.toggle('on',y>h*.6&&!(r.top<h&&r.bottom>0));
-    if(!still){const b=plx.parentElement.getBoundingClientRect();if(b.bottom>0&&b.top<h){const p=(b.top+b.height/2-h/2)/(h+b.height);plx.style.transform=`translate3d(0,${(-p*14).toFixed(2)}%,0)`}}
     last=y;tick=false};
   addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(fr)}},{passive:true});addEventListener('resize',fr);fr();
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
