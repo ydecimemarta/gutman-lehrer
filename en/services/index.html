@@ -25,8 +25,8 @@
 .svc{scroll-margin-top:90px}
 .svc .ph{aspect-ratio:4/5}
 .svc .ph img{height:100%;object-fit:cover}
-.svc .txt h3{margin:0 0 10px}
-.svc .txt .bajada{margin:0 0 22px;font:500 19px/1.35 var(--serif);color:var(--ink)}
+.svc .txt h3{margin:0 0 22px;font:var(--dw) var(--t2,clamp(30px,3.2vw,48px))/1.08 var(--display);text-transform:uppercase;letter-spacing:.04em;text-wrap:balance}
+.svc .txt .opt{display:block;margin:0 0 16px}
 .inc{margin:28px 0 0;padding:0;list-style:none;columns:2;column-gap:28px;font-size:15px;line-height:1.5;color:var(--soft)}
 .inc li{break-inside:avoid;padding:6px 0;border-top:1px solid var(--line)}
 .svc a.ph{display:block;cursor:pointer}
@@ -36,6 +36,10 @@
 .cur{position:fixed;left:0;top:0;z-index:60;pointer-events:none;padding:8px 13px 7px;background:rgba(244,242,238,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:var(--ink);font:500 10.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;opacity:0;transition:opacity .25s ease}
 .cur.on{opacity:1}
 @media (hover:none),(pointer:coarse){.cur{display:none}}
+
+/* Etiquetas */
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{padding:7px 11px 6px;border:1px solid var(--line);border-radius:2px;font:500 var(--t6,12px)/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
 
 /* Piezas a medida */
 .piezas{margin-top:clamp(120px,15vw,200px)}
@@ -55,7 +59,8 @@
 .step p strong{font-weight:600;color:var(--ink)}
 .step.on{opacity:1}
 .num{font:var(--dw) var(--t3,clamp(24px,2.4vw,34px))/.9 var(--display);color:var(--mute);letter-spacing:.02em}
-.step h3{margin:14px 0 16px;font:600 var(--t4,clamp(22px,2.4vw,38px))/1.08 var(--serif)}
+.step h3{margin:14px 0 16px;font:var(--dw) var(--t3,clamp(24px,2.4vw,34px))/1.12 var(--display);text-transform:uppercase;letter-spacing:.06em;text-wrap:balance}
+.step .tags{margin:0 0 20px}
 .step p{margin:0;color:var(--soft);max-width:30em}
 .step figure{display:none}
 .junto{margin:clamp(110px,12vw,200px) auto 0;max-width:760px;text-align:center;padding:0 var(--pad)}
@@ -70,16 +75,31 @@
 .mas p + p{margin-top:18px}
 
 @media (max-width:860px){
+  /* Proceso en mobile: línea de tiempo. Número a la izquierda; título, etiquetas, foto y texto a la derecha */
+  .proc{padding:76px 0 104px}
+  .proc-h{margin-bottom:44px}
   .proc .g{display:block}
   .stage{display:none}
-  .step{min-height:0;opacity:1;padding:0 0 64px}
-  .steps{padding-bottom:0}
-  .step figure{display:block;margin:22px 0 0;max-width:440px}
-  .step figure .ph{aspect-ratio:4/5}
+  .steps{padding:0}
+  .step{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:14px;min-height:0;opacity:1;padding:0 0 52px;position:relative}
+  .step::before{content:"";position:absolute;left:14px;top:34px;bottom:10px;width:1px;background:rgba(20,20,20,.2)}
+  .step:last-child{padding-bottom:0}.step:last-child::before{display:none}
+  .step > *{grid-column:2}
+  .num{grid-column:1;grid-row:1;font-size:22px;line-height:1.25;padding-top:1px;text-align:center}
+  .step h3{grid-row:1;margin:0 0 14px;font-size:22px;line-height:1.2}
+  .step .tags{margin:0 0 18px;gap:6px}
+  .step .tags li{padding:6px 9px 5px;font-size:11px;letter-spacing:.1em}
+  .step figure{display:block;order:3;margin:0 0 18px}
+  .step p{order:4;font-size:16px;line-height:1.6}
+  .step figure .ph{aspect-ratio:3/2;background:#ddd7ce}
   .step figure img{height:100%;object-fit:cover}
-  .step figcaption{margin-top:10px;font-size:14px;color:var(--soft)}
+  .step figcaption{display:none}
+  .step figure .ph.doc{background:#E9E4DC}.step figure .ph.doc img{object-fit:contain}
 }
-@media (max-width:700px){.inc{columns:1}.svc .ph{order:-1}
+@media (max-width:700px){.svc .ph{order:-1}
+  /* Servicios en mobile: lo que incluye, como etiquetas en lugar de la lista con líneas */
+  .inc{display:flex;flex-wrap:wrap;gap:6px;columns:auto;margin-top:24px}
+  .inc li{padding:6px 9px 5px;border:1px solid var(--line);border-radius:2px;font:500 11px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
   .mas{row-gap:0}.mas h2 + div{margin-top:20px !important}.mas div + h2{margin-top:72px !important}}
 .mas .bul{margin:.6em 0 0;padding:0 0 0 1.1em;list-style:disc;color:var(--soft)}
 .mas .bul li{margin:.3em 0;padding-left:.2em}
@@ -102,7 +122,6 @@
   <a class="ph rv" data-cur="View project" href="../projects/duplex-in-palermo/" aria-label="View project: Duplex in Palermo" style="grid-column:1 / span 6"><img src="../../assets/img/proyectos/gl01/GL01-01.webp" alt="Glazed study opening onto a planted terrace" loading="lazy"></a>
   <div class="txt rv" style="grid-column:8 / span 4">
     <h3 class="it">Full renovation</h3>
-    <p class="bajada">The complete transformation of an existing home.</p>
     <p>The studio designs the new layout, defines materials, lighting and finishes, and <strong>manages the works through to completion</strong>. It coordinates the trades and runs the build, so that clients take part in the important decisions <strong>without having to deal with the day-to-day of the site</strong>.</p>
     <ul class="inc"><li>Survey and design</li><li>Technical drawings</li><li>Materials and finishes</li><li>Site management</li><li>Trades and suppliers</li><li>Furnishing and styling</li></ul>
   </div>
@@ -111,7 +130,6 @@
 <section class="g svc blk" id="obra-nueva">
   <div class="txt rv" style="grid-column:2 / span 4">
     <h3 class="it">Interiors for new builds</h3>
-    <p class="bajada">Interiors, considered from the very start of the build.</p>
     <p>While a home is under construction is the moment to define its interiors. Doing so from the outset means services, lighting, joinery and furnishings are resolved in good time, and <strong>avoids late changes</strong>. The studio works alongside the design team and the site management so that architecture and interiors answer to a single idea.</p>
     <ul class="inc"><li>Interior design</li><li>Lighting design</li><li>Bespoke joinery</li><li>Materials and finishes</li><li>Furnishing and styling</li></ul>
   </div>
@@ -121,9 +139,9 @@
 <section class="g svc blk" id="llave-en-mano">
   <a class="ph rv" data-cur="View project" href="../projects/apartment-on-av-del-libertador/" aria-label="View project: Apartment on Av. del Libertador" style="grid-column:1 / span 6"><img src="../../assets/img/proyectos/gl06/GL06-16.webp" alt="A fully dressed bedroom, with bed linen, a throw and cushions" loading="lazy" style="object-position:62% 50%"></a>
   <div class="txt rv" style="grid-column:8 / span 4">
+    <span class="lbl opt">Optional service</span>
     <h3 class="it">Turnkey</h3>
-    <p class="bajada">The home, handed over complete.</p>
-    <p>The studio takes care of everything a home needs to be <strong>ready to live in from the very first day</strong>. Beyond furniture and lighting, it sees to every element of daily life and hands the home over fully set up, in order and clean.</p>
+    <p>A separate service, <strong>added to a renovation or a new build if the client wishes</strong>. The studio takes care of everything needed for the home to be ready to live in from day one. Beyond furniture and lighting, it handles every element of daily life and hands over the home fully set up, tidy and clean.</p>
     <ul class="inc"><li>Furniture and lighting</li><li>Curtains and textiles</li><li>Household and bed linen</li><li>Tableware and everyday objects</li><li>Art and objects</li><li>Plants and flowers</li><li>Final preparation</li><li>Final clean</li></ul>
   </div>
 </section>
@@ -152,8 +170,8 @@
     <ol class="steps" id="steps"></ol>
   </div>
   <div class="junto">
-    <p class="hl rv">Both partners take part in every stage, from the first conversation to handover</p>
-    <p class="s rv">The studio brings design, management and construction under a single direction and guides every decision, so that transforming a home is an experience to enjoy as much as the result.</p>
+    <p class="hl rv">Every decision, guided from start to finish</p>
+    <p class="s rv">Both partners take part in every stage, from the first conversation to handover. Design, management and construction stay under one direction, so the client can <strong>delegate with peace of mind</strong> and enjoy the process as much as the result.</p>
   </div>
 </section>
 
@@ -217,20 +235,20 @@
 <script>
 {
   const IMG='../../assets/img/';
-  // Las 7 etapas del documento del estudio, en versión corta. [imagen, pie de foto, título, texto]
+  // Las 7 etapas del documento del estudio, en versión corta. [imagen, pie de foto, título, texto, etiquetas]
   const STEPS=[
-    ['servicios/proceso-01-consulta','A study before the renovation','Initial consultation','**Every project begins with a conversation.** The studio takes the time to get to know the people who will live in the home: how they live, what they wish for and how they imagine it. Listening and observing make it possible to lay the foundations of the project together.'],
-    ['servicios/proceso-02-moodboard','Moodboard for a wellness space','Design vision','Through moodboards, sketches and reference images, the studio defines the aesthetic, the atmosphere and the way each room works. **Proposals are presented in person**, with real samples of textures, materials and finishes, to build a shared vision.'],
-    ['servicios/proceso-03-planta-render','Plan and visualisation of the same space','Concept design','Ideas become concrete proposals: **2D and 3D drawings and visualisations**, alternative layouts and a first selection of furniture, materials and finishes. The scope of works is also defined, giving an overall view before the final decisions are made.'],
-    ['servicios/proceso-04-vista','Detail drawing of a bespoke piece of furniture','Design development','Once the concept is approved, the studio **works through every detail**: technical drawings, bespoke furniture, lighting, materials, finishes and furnishings. It coordinates every discipline so that each element works and serves the design as a whole.'],
-    ['servicios/proceso-05-compras','Choosing fabrics in a showroom','Procurement','The studio selects every piece, from bespoke furniture to textiles, objects and art. **It works directly with makers and suppliers**: placing the orders, following each delivery and checking its quality.'],
-    ['servicios/proceso-06-obra','Checking the installation of the joinery','Site management and construction','The studio manages the works and coordinates contractors, trades and suppliers. **The partners personally oversee every stage**, paying close attention to each construction detail, so that clients can hand over the complexity of the build and go through it with peace of mind.'],
-    ['servicios/proceso-07-entrega','The final objects, in place','Installation and handover','Furniture, lighting, curtains and everything that completes the project are installed. If the client wishes, the studio styles the entire home: textiles, bed linen, objects, art and even the flowers. **The home is handed over ready to live in from the very first day.**']
+    ['servicios/proceso-01-consulta','A study before the renovation','Initial consultation','**Every project begins with a conversation.** The studio takes the time to get to know the people who will live in the home: how they live, what they wish for and how they imagine it. Listening and observing make it possible to lay the foundations of the project together.',['Listening','Way of living','Project brief']],
+    ['servicios/proceso-02-moodboard','Moodboard for a wellness space','Design vision','Through moodboards, sketches and reference images, the studio defines the aesthetic, the atmosphere and the way each room works. **Proposals are presented in person**, with real samples of textures, materials and finishes, to build a shared vision.',['Moodboards','References','Material samples']],
+    ['servicios/proceso-03-planta-render','Plan and visualisation of the same space','Concept design','Ideas become concrete proposals: **2D and 3D drawings and visualisations**, alternative layouts and a first selection of furniture, materials and finishes. The scope of works is also defined, giving an overall view before the final decisions are made.',['2D and 3D drawings','Layout','Scope of work']],
+    ['servicios/proceso-04-vista','Detail drawing of a bespoke piece of furniture','Design development','Once the concept is approved, the studio **works through every detail**: technical drawings, bespoke furniture, lighting, materials, finishes and furnishings. It coordinates every discipline so that each element works and serves the design as a whole.',['Technical drawings','Bespoke furniture','Lighting']],
+    ['servicios/proceso-05-compras','Choosing fabrics in a showroom','Procurement','The studio selects every piece, from bespoke furniture to textiles, objects and art. **It works directly with makers and suppliers**: placing the orders, following each delivery and checking its quality.',['Selection','Makers and suppliers','Quality control']],
+    ['servicios/proceso-06-obra','Checking the installation of the joinery','Site management and construction','The studio manages the works and coordinates contractors, trades and suppliers. **The partners personally oversee every stage**, paying close attention to each construction detail, so that clients can hand over the complexity of the build and go through it with peace of mind.',['Trades','Supervision','Construction details']],
+    ['servicios/proceso-07-entrega','The final objects, in place','Installation and handover','Furniture, lighting, curtains and everything that completes the project are installed. If the client wishes, the studio styles the entire home: textiles, bed linen, objects, art and even the flowers. **The home is handed over ready to live in from the very first day.**',['Installation','Styling','Ready to live in']]
   ];
   const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
   const frame=document.getElementById('frame'),cap=document.getElementById('cap'),list=document.getElementById('steps');
   frame.innerHTML=STEPS.map(([f,c],i)=>`<img src="${IMG}${f}.webp" alt="" ${i?'loading="lazy"':''} class="${i?'':'on'}">`).join('');
-  list.innerHTML=STEPS.map(([f,c,t,p],i)=>`<li class="step${i?'':' on'}" data-i="${i}"><span class="num">${String(i+1).padStart(2,'0')}</span><h3>${esc(t)}</h3><p>${esc(p).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')}</p><figure><div class="ph"><img src="${IMG}${f}.webp" alt="${esc(c)}" loading="lazy"></div><figcaption>${esc(c)}</figcaption></figure></li>`).join('');
+  list.innerHTML=STEPS.map(([f,c,t,p,k],i)=>`<li class="step${i?'':' on'}" data-i="${i}"><span class="num">${String(i+1).padStart(2,'0')}</span><h3>${esc(t)}</h3><ul class="tags">${k.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p>${esc(p).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')}</p><figure><div class="ph${/planta|vista/.test(f)?' doc':''}"><img src="${IMG}${f}.webp" alt="${esc(c)}" loading="lazy"></div><figcaption>${esc(c)}</figcaption></figure></li>`).join('');
   cap.textContent=STEPS[0][1];
   const imgs=[...frame.children],steps=[...list.children];
   const setStep=i=>{imgs.forEach((im,j)=>im.classList.toggle('on',j===i));steps.forEach((s,j)=>s.classList.toggle('on',j===i));cap.textContent=STEPS[i][1]};
