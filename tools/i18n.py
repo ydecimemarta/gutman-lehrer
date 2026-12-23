@@ -49,18 +49,18 @@ PAGINAS = {
     'proyectos/index.html': 'en/projects/index.html',
     'servicios/index.html': 'en/services/index.html',
     'estudio/index.html': 'en/studio/index.html',
-    'proyectos/gl01-duplex-en-palermo/index.html': 'en/projects/gl01-duplex-in-palermo/index.html',
-    'proyectos/gl02-piso-en-bajo-belgrano/index.html': 'en/projects/gl02-apartment-in-bajo-belgrano/index.html',
-    'proyectos/gl03-piso-olleros/index.html': 'en/projects/gl03-olleros-apartment/index.html',
-    'proyectos/gl04-suite-villanueva/index.html': 'en/projects/gl04-villanueva-suite/index.html',
-    'proyectos/gl05-piso-incas/index.html': 'en/projects/gl05-incas-apartment/index.html',
-    'proyectos/gl06-piso-en-av-del-libertador/index.html': 'en/projects/gl06-apartment-on-av-del-libertador/index.html',
-    'proyectos/gl07-casa-en-altamira/index.html': 'en/projects/gl07-house-in-altamira/index.html',
-    'proyectos/gl08-piso-basavilbaso/index.html': 'en/projects/gl08-basavilbaso-apartment/index.html',
-    'proyectos/gl09-piso-en-bajo-belgrano-2016/index.html': 'en/projects/gl09-apartment-in-bajo-belgrano-2016/index.html',
-    'proyectos/gl10-loft-urbano-walmer/index.html': 'en/projects/gl10-urban-loft-walmer/index.html',
-    'proyectos/gl11-living-en-casa-villanueva/index.html': 'en/projects/gl11-living-room-at-casa-villanueva/index.html',
-    'proyectos/gl12-cocina-en-casa-villanueva/index.html': 'en/projects/gl12-kitchen-at-casa-villanueva/index.html',
+    'proyectos/duplex-en-palermo/index.html': 'en/projects/duplex-in-palermo/index.html',
+    'proyectos/piso-en-bajo-belgrano/index.html': 'en/projects/apartment-in-bajo-belgrano/index.html',
+    'proyectos/piso-olleros/index.html': 'en/projects/olleros-apartment/index.html',
+    'proyectos/suite-villanueva/index.html': 'en/projects/villanueva-suite/index.html',
+    'proyectos/piso-incas/index.html': 'en/projects/incas-apartment/index.html',
+    'proyectos/piso-en-av-del-libertador/index.html': 'en/projects/apartment-on-av-del-libertador/index.html',
+    'proyectos/casa-en-altamira/index.html': 'en/projects/house-in-altamira/index.html',
+    'proyectos/piso-basavilbaso/index.html': 'en/projects/basavilbaso-apartment/index.html',
+    'proyectos/piso-en-bajo-belgrano-2016/index.html': 'en/projects/apartment-in-bajo-belgrano-2016/index.html',
+    'proyectos/loft-urbano-walmer/index.html': 'en/projects/urban-loft-walmer/index.html',
+    'proyectos/living-en-casa-villanueva/index.html': 'en/projects/living-room-at-casa-villanueva/index.html',
+    'proyectos/cocina-en-casa-villanueva/index.html': 'en/projects/kitchen-at-casa-villanueva/index.html',
     'privacidad/index.html': 'en/privacy/index.html',
 }
 # Diccionario de cada página (además de comun.txt, que vale para todas)
@@ -72,9 +72,13 @@ DICC = {
 # Las fichas usan la de su código (gl01…gl12); el resto, la indicada acá.
 OG_IMG = {'index.html': 'gl06', 'proyectos/index.html': 'gl01', 'servicios/index.html': 'gl09',
           'estudio/index.html': 'gl02', 'privacidad/index.html': 'gl06'}
+# Código de cada ficha (gl01…gl12): sale de la carpeta de fotos (<body data-img=".../proyectos/glXX/">),
+# porque las direcciones ya no llevan el prefijo glXX-.
+CODIGO = {}
 for _p in PAGINAS:
-    m = re.match(r'proyectos/(gl\d\d)-', _p)
-    if m: DICC[_p] = m.group(1)
+    if _p.startswith('proyectos/') and _p != 'proyectos/index.html':
+        _m = re.search(r'data-img="[^"]*proyectos/(gl\d\d)/"', open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), _p), encoding='utf-8').read())
+        if _m: CODIGO[_p] = DICC[_p] = _m.group(1)
 
 WA_ES = 'Hola%2C%20les%20escribo%20desde%20la%20web%20de%20Gutman%20%2B%20Lehrer.'
 WA_EN = 'Hello%2C%20I%27m%20writing%20from%20the%20Gutman%20%2B%20Lehrer%20website.'
@@ -342,8 +346,7 @@ def meta_social(src, es_page, actual):
     titulo = m.group(1).strip() if m else 'Gutman + Lehrer'
     m = re.search(r'<meta name="description" content="([^"]*)"', src)
     desc = m.group(1) if m else ''
-    g = re.match(r'proyectos/(gl\d\d)-', es_page)
-    img = DOMINIO + 'assets/img/og/' + (g.group(1) if g else OG_IMG.get(es_page, 'gl06')) + '.jpg'
+    img = DOMINIO + 'assets/img/og/' + (CODIGO.get(es_page) or OG_IMG.get(es_page, 'gl06')) + '.jpg'
     loc, alt = ('es_AR', 'en_GB') if actual == 'es' else ('en_GB', 'es_AR')
     return ('<!-- i18n:meta -->'
             f'<link rel="icon" href="{up}favicon.ico" sizes="any"><link rel="icon" href="{up}favicon.svg" type="image/svg+xml">'
